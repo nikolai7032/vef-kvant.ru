@@ -1,8 +1,9 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
 <html>
 <head>
+<meta charset="utf-8">
 <title>TIdStackWindows.RecvFrom Method</title>
-    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    
     <meta name="generator" content="Doc-O-Matic" />
     <meta name="save" content="history" />
     <meta http-equiv="Content-Style-Type" content="text/css" />
@@ -140,7 +141,7 @@ RecvFrom provides access to low-level options and flags not available in <a href
 <p class="Element10">
 RecvFrom is used to <a href="TIdStackBSDBase_Receive@TIdStackSocketHandle@TIdBytes.html">receive</a> a datagram and to store the origin address in VIP and VPort. RecvFrom reads incoming data on both connected and unconnected socket handles.&nbsp;</p>
 <p class="Element10">
-For stream-oriented sockets such as those of type SOCK_STREAM, a call to recvfrom returns as much information as is currently available—up to the size of the buffer specified.&nbsp;</p>
+For stream-oriented sockets such as those of type SOCK_STREAM, a call to recvfrom returns as much information as is currently availableâ€”up to the size of the buffer specified.&nbsp;</p>
 <p class="Element10">
 If the socket has been configured for inline reception of OOB data (socket option SO_OOBINLINE) and OOB data is yet unread, only OOB data will be returned. The application can use the ioctlsocket or WSAIoctl SIOCATMARK command to determine whether any more OOB data remains to be read. The from and fromlen parameters are ignored for connection-oriented sockets.&nbsp;</p>
 <p class="Element10">
@@ -192,7 +193,7 @@ Processes OOB data.&nbsp;</div></td></tr></table></div></div>
 <table width="100%" cellspacing="0" cellpadding="0">
 <tr><td width="100%">
 <div class="Element3">
-Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+Internet Direct (Indy) version 10.1.5<br/>Copyright Â© 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
 </td></tr></table></div>
 
 <!-- End Page Footer -->

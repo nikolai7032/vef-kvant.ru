@@ -163,3 +163,16 @@ a.vef-topic:hover, .vef-sitemap button:hover { border-color: var(--vef-link); te
   font: .9rem/1.5 "Segoe UI", sans-serif;
   text-align: start;
 }
+
+.vef-text-label {
+  display: block; box-sizing: border-box; margin: .15rem 0; padding: .5rem .65rem;
+  border: 1px solid var(--vef-border); border-radius: .45rem;
+  color: var(--vef-ink); background: var(--vef-surface);
+  font: 600 .95rem/1.35 "Segoe UI", sans-serif;
+  text-align: center; white-space: normal; overflow-wrap: anywhere;
+}
+a:hover .vef-text-label, a:focus-visible .vef-text-label {
+  border-color: var(--vef-link); text-decoration: underline;
+}
+/* Keep each short navigation label on a single line. */
+a.vef-menu-link { white-space: nowrap; overflow-wrap: normal; }
