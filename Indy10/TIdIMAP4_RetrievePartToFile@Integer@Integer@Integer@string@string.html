@@ -1,0 +1,189 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdIMAP4.RetrievePartToFile Method (Integer, Integer, Integer, string, string)</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="!!OVERLOADED_RetrievePartToFile_TIdIMAP4.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!OVERLOADED_RetrievePartToFile_TIdIMAP4.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdIMAP4_RetrievePartToFile@Integer@string@Integer@string@string.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdIMAP4.RetrievePartToFile Method (Integer, Integer, Integer, string, string)</div>
+<div class="Element7">
+<a href="TIdIMAP4.html">TIdIMAP4 Class</a> | <a href="!!MEMBEROVERVIEW_TIdIMAP4.html">TIdIMAP4 Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Returns,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Returns,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Retrieves and stores a message part for a message in the specified local file.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>function</strong> RetrievePartToFile(
+    <strong>const</strong> AMsgNum: Integer; 
+    <strong>const</strong> APartNum: Integer; 
+    ALength: Integer; 
+    ADestFileNameAndPath: <strong>string</strong>; 
+    AContentTransferEncoding: <strong>string</strong>
+): Boolean; <strong>overload</strong>;</pre></div></div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AMsgNum&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+relative message number for the message.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+APartNum&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+relative part number for the message part.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+ALength&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+size of message part as indicated in the IMAP4 server response.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+ADestFileNameAndPath&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+name of the file (including the optional path) used to store the contents of the message part.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AContentTransferEncoding&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+content transfer encoding expected for the specified message part.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Returns"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Returns');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgReturns">Returns</a></div>
+<div id="divReturns">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Boolean - True on success.</p></div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+RetrievePartToFile is a Boolean function used to <a href="TIdIMAP4_Retrieve@Integer@TIdMessage.html">retrieve</a> a specific message part for the specified message, and to store the message parts contents in the specified local file name.&nbsp;</p>
+<p class="Element10">
+AMsgNum is the relative message number for the message as stored in the currently selected mailbox on the remote IMAP4 server.&nbsp;</p>
+<p class="Element10">
+APartNum is the relative part number for the message part in the structure for the message.&nbsp;</p>
+<p class="Element10">
+ALength is the size of message part as indicated in the IMAP4 server response.&nbsp;</p>
+<p class="Element10">
+ADestFileNameAndPath is the name of the file (including the optional path) used to store the contents of the message part.&nbsp;</p>
+<p class="Element10">
+AContentTransferEncoding is the content transfer encoding expected for the specified message part.&nbsp;</p>
+<p class="Element10">
+Use <a href="TIdIMAP4_RetrieveStructure@Integer@TIdImapMessageParts.html">RetrieveStructure</a> to find the message parts available for a specific message, and the content transfer encoding used for each of the message parts. Use the message part number (the relative position of the message part) and the content transfer encoding when calling RetrievePartToFile.&nbsp;</p>
+<p class="Element10">
+RetrievePartToFile validates the message number in AMsgNum to ensure that it contains a positive non-zero value, and raises an <a href="EIdNumberInvalid.html">EIdNumberInvalid</a> exception if the requirement is not met.&nbsp;</p>
+<p class="Element10">
+RetrievePartToFile validates the message part number in APartNum to ensure that it contains a valid value, and raises an <a href="EIdNumberInvalid.html">EIdNumberInvalid</a> exception if the requirement is not met.&nbsp;</p>
+<p class="Element10">
+RetrievePartToFile requires that <a href="TIdIMAP4_ConnectionState.html">ConnectionState</a> contain the value csSelected, or an <a href="EIdConnectionStateError.html">EIdConnectionStateError</a> exception will be raised. Use <a href="TIdIMAP4_SelectMailBox@String.html">SelectMailBox</a> or <a href="TIdIMAP4_ExamineMailBox@String@TIdMailBox.html">ExamineMailBox</a> to select a mailbox prior to calling RetrievePartToFile.&nbsp;</p>
+<p class="Element10">
+RetrievePartToFile sends the IMAP4 FETCH command to <a href="TIdIMAP4_Retrieve@Integer@TIdMessage.html">retrieve</a> the specified message part, and retrieves the message part content using a <a href="TIdTCPStream.html">TIdTCPStream</a> instance. RetrievePartToFile assigns the event handlers in <a href="TIdIMAP4_OnWorkBeginForPart.html">OnWorkBeginForPart</a>, <a href="TIdIMAP4_OnWorkForPart.html">OnWorkForPart</a>, and <a href="TIdIMAP4_OnWorkEndForPart.html">OnWorkEndForPart</a> to the <a href="TIdTCPStream.html">TIdTCPStream</a> instance to respond to work events occurring during message part retrieval.&nbsp;</p>
+<p class="Element10">
+The return value for the method is True if the message part is successfully retrieved for the specified message. The return value for the method is False if a protocol error response is received (any value other than <a href="IMAP_OK.html">IMAP_OK</a>) or the value in ADestFileNameAndPath is an empty string ('').&nbsp;</p>
+<p class="Element10">
+Please note that the destination file specified in ADestFileNameAndPath will contain the decoded content for the message part after reversing the encoding algorithm specified in AContentTransferEncoding.&nbsp;</p>
+<p class="Element10">
+Use <a href="TIdIMAP4_RetrievePartToFilePeek@Integer@Integer@Integer@string@string.html">RetrievePartToFilePeek</a> or <a href="TIdIMAP4_UIDRetrievePartToFilePeek@String@Integer@Integer@string@string.html">UIDRetrievePartToFilePeek</a> to <a href="TIdIMAP4_Retrieve@Integer@TIdMessage.html">retrieve</a> a message part to a file without affecting the stored message flags for the message.&nbsp;</p>
+<p class="Element10">
+Use <a href="TIdIMAP4_RetrievePart@Integer@Integer@PChar@Integer@string.html">RetrievePart</a> or <a href="TIdIMAP4_UIDRetrievePart@String@Integer@PChar@Integer@string.html">UIDRetrievePart</a> to <a href="TIdIMAP4_Retrieve@Integer@TIdMessage.html">retrieve</a> a message part and to update the stored message flags for the message.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdIMAP4_RetrievePart@Integer@Integer@PChar@Integer@string.html">RetrievePart</a> <a href="TIdIMAP4_RetrieveStructure@Integer@TIdImapMessageParts.html">RetrieveStructure</a> <a href="TIdIMAP4_RetrievePartPeek@Integer@Integer@PChar@Integer@string.html">RetrievePartPeek</a> <a href="TIdIMAP4_RetrievePartToFilePeek@Integer@Integer@Integer@string@string.html">RetrievePartToFilePeek</a> <a href="EIdNumberInvalid.html">EIdNumberInvalid</a> <a href="TIdIMAP4_ConnectionState.html">ConnectionState</a> <a href="EIdConnectionStateError.html">EIdConnectionStateError</a> <a href="TIdIMAP4_SelectMailBox@String.html">SelectMailBox</a> <a href="TIdIMAP4_ExamineMailBox@String@TIdMailBox.html">ExamineMailBox</a> <a href="TIdIMAP4_OnWorkBeginForPart.html">OnWorkBeginForPart</a> <a href="TIdIMAP4_OnWorkForPart.html">OnWorkForPart</a> <a href="TIdIMAP4_OnWorkEndForPart.html">OnWorkEndForPart</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdIMAP4.html">TIdIMAP4 Class</a>, <a href="!!MEMBEROVERVIEW_TIdIMAP4.html">TIdIMAP4 Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

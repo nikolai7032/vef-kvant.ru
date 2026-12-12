@@ -1,0 +1,138 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdHashMessageDigest5 Class</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdHashMessageDigest4_HashValue@TIdStream@Int64@Int64.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!CLASSES.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdHashSHA1.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdHashMessageDigest5 Class</div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('File,Hierarchy,Description,See_Also', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('File,Hierarchy,Description,See_Also', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Implements the MD5 message digest encryption algorithm.</p></div>
+</div>
+<a name="File"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('File');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgFile">File</a></div>
+<div id="divFile">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="IdHashMessageDigest_pas.html">IdHashMessageDigest</a></p></div>
+</div>
+</div>
+<a name="Hierarchy"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Hierarchy');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgHierarchy">Hierarchy</a></div>
+<div id="divHierarchy">
+<div class="Element151"><div class="Element150"><pre class="Element150"><img src="TIdHashMessageDigest5.png.webp" border="0" alt="" title="" usemap="#TIdHashMessageDigest5"><map class="Element150" name="TIdHashMessageDigest5"><area class="Element150" shape="rect" coords="111,0,165,15" href="TIdHash.html"><area class="Element150" shape="rect" coords="195,0,264,15" href="TIdHash128.html"><area class="Element150" shape="rect" coords="294,0,410,15" href="TIdHashMessageDigest.html"><area class="Element150" shape="rect" coords="440,0,561,15" href="TIdHashMessageDigest4.html"><area class="Element150" shape="rect" coords="591,0,712,15" href="TIdHashMessageDigest5.html"></map></pre></div></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100">TIdHashMessageDigest5 = <strong>class</strong>(TIdHashMessageDigest4);</pre></div></div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+TIdHashMessageDigest5 is a <a href="TIdHashMessageDigest.html">TIdHashMessageDigest</a> descendant that implements the RSA-MD5 encryption algorithm as described in the Internet Standards document:&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc1321.txt"> RFC 1321 - The MD5 Message-Digest Algorithm </a>&nbsp;</p>
+<p class="Element10">
+TIdHashMessageDigest5 implements the MD5 algorithm used for digital signature applications, where a large file must be &quot;compressed&quot; in a secure manner before being encrypted with a private (secret) key under a public-key cryptosystem such as RSA. The RSA-MD5 algorithm takes an input message of an arbitrary length and produces a 128-bit &quot;fingerprint&quot; or &quot;message digest&quot; of the input.&nbsp;</p>
+<p class="Element10">
+The MD5 algorithm is an extension of the MD4 message-digest algorithm. MD5 is slightly slower than MD4, but is more &quot;conservative&quot; in design. MD5 exists to compensate for potential security holes that exist in MD4. The MD5 algorithm differs from MD4 in the following ways:&nbsp;</p>
+<p class="Element10">
+A fourth round operation is added to the algorithm. Each step now has a unique additive constant. Rounding in second step of the algorithm has been made less symmetrical than it's MD4 predecessor. Each step accumulates the result of the previous step promoting an &quot;avalanche effect&quot;. The input word order in rounds 2 and 3 is changed to make these patterns less predictable and repetitive. The shift amounts in each round have been approximately optimized, to yield a faster &quot;avalanche effect.&quot; The shifts in each of the rounds is distinct.&nbsp;</p>
+<p class="Element10">
+TIdHashMessageDigest5 can be used in various cryptography implementations that require the RSA-MD5 algorithm. Some MD5 implementations are described in the following documents:&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc1828.txt"> RFC 1828 - IP Authentication using Keyed MD5 </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc1864.txt"> RFC 1864 - The Content-MD5 Header Field </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc2082.txt"> RFC 2082 - RIP-2 MD5 Authentication </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc2085.txt"> RFC 2085 - HMAC-MD5 IP Authentication with Replay Prevention </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc2385.txt"> RFC 2385 - Protection of BGP Sessions via the TCP MD5 Signature Option </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc2537.txt"> RFC 2537 - RSA/MD5 KEYs and SIGs in the Domain Name System (DNS) </a>&nbsp;</p>
+<p class="Element10">
+The MD5 algorithm has been placed in the public domain.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdHashMessageDigest.html">TIdHashMessageDigest</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdHashMessageDigest2.html">TIdHashMessageDigest2</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdHashMessageDigest4.html">TIdHashMessageDigest4</a>&nbsp;</p>
+<p class="Element10">
+ <a href="IndySupport.html">IndySupport</a></p></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

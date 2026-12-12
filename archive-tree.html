@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Архив — Vef-Kvant</title>
+  <link rel="stylesheet" href="vef-theme.css">
+  <script src="vef-theme.js" defer></script>
+  <script src="archive-tree-data.js" defer></script>
+  <script src="archive-members-1.js" defer></script>
+  <script src="archive-members-2.js" defer></script>
+  <script src="archive-members-3.js" defer></script>
+  <script src="archive-members-4.js" defer></script>
+  <script src="archive-members-5.js" defer></script>
+  <script src="archive-member-status.js" defer></script>
+  <script src="archive-tree.js" defer></script>
+  <style>
+    main { max-width: 62rem; margin: 2rem auto; padding: 0 1rem; }
+    #tree-search { box-sizing: border-box; display: block; width: min(100%, 34rem); margin: .35rem 0 1rem; padding: .55rem; font: inherit; }
+    #tree-results, #tree-results ul { list-style: none; padding-inline-start: 1.15rem; }
+    #tree-results { padding-inline-start: 0; overflow-wrap: anywhere; }
+    #tree-results li { margin: .4rem 0; }
+    #tree-results summary { cursor: pointer; }
+    #tree-collapse { margin-inline-start: .6rem; padding: .35rem .65rem; font: inherit; cursor: pointer; }
+    .tree-format { display: inline-block; margin-inline-start: .45rem; padding: .08em .38em; border-radius: .3em; background: #e5e7eb; color: #222; font: 700 .70em system-ui, sans-serif; }
+    .tree-format[data-format="archive"] { background: #d6e5ff; color: #16386f; }
+    .tree-format[data-format="document"] { background: #d4efdf; color: #174937; }
+    .tree-format[data-format="program"] { background: #ffe3c4; color: #653107; }
+    .tree-format[data-format="image"] { background: #eddcff; color: #512672; }
+    .tree-branch-nav { margin: .6rem 0 .6rem 1.15rem; }
+    .tree-branch-nav button, .tree-to-top { padding: .4rem .65rem; font: inherit; color: inherit; background: transparent; border: 1px solid currentColor; border-radius: .35rem; cursor: pointer; }
+    .tree-to-top { position: fixed; inset-inline-end: 1rem; inset-block-end: 1rem; z-index: 2; background: Canvas; color: CanvasText; }
+    #tree-results { padding-block-end: 3rem; }
+    .tree-id { margin-inline-start: .55rem; font-size: .75rem; }
+    .tree-path { display: block; font-size: .85rem; }
+    #tree-results.hide-ids .tree-id { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav><a href="index.html">На главную</a> · <a href="sitemap-generator.html">Генератор sitemap.xml</a></nav>
+    <h1 id="archive-top" tabindex="-1">Архив</h1>
+    <p>Откройте папку или найдите файл по названию. Ссылки на скачивание появятся после размещения материалов в Internet Archive.</p>
+    <label for="tree-search">Поиск по названию, пути или ID</label>
+    <input id="tree-search" type="search" autocomplete="off">
+    <label><input id="tree-show-ids" type="checkbox"> Показать идентификаторы</label>
+    <button id="tree-collapse" type="button">Свернуть всё</button>
+    <p id="tree-status" role="status"></p>
+    <ul id="tree-results" class="hide-ids"></ul>
+    <noscript>Для раскрытия папок и поиска включите JavaScript.</noscript>
+    <a class="tree-to-top" href="#archive-top">↑ Наверх</a>
+  </main>
+</body>
+</html>
+
+

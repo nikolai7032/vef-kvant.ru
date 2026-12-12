@@ -1,0 +1,177 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdMessage.LoadFromStream Method</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdMessage_LoadFromFile@string@Boolean.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!MEMBERTYPE_Methods_TIdMessage.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdMessage_ProcessHeaders.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdMessage.LoadFromStream Method</div>
+<div class="Element7">
+<a href="TIdMessage.html">TIdMessage Class</a> | <a href="!!MEMBEROVERVIEW_TIdMessage.html">TIdMessage Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Description,Exceptions,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Description,Exceptions,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Loads message headers and message parts from an input stream.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>procedure</strong> LoadFromStream(
+    AStream: TIdStream; 
+    <strong>const</strong> AHeadersOnly: Boolean = False
+);</pre></div></div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AStream&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Source used to read headers and message parts.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AHeadersOnly&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Indicates if only headers should be loaded. Default value is False.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+LoadFromStream is a procedure that allows loading of headers and optional message parts for the <a href="TIdMessage.html">TIdMessage</a> instance from the stream identified in AStream.&nbsp;</p>
+<p class="Element10">
+AStream is a <a href="TIdStream.html">TIdStream</a> descendant and represents the data source that will be used read values to be stored in the message instance. AStream can be any TStream descendant suitable for use in the as the input stream in a <a href="TIdIOHandlerStream.html">TIdIOHandlerStream</a> instance.&nbsp;</p>
+<p class="Element10">
+The current position in AStream is not changed at any time during the LoadFromStream method. LoadFromStream uses the current stream position to perform the physical input operation, and leaves the stream at the position following the read operation.&nbsp;</p>
+<p class="Element10">
+AHeadersOnly indicates if only message headers should be loaded for the message instance. When AHeadersOnly is False, the entire message including all <a href="TIdMessage_Headers.html">Headers</a> and <a href="TIdMessage_MessageParts.html">MessageParts</a> will be loaded from AStream.&nbsp;</p>
+<p class="Element10">
+LoadFromStream creates an instance of <a href="TIdMessageClient.html">TIdMessageClient</a>, and calls <a href="TIdMessageClient_ProcessMessage@TIdMessage@Boolean.html">TIdMessageClient.ProcessMessage</a> to perform the physical input required to load values into the message instance. The <a href="TIdMessageClient.html">TIdMessageClient</a> instance is freed prior to exiting from the method.&nbsp;</p>
+<p class="Element10">
+Both <a href="TIdMessage_LoadFromFile@string@Boolean.html">LoadFromFile</a> and LoadFromStream are designed to handle messages written using the <a href="TIdMessage_SaveToStream@TIdStream@Boolean.html">SaveToStream</a> or SavedToFile methods in the Indy <a href="TIdMessage.html">TIdMessage</a> component. These methods <a href="TIdBaseComponent_Create@TComponent.html">create</a> an encoded version of the message contents that matches the protocol tranmissions used when the message is transmitted using <a href="TIdSMTP.html">TIdSMTP</a> including the message terminator characters (CRLF.CRLF). If you are trying to import .EML message files from MS Outlook Express, or another email client, make sure that the text file contains the message terminator sequence. An exception will be raised if <a href="TIdMessage_LoadFromFile@string@Boolean.html">LoadFromFile</a> or LoadFromStream are used to load files that do not include the message terminator sequence.</p></div>
+</div>
+</div>
+<a name="Exceptions"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Exceptions');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgExceptions">Exceptions</a></div>
+<div id="divExceptions">
+<div class="Element11">
+<div class="Element10">
+<div class="Element312">
+<div class="TableDiv">
+<table cellspacing="0" class="Table4">
+<tr>
+<td class="Element300" valign="top" width="34%">
+<div class="Element301">
+Exceptions&nbsp;</div></td><td class="Element304" valign="top" width="66%">
+<div class="Element305">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element302" valign="top" width="34%">
+<div class="Element303">
+<a href="EIdMessageCannotLoad.html">EIdMessageCannotLoad</a>&nbsp;</div></td><td class="Element306" valign="top" width="66%">
+<div class="Element307">
+Raised with the message <a href="RSIdMessageCannotLoad.html">RSIdMessageCannotLoad</a> when the specified file name does not exist.<br>&nbsp;</div></td></tr><tr>
+<td class="Element302" valign="top" width="34%">
+<div class="Element303">
+<a href="EIdException.html">EIdException</a>&nbsp;</div></td><td class="Element306" valign="top" width="66%">
+<div class="Element307">
+Raised with the message <a href="RSMsgClientUnkownMessagePartType.html">RSMsgClientUnkownMessagePartType</a> when an unknown message part type is encountered when processing the body of a message part.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdMessage_MessageParts.html">TIdMessage.MessageParts</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdMessage_Headers.html">TIdMessage.Headers</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdIOHandlerStream.html">TIdIOHandlerStream</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdMessageClient.html">TIdMessageClient</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdMessage.html">TIdMessage Class</a>, <a href="!!MEMBEROVERVIEW_TIdMessage.html">TIdMessage Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

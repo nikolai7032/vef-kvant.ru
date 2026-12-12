@@ -1,0 +1,223 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdMessage.GenerateHeader Method</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdMessage_ExtractCharSet@string.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!MEMBERTYPE_Methods_TIdMessage.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdMessage_InitializeISO@TTransfer@Char@String.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdMessage.GenerateHeader Method</div>
+<div class="Element7">
+<a href="TIdMessage.html">TIdMessage Class</a> | <a href="!!MEMBEROVERVIEW_TIdMessage.html">TIdMessage Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Creates the list of headers for the message.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>procedure</strong> GenerateHeader;</pre></div></div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+GenerateHeader is a procedure used to <a href="TIdBaseComponent_Create@TComponent.html">create</a> and populate the MIME-encoded list of message headers in <a href="TIdMessage_LastGeneratedHeaders.html">LastGeneratedHeaders</a>.&nbsp;</p>
+<p class="Element10">
+A number of operations are performed in GenerateHeader to prepare for generating headers for the message.&nbsp;</p>
+<p class="Element10">
+<a href="TIdMessage_MessageParts.html">MessageParts</a> are counted to update the value used when comparing the <a href="TIdMessage_Encoding.html">Encoding</a> and content transfer encodings for the message and message parts.&nbsp;</p>
+<p class="Element10">
+If the encoding is meDefault, the user wants to automatically determine the encoding mechanism based on values found in the message and message parts.&nbsp;</p>
+<p class="Element10">
+If there are no attachments, the simplest type, just the headers followed by the message body: UU does this for us (note there are no attachments, picking meUU will not generate any UU-encoded message content).&nbsp;</p>
+<p class="Element10">
+When are attachments, the default encoding used is MIME-encoding.&nbsp;</p>
+<p class="Element10">
+GenerateHeader compares the <a href="TIdMessage_Encoding.html">Encoding</a> for the message to the content tranfer encoding used for any <a href="TIdMessage_MessageParts.html">MessageParts</a>. Any unexpected content transfer encoding values are converted to 'base64'. If the message sahould not support attachments in an encoded body, the content transfer encoding for the message is cleared.&nbsp;</p>
+<p class="Element10">
+For MIME-encoded messages, the <a href="TIdMessage_ContentType.html">ContentType</a> is determined for any omitted content type, and the <a href="TIdMessage_MIMEBoundary.html">MIMEBoundary</a> for the message is generated.&nbsp;</p>
+<p class="Element10">
+GenerateHeader uses the message encoders for the message parts to initialize the headers for message. If a message encoder contains a Charset value, it is appended to <a href="TIdMessage_ContentType.html">ContentType</a>.&nbsp;</p>
+<p class="Element10">
+If <a href="TIdMessage_Encoding.html">Encoding</a> contains a value other than meMIME, and the message has multipart/related or multipart/alternative message parts, an <a href="EIdMessageException.html">EIdMessageException</a> will be raised.&nbsp;</p>
+<p class="Element10">
+GenerateHeader calls <a href="TIdMessage_InitializeISO@TTransfer@Char@String.html">InitializeISO</a> to determine the encoding used for headers in the message, and adjust the character set based on IdCharactersetNames.&nbsp;</p>
+<p class="Element10">
+<a href="TIdMessage_LastGeneratedHeaders.html">LastGeneratedHeaders</a> is cleared, and any existing values in <a href="TIdMessage_Headers.html">Headers</a> is assigned to the <a href="TIdMessage_LastGeneratedHeaders.html">LastGeneratedHeaders</a> property.&nbsp;</p>
+<p class="Element10">
+The message headers handled in GenerateHeader and added to <a href="TIdMessage_LastGeneratedHeaders.html">LastGeneratedHeaders</a>, includes:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdMessage_From.html">From</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdMessage_Subject.html">Subject</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+To&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+Cc&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+Bcc&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+Newsgroups&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+In-Reply-To&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+Content-Type&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+MIME-<a href="TIdBaseComponent_Version.html">Version</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+Content-Transfer-<a href="TIdMessage_Encoding.html">Encoding</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdMessage_Sender.html">Sender</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+Reply-To&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdMessage_Organization.html">Organization</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+Disposition-Notification-To&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdMessage_References.html">References</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdMessage_Date.html">Date</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+X-<a href="TIdMessage_Priority.html">Priority</a>&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+GenerateHeader performs special processing for the values used in some headers in <a href="TIdMessage_LastGeneratedHeaders.html">LastGeneratedHeaders</a>.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+Header Processing&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+&nbsp;</p><div class="Element15">
+---------------------------- ----------------------------------------</div>
+<p class="Element68">
+&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+&quot;In-Reply-To:&quot; Header will contain the value in the <a href="TIdMessage_Subject.html">Subject</a> property when <a href="TIdMessage_InReplyTo.html">InReplyTo</a> is an empty string.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+&quot;MIME-<a href="TIdBaseComponent_Version.html">Version</a>:&quot; Assigned the value &quot;1.0&quot; only when the encoding is resolved to meMIME.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+&quot;Content-Transfer-<a href="TIdMessage_Encoding.html">Encoding</a>:&quot; Assigned only when the encoding is resolved to meMIME.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+&quot;<a href="TIdMessage_Date.html">Date</a>:&quot; Assigned the current date and time when <a href="TIdMessage_UseNowForDate.html">UseNowForDate</a> is True, or the value in the <a href="TIdMessage_Date.html">Date</a> property when <a href="TIdMessage_UseNowForDate.html">UseNowForDate</a> is False.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+&quot;X-<a href="TIdMessage_Priority.html">Priority</a>:&quot; Omitted when the the <a href="TIdMessage_Priority.html">Priority</a> property contains the value mpNormal.&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+GenerateHeader appends any existing values in <a href="TIdMessage_ExtraHeaders.html">ExtraHeaders</a> to <a href="TIdMessage_LastGeneratedHeaders.html">LastGeneratedHeaders</a> to capture the headers values that may have been created by a UA. Duplicate header names are permitted.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdHeaderList.html">TIdHeaderList</a>&nbsp;</p>
+<p class="Element10">
+ <a href="EIdMessageException.html">EIdMessageException</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdMessage.html">TIdMessage Class</a>, <a href="!!MEMBEROVERVIEW_TIdMessage.html">TIdMessage Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

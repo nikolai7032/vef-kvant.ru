@@ -1,0 +1,150 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdIMAP4.InternalRetrieveStructure Method</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdIMAP4_GetUID@Integer@string.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!MEMBERTYPE_Methods_TIdIMAP4.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdIMAP4_KeepAlive.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdIMAP4.InternalRetrieveStructure Method</div>
+<div class="Element7">
+<a href="TIdIMAP4.html">TIdIMAP4 Class</a> | <a href="!!MEMBEROVERVIEW_TIdIMAP4.html">TIdIMAP4 Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Returns,Description,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Returns,Description,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Retrieves the body structure for a specified message.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>function</strong> InternalRetrieveStructure(
+    <strong>const</strong> AMsgNum: Integer; 
+    AMsg: TIdMessage; 
+    AParts: TIdImapMessageParts
+): Boolean;</pre></div></div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AMsgNum&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Relative message number for the requested message.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AMsg&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Message instance to store FETCH results from the server.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AParts&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Message parts that represent the body structure for the message.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Returns"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Returns');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgReturns">Returns</a></div>
+<div id="divReturns">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Boolean - True on success.</p></div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+InternalRetrieveStructure is a Boolean function used to implement retrieving the body structure for the relative message number specified in AMsgNum. InternalRetrieveStructure is used in the implementation of the <a href="TIdIMAP4_RetrieveStructure@Integer@TIdImapMessageParts.html">RetrieveStructure</a> method.&nbsp;</p>
+<p class="Element10">
+AMsg is the <a href="TIdMessage.html">TIdMessage</a> instance to use for retrieving the contents of the specified message.&nbsp;</p>
+<p class="Element10">
+AParts is a <a href="TIdImapMessageParts.html">TIdImapMessageParts</a> instance used to store the message parts that represent the BODYSTRUCTURE response from the IMAP4 server.&nbsp;</p>
+<p class="Element10">
+InternalRetrieveStructure requires <a href="TIdIMAP4_ConnectionState.html">ConnectionState</a> to contain the value csSelected, indicating a mailbox has been previously selected using <a href="TIdIMAP4_SelectMailBox@String.html">SelectMailBox</a>, or an <a href="EIdConnectionStateError.html">EIdConnectionStateError</a> exception is raised.&nbsp;</p>
+<p class="Element10">
+InternalRetrieveStructure uses <a href="TIdIMAP4_SendCmd@string@array_of_String.html">SendCmd</a> to send the IMAP4 FETCH command with the specified message number and the BODYSTRUCTURE argument. When a successful FETCH response is received, values in <a href="TIdTCPConnection_LastCmdResult.html">LastCmdResult</a> are parsed to store message parts that represent the body structure in AParts.&nbsp;</p>
+<p class="Element10">
+The return value for the method is True if the body structure for the specified message number is successfully retrieved using the method.</p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdIMAP4.html">TIdIMAP4 Class</a>, <a href="!!MEMBEROVERVIEW_TIdIMAP4.html">TIdIMAP4 Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

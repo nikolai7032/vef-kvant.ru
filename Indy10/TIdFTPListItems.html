@@ -1,0 +1,136 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdFTPListItems Class</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdFTPListItem_SizeAvail.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!CLASSES.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="!!MEMBEROVERVIEW_TIdFTPListItems.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdFTPListItems Class</div>
+<div class="Element7">
+<a href="!!MEMBERTYPE_Methods_TIdFTPListItems.html">TIdFTPListItems Methods</a> | <a href="!!MEMBERTYPE_Properties_TIdFTPListItems.html">TIdFTPListItems Properties</a> | <a href="!!MEMBEROVERVIEW_TIdFTPListItems.html">TIdFTPListItems Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('File,Hierarchy,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('File,Hierarchy,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Implements a container for items used in the structured directory listing in the Indy FTP client.</p></div>
+</div>
+<a name="File"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('File');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgFile">File</a></div>
+<div id="divFile">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="IdFTPList_pas.html">IdFTPList</a></p></div>
+</div>
+</div>
+<a name="Hierarchy"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Hierarchy');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgHierarchy">Hierarchy</a></div>
+<div id="divHierarchy">
+<div class="Element151"><div class="Element150"><pre class="Element150"><img src="TIdFTPListItems.png.webp" border="0" alt="" title="" usemap="#TIdFTPListItems"><map class="Element150" name="TIdFTPListItems"><area class="Element150" shape="rect" coords="103,0,191,15" href="TIdFTPListItems.html"></map></pre></div></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100">TIdFTPListItems = <strong>class</strong>(TIdCollection);</pre></div></div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+TIdFTPListItems is a <a href="TIdCollection.html">TIdCollection</a> descendant that implements a container for items used in the structured directory listing in the Indy FTP client.&nbsp;</p>
+<p class="Element10">
+TIdFTPListItems is used to access, store, and maintain <a href="TIdFTPListItem.html">TIdFTPListItem</a> instances in the collection created using the <a href="TIdFTPListItems_Add.html">Add</a> method. TIdFTPListItems provides indexed access to the <a href="TIdFTPListItems_Items.html">Items</a> in the collection by their ordinal position, and also allows locating a specific <a href="TIdFTPListItem.html">TIdFTPListItem</a> object instance using the <a href="TIdFTPListItems_IndexOf@TIdFTPListItem.html">IndexOf</a> method.&nbsp;</p>
+<p class="Element10">
+TIdFTPListItems introduces the <a href="TIdFTPListItems_DirectoryName.html">DirectoryName</a> property that can be used to identify the directory on the remote FTP server represented by <a href="TIdFTPListItems_Items.html">Items</a> in the collection.&nbsp;</p>
+<p class="Element10">
+TIdFTPListItems is the type used to implement the DirectoryListing property in the <a href="TIdFTP.html">TIdFTP</a> client.&nbsp;</p>
+<p class="Element10">
+TIdFTPListItems instances are also passed as an argument to the ExtListItem and OnCreateFTPList methods in the FTP client.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdCollection.html">TIdCollection</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTPListItem.html">TIdFTPListItem</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTP_DirectoryListing.html">TIdFTP.DirectoryListing</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTP_ListParserClass.html">TIdFTP.ListParserClass</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTP_ExtListItem@TIdFTPListItems@String.html">TIdFTP.ExtListItem</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTP_OnCreateFTPList.html">TIdFTP.OnCreateFTPList</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="!!MEMBERTYPE_Methods_TIdFTPListItems.html">TIdFTPListItems Methods</a>, <a href="!!MEMBERTYPE_Properties_TIdFTPListItems.html">TIdFTPListItems Properties</a>, <a href="!!MEMBEROVERVIEW_TIdFTPListItems.html">TIdFTPListItems Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

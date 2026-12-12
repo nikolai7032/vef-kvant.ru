@@ -1,0 +1,575 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>IdFTPServer.pas</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="IdFTPListTypes_pas.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!FILES.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="IdFTPServerContextBase_pas.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+IdFTPServer.pas</div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Description,See_Also,Classes,Enumerations,Types,Constants,Legend', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Description,See_Also,Classes,Enumerations,Types,Constants,Legend', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Contains Classes, Types, and Constants needed to implement a multithreaded FTP server framework.</p></div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+IdFTPServer.pas contains Classes, Types, and Constants needed to implement a multithreaded FTP server framework, as defined in the Internet Standards documents:&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc959.txt"> RFC 959 - File Transfer Protocol [FTP] </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc2228.txt"> RFC 2228 - FTP Security Extensions </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc2389.txt"> RFC 2389 - Feature negotiation mechanism for the File Transfer Protocol </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc2428.txt"> RFC 2428 - FTP Extensions for IPv6 and NATs </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc2640.txt"> RFC 2640 - FTP Internalization </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.ietf.org/internet-drafts/draft-ietf-ftpext-mlst-16.txt"> IETF Draft Extensions to FTP </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www1.ietf.org/internet-drafts/draft-preston-ftpext-deflate-02.txt"> Deflate transmission mode for FTP </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.ietf.org/internet-drafts/draft-murray-auth-ftp-ssl-14.txt"> Securing FTP with TLS </a>&nbsp;</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="IndySupport.html">IndySupport</a>&nbsp;</p>
+<p class="Element10">
+ <a href="IdCmdTCPServer_pas.html">IdCmdTCPServer.pas</a>&nbsp;</p>
+<p class="Element10">
+ <a href="IdFTP_pas.html">IdFTP.pas</a></p></div>
+</div>
+</div>
+<a name="Classes"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Classes');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgClasses">Classes</a></div>
+<div id="divClasses">
+<div class="Element11">
+<div class="Element10">
+<div class="Element212">
+<div class="TableDiv">
+<table cellspacing="0" class="Table0">
+<tr>
+<td class="Element200" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element201">
+ &nbsp;</div></td><td class="Element200" valign="top" width="24%">
+<div class="Element201">
+Name&nbsp;</div></td><td class="Element204" valign="top" width="66%">
+<div class="Element205">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="EIdFTPBoundPortMaxGreater.html">EIdFTPBoundPortMaxGreater</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="EIdFTPBoundPortMinLess.html">EIdFTPBoundPortMinLess</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="EIdFTPCannotBeNegative.html">EIdFTPCannotBeNegative</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="EIdFTPImplicitTLSRequiresSSL.html">EIdFTPImplicitTLSRequiresSSL</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="EIdFTPServerException.html">EIdFTPServerException</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="EIdFTPServerNoOnListDirectory.html">EIdFTPServerNoOnListDirectory</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdDataChannel.html">TIdDataChannel</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdFTPSecurityOptions.html">TIdFTPSecurityOptions</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdFTPServer.html">TIdFTPServer</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdFTPServerContext.html">TIdFTPServerContext</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Enumerations"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Enumerations');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgEnumerations">Enumerations</a></div>
+<div id="divEnumerations">
+<div class="Element11">
+<div class="Element10">
+<div class="Element212">
+<div class="TableDiv">
+<table cellspacing="0" class="Table0">
+<tr>
+<td class="Element200" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element201">
+ &nbsp;</div></td><td class="Element200" valign="top" width="24%">
+<div class="Element201">
+Name&nbsp;</div></td><td class="Element204" valign="top" width="66%">
+<div class="Element205">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_enum.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdFTPDirFormat.html">TIdFTPDirFormat</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_enum.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdFTPOperation.html">TIdFTPOperation</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_enum.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdFTPPathProcessing.html">TIdFTPPathProcessing</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_enum.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdFTPTelnetState.html">TIdFTPTelnetState</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_enum.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdMLSDAttr.html">TIdMLSDAttr</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Types"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Types');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgTypes">Types</a></div>
+<div id="divTypes">
+<div class="Element11">
+<div class="Element10">
+<div class="Element212">
+<div class="TableDiv">
+<table cellspacing="0" class="Table0">
+<tr>
+<td class="Element200" valign="top" width="34%">
+<div class="Element201">
+Name&nbsp;</div></td><td class="Element204" valign="top" width="66%">
+<div class="Element205">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TIdMLSDAttrs.html">TIdMLSDAttrs</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TIdOnBanner.html">TIdOnBanner</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TIdOnClientID.html">TIdOnClientID</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TIdOnFTPStatEvent.html">TIdOnFTPStatEvent</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TIdOnGetCustomListFormat.html">TIdOnGetCustomListFormat</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TIdOnMLST.html">TIdOnMLST</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TIdOnPASV.html">TIdOnPASV</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnAfterUserLoginEvent.html">TOnAfterUserLoginEvent</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnCacheChecksum.html">TOnCacheChecksum</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnCheckFileEvent.html">TOnCheckFileEvent</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnCheckSumFile.html">TOnCheckSumFile</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnCombineFiles.html">TOnCombineFiles</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnCustomListDirectoryEvent.html">TOnCustomListDirectoryEvent</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnCustomPathProcess.html">TOnCustomPathProcess</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnDataPortBind.html">TOnDataPortBind</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnDirectoryEvent.html">TOnDirectoryEvent</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnFileEvent.html">TOnFileEvent</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnFTPUserLoginEvent.html">TOnFTPUserLoginEvent</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnGetFileDateEvent.html">TOnGetFileDateEvent</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnGetFileSizeEvent.html">TOnGetFileSizeEvent</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnListDirectoryEvent.html">TOnListDirectoryEvent</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnRenameFileEvent.html">TOnRenameFileEvent</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnRetrieveFileEvent.html">TOnRetrieveFileEvent</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnSetATTRIB.html">TOnSetATTRIB</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnSetFileDateEvent.html">TOnSetFileDateEvent</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnSiteCHGRP.html">TOnSiteCHGRP</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnSiteCHMOD.html">TOnSiteCHMOD</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnSiteCHOWN.html">TOnSiteCHOWN</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnSiteUMASK.html">TOnSiteUMASK</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnSiteUTIME.html">TOnSiteUTIME</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnStoreFileEvent.html">TOnStoreFileEvent</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TOnVerifyChecksum.html">TOnVerifyChecksum</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Constants"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Constants');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgConstants">Constants</a></div>
+<div id="divConstants">
+<div class="Element11">
+<div class="Element10">
+<div class="Element212">
+<div class="TableDiv">
+<table cellspacing="0" class="Table0">
+<tr>
+<td class="Element200" valign="top" width="34%">
+<div class="Element201">
+Name&nbsp;</div></td><td class="Element204" valign="top" width="66%">
+<div class="Element205">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="AAlwaysValidOpts.html">AAlwaysValidOpts</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="DEF_DIRFORMAT.html">DEF_DIRFORMAT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="DEF_FTP_BLOCK_ALL_PORTS.html">DEF_FTP_BLOCK_ALL_PORTS</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="DEF_FTP_DISABLE_STAT.html">DEF_FTP_DISABLE_STAT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="DEF_FTP_DISABLE_SYST.html">DEF_FTP_DISABLE_SYST</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="DEF_FTP_HIDE_INVALID_USER.html">DEF_FTP_HIDE_INVALID_USER</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="DEF_FTP_IMPLICIT_FTP.html">DEF_FTP_IMPLICIT_FTP</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="DEF_FTP_INVALIDPASS_DELAY.html">DEF_FTP_INVALIDPASS_DELAY</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="DEF_FTP_NO_RESERVED_PORTS.html">DEF_FTP_NO_RESERVED_PORTS</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="DEF_FTP_PASSWORDATTEMPTS.html">DEF_FTP_PASSWORDATTEMPTS</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="DEF_FTP_PASV_SAME_IP.html">DEF_FTP_PASV_SAME_IP</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="DEF_FTP_PERMIT_CCC.html">DEF_FTP_PERMIT_CCC</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="DEF_FTP_PORT_SAME_IP.html">DEF_FTP_PORT_SAME_IP</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="DEF_FTP_REPORT_EX_MSG.html">DEF_FTP_REPORT_EX_MSG</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="DEF_PASV_BOUND_MAX.html">DEF_PASV_BOUND_MAX</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="DEF_PASV_BOUND_MIN.html">DEF_PASV_BOUND_MIN</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="DEF_PATHPROCESSING.html">DEF_PATHPROCESSING</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="Id_DEF_AllowAnon.html">Id_DEF_AllowAnon</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="Id_DEF_PassStrictCheck.html">Id_DEF_PassStrictCheck</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SYST_ID_NT.html">SYST_ID_NT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SYST_ID_UNIX.html">SYST_ID_UNIX</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Legend"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Legend');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgLegend">Legend</a></div>
+<div id="divLegend">
+<div class="Element11">
+<div class="Element10">
+<div class="Element212">
+<div class="TableDiv">
+<table cellspacing="0" class="Table2">
+<tr>
+<td class="Element202" valign="top" width="50%">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element206" valign="top" width="50%">
+<div class="Element207">
+Class&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="50%">
+<div class="Element203">
+<img src="indicator_enum.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element206" valign="top" width="50%">
+<div class="Element207">
+Enumeration&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

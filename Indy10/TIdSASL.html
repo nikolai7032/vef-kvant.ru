@@ -1,0 +1,166 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdSASL Class</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdRSHServer_OnCommand.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!CLASSES.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="!!MEMBEROVERVIEW_TIdSASL.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdSASL Class</div>
+<div class="Element7">
+<a href="!!MEMBERTYPE_Methods_TIdSASL.html">TIdSASL Methods</a> | <a href="!!MEMBERTYPE_Properties_TIdSASL.html">TIdSASL Properties</a> | <a href="!!MEMBEROVERVIEW_TIdSASL.html">TIdSASL Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('File,Hierarchy,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('File,Hierarchy,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Implements a framework supporting the Simple Authentication and Security Layer (SASL).</p></div>
+</div>
+<a name="File"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('File');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgFile">File</a></div>
+<div id="divFile">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="IdSASL_pas.html">IdSASL</a></p></div>
+</div>
+</div>
+<a name="Hierarchy"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Hierarchy');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgHierarchy">Hierarchy</a></div>
+<div id="divHierarchy">
+<div class="Element151"><div class="Element150"><pre class="Element150"><img src="TIdSASL.png.webp" border="0" alt="" title="" usemap="#TIdSASL"><map class="Element150" name="TIdSASL"><area class="Element150" shape="rect" coords="139,0,257,15" href="TIdInitializerComponent.html"><area class="Element150" shape="rect" coords="287,0,388,15" href="TIdBaseComponent.html"><area class="Element150" shape="rect" coords="418,0,474,15" href="TIdSASL.html"></map></pre></div></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100">TIdSASL = <strong>class</strong>(TIdBaseComponent);</pre></div></div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+TIdSASL is a <a href="TIdBaseComponent.html">TIdBaseComponent</a> descendant that implements a framework in support of the Simple Authentication and Security Layer (SASL), as described in the Internet Standards documents:&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc2222.txt"> RFC 2222 - Simple Authentication and Security Layer (SASL) </a>&nbsp;</p>
+<p class="Element10">
+The Simple Authentication and Security Layer (SASL) is a method for adding authentication support to connection-based protocols. To use SASL, a protocol includes a command for identifying and authenticating a user to a server and for optionally negotiating a security layer for subsequent protocol interactions.&nbsp;</p>
+<p class="Element10">
+SASL commands require an argument identifying a SASL mechanism. SASL mechanisms are named by strings, from 1 to 20 characters in length, consisting of upper-case letters, digits, hyphens, and/or underscores.&nbsp;</p>
+<p class="Element10">
+SASL mechanism names must be registered with the <a href="IANA.html">IANA</a>. The current list of registered SASL mechanisms can be located at:&nbsp;</p>
+<p class="Element10">
+<a href="http://www.iana.org/assignments/sasl-mechanisms"> IANA Official Simple Authentication and Security Layer Mechanisms </a>&nbsp;</p>
+<p class="Element10">
+SASL protocol exchanges involve a series of server challenges and client responses that are specific to the requested authentication mechanism. The challenges and responses are defined by the mechanisms as binary tokens of arbitrary length. The protocol profile specifies how these binary tokens are then encoded for transfer over the connection.&nbsp;</p>
+<p class="Element10">
+After receiving the authentication command or any client response, a server may issue a challenge, indicate failure, or indicate completion. The protocol's profile specifies how the server indicates which of the above it is doing.&nbsp;</p>
+<p class="Element10">
+After receiving a challenge, a client may issue a response or abort the exchange. The protocol's profile specifies how the client indicates which of the above it is doing.&nbsp;</p>
+<p class="Element10">
+During the authentication protocol exchange, the mechanism performs authentication, transmits an authorization identity (frequently known as a userid) from the client to server, and negotiates the use of a mechanism-specific security layer. If the use of a security layer is agreed upon, then the mechanism must also define or negotiate the maximum cipher-text buffer size that each side is able to receive.&nbsp;</p>
+<p class="Element10">
+The transmitted authorization identity may be different than the identity in the client's authentication credentials. This permits agents such as proxy servers to authenticate using their own credentials, yet request the access privileges of the identity for which they are proxying. With any mechanism, transmitting an authorization identity of the empty string directs the server to derive an authorization identity from the client's authentication credentials.&nbsp;</p>
+<p class="Element10">
+If use of a security layer is negotiated, it is applied to all subsequent data sent over the connection. The security layer takes effect immediately following the last response of the authentication exchange for data sent by the client and the completion indication for data sent by the server. Once the security layer is in effect, the protocol stream is processed by the security layer into buffers of cipher-text. Each buffer is transferred over the connection as a stream of octets prepended with a four octet field in network byte order that represents the length of the following buffer. The length of the cipher-text buffer must be no larger than the maximum size that was defined or negotiated by the other side.&nbsp;</p>
+<p class="Element10">
+TIdSASL implements the base class used to access SASL mechanisms in the Indy library, and to perform authentication using the protocol exchange for a specific SASL mechanism.&nbsp;</p>
+<p class="Element10">
+Descendant classes are used to implement the specifics for defined SASL mechanisms and their associated protocol exchange, including:&nbsp;</p>
+<p class="Element10">
+
+<ul class="Element631">
+<li class="Element601"><a href="TIdSASLCRAMMD5.html">TIdSASLCRAMMD5</a></li>
+<li class="Element601"><a href="TIdSASLAnonymous.html">TIdSASLAnonymous</a></li>
+<li class="Element601"><a href="TIdSASLExternal.html">TIdSASLExternal</a></li>
+<li class="Element601"><a href="TIdSASLLogin.html">TIdSASLLogin</a></li>
+<li class="Element601"><a href="TIdSASLOTP.html">TIdSASLOTP</a></li>
+<li class="Element601"><a href="TIdSASLPlain.html">TIdSASLPlain</a></li>
+<li class="Element601"><a href="TIdSASLSKey.html">TIdSASLSKey</a></li>
+<li class="Element601"><a href="TIdSASLUserPass.html">TIdSASLUserPass</a></li>
+</ul>&nbsp;</p>
+<p class="Element10">
+TIdSASL and related classes (like <a href="TIdSASLEntries.html">TIdSASLEntries</a>) are used toprovide authentication in Indy protocol clients, including:&nbsp;</p>
+<p class="Element10">
+
+<ul class="Element631">
+<li class="Element601"><a href="TIdSMTP.html">TIdSMTP</a></li>
+<li class="Element601"><a href="TIdPOP3.html">TIdPOP3</a></li>
+<li class="Element601"><a href="TIdIMAP4.html">TIdIMAP4</a></li>
+<li class="Element601"><a href="TIdDICT.html">TIdDICT</a></li>
+</ul>&nbsp;</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdBaseComponent.html">TIdBaseComponent</a> <a href="TIdSASLCRAMMD5.html">TIdSASLCRAMMD5</a> <a href="TIdSASLAnonymous.html">TIdSASLAnonymous</a> <a href="TIdSASLExternal.html">TIdSASLExternal</a> <a href="TIdSASLLogin.html">TIdSASLLogin</a> <a href="TIdSASLOTP.html">TIdSASLOTP</a> <a href="TIdSASLPlain.html">TIdSASLPlain</a> <a href="TIdSASLSKey.html">TIdSASLSKey</a> <a href="TIdSASLUserPass.html">TIdSASLUserPass</a> <a href="TIdSASLEntries.html">TIdSASLEntries</a> <a href="TIdSMTP.html">TIdSMTP</a> <a href="TIdPOP3.html">TIdPOP3</a> <a href="TIdIMAP4.html">TIdIMAP4</a> <a href="TIdDICT.html">TIdDICT</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="!!MEMBERTYPE_Methods_TIdSASL.html">TIdSASL Methods</a>, <a href="!!MEMBERTYPE_Properties_TIdSASL.html">TIdSASL Properties</a>, <a href="!!MEMBEROVERVIEW_TIdSASL.html">TIdSASL Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

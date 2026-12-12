@@ -1,0 +1,176 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdTCPStream.ReadLnSplit@Boolean@string@Integer@Integer</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdIMAP4PeerContext_Create@TIdTCPConnection@TIdYarn@TThreadList.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="Pending.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdPOP3Server_OnLIST1.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdTCPStream.ReadLnSplit@Boolean@string@Integer@Integer</div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Returns,Description,See_Also', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Returns,Description,See_Also', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Reads a line from the stream.</p></div>
+</div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AWasSplit&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Indicates the line was split based on the line length.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+ATerminator&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+End-of-line termination character or characters.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+ATimeout&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Time-out in milliseconds.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AMaxLineLength&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Maximum length allowed for the line read from the stream.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Returns"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Returns');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgReturns">Returns</a></div>
+<div id="divReturns">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+string - Line read from the stream.</p></div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+ReadLnSplit is a String function used to read a line of text from the stream descendant. ReadLnSplit allows long text line to be separated into additional lines when the line length exceeds the value in AMaxLineLength.&nbsp;</p>
+<p class="Element10">
+AWasSplit is updated to indicate the line length exceeded the value in AMaxLineLength.&nbsp;</p>
+<p class="Element10">
+ATerminator is an optional parameter that indicates the end-of-line symbol for the client or protocol. When ATerminator is not specified or contains an empty string, <a href="LF.html">LF</a> is used as the default terminator. If data is expected and you do not need a custom end-of-line symbol, you can use the default ATerminator value or one of the following:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="14%">
+<div class="Element66">
+Terminator&nbsp;</div></td><td class="Element65" valign="top" width="86%">
+<div class="Element66">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="14%">
+<div class="Element68">
+<a href="LF.html">LF</a>&nbsp;</div></td><td class="Element67" valign="top" width="86%">
+<div class="Element68">
+Line Feed (Decimal 10)&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="14%">
+<div class="Element68">
+<a href="CR.html">CR</a>&nbsp;</div></td><td class="Element67" valign="top" width="86%">
+<div class="Element68">
+Carriage Return (Decimal 13)&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="14%">
+<div class="Element68">
+<a href="EOL.html">EOL</a>&nbsp;</div></td><td class="Element67" valign="top" width="86%">
+<div class="Element68">
+End-of-line (Carriage Return + Line Feed)&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+ATimeout allows the client to use a custom timeout value to change the number of milliseconds to wait for a response from the stream before a time-out occurs. The default value for ATimeout is <a href="IdTimeoutDefault.html">IdTimeoutDefault</a>.&nbsp;</p>
+<p class="Element10">
+AMaxLineLength is used to indictate that ReadLn cannot accept a string with a length in excess of the parameter value. The default value for AMaxLineLength is -1, and indicates that the value in the MaxLineLength property should be used in ReadLn.&nbsp;</p>
+<p class="Element10">
+ReadLnSplit uses the IOHandler for the Connection ReadLn to read data from the buffer for IOHandler.&nbsp;</p>
+<p class="Element10">
+ReadLnSplit is used in message decoders to read long &quot;lines&quot;, such as in binary-encoded attachments, where the whole attachment is just one continuous line with data for the attchment.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdIOHandler.html">TIdIOHandler</a></p></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

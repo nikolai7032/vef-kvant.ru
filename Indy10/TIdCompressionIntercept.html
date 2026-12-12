@@ -1,0 +1,182 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdCompressionIntercept Class</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdComponent_OnStatus.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!CLASSES.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="!!MEMBEROVERVIEW_TIdCompressionIntercept.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdCompressionIntercept Class</div>
+<div class="Element7">
+<a href="!!MEMBERTYPE_Methods_TIdCompressionIntercept.html">TIdCompressionIntercept Methods</a> | <a href="!!MEMBERTYPE_Properties_TIdCompressionIntercept.html">TIdCompressionIntercept Properties</a> | <a href="!!MEMBEROVERVIEW_TIdCompressionIntercept.html">TIdCompressionIntercept Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('File,Hierarchy,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('File,Hierarchy,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Implements an intercept that compresses a data stream using zlib.</p></div>
+</div>
+<a name="File"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('File');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgFile">File</a></div>
+<div id="divFile">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="IdCompressionIntercept_pas.html">IdCompressionIntercept</a></p></div>
+</div>
+</div>
+<a name="Hierarchy"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Hierarchy');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgHierarchy">Hierarchy</a></div>
+<div id="divHierarchy">
+<div class="Element151"><div class="Element150"><pre class="Element150"><img src="TIdCompressionIntercept.png.webp" border="0" alt="" title="" usemap="#TIdCompressionIntercept"><map class="Element150" name="TIdCompressionIntercept"><area class="Element150" shape="rect" coords="139,0,257,15" href="TIdInitializerComponent.html"><area class="Element150" shape="rect" coords="287,0,388,15" href="TIdBaseComponent.html"><area class="Element150" shape="rect" coords="418,0,534,15" href="TIdConnectionIntercept.html"><area class="Element150" shape="rect" coords="564,0,687,15" href="TIdCompressionIntercept.html"></map></pre></div></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100">TIdCompressionIntercept = <strong>class</strong>(TIdConnectionIntercept);</pre></div></div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+TIdCompressionIntercept is a <a href="TIdConnectionIntercept.html">TIdConnectionIntercept</a> descendant that implements an Indy intercept component that compresses a data stream using the open-source zlib compression library. Set the <a href="TIdCompressionIntercept_CompressionLevel.html">CompressionLevel</a> property to a value between 1 and 9 to enable compressing of the data stream. A setting of 0(zero) disables compression and the component is dormant. The sender *and* received must have compression enabled in order to properly decompress the data stream. They do *not* have to use the same <a href="TIdCompressionIntercept_CompressionLevel.html">CompressionLevel</a> as long as they are both set to a value between 1 and 9.&nbsp;</p>
+<p class="Element10">
+In order for this file to compile on Windows, the follow .obj files <strong>must</strong> be provided as delivered with this file:&nbsp;</p>
+<p class="Element10">
+
+<ul class="Element631">
+<li class="Element601">deflate.obj</li>
+<li class="Element601">inflate.obj</li>
+<li class="Element601">inftrees.obj</li>
+<li class="Element601">trees.obj</li>
+<li class="Element601">adler32.obj</li>
+<li class="Element601">infblock.obj</li>
+<li class="Element601">infcodes.obj</li>
+<li class="Element601">infutil.obj</li>
+<li class="Element601">inffast.obj</li>
+</ul>&nbsp;</p>
+<p class="Element10">
+On Linux, the shared-object file libz.so.1 <strong>must</strong> be available on the system. Most modern Linux distributions include this file.&nbsp;</p>
+<p class="Element10">
+You may sometimes get the following compiler errors with this file:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element13"><div class="Element12"><pre class="Element12">IdCompressionIntercept.pas(331) Error: Incompatible types
+IdCompressionIntercept.pas(152) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: '_tr_init'
+IdCompressionIntercept.pas(153) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: '_tr_tally'
+IdCompressionIntercept.pas(154) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: '_tr_flush_block'
+IdCompressionIntercept.pas(155) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: '_tr_align'
+IdCompressionIntercept.pas(156) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: '_tr_stored_block'
+IdCompressionIntercept.pas(157) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'adler32'
+IdCompressionIntercept.pas(158) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'inflate_blocks_new'
+IdCompressionIntercept.pas(159) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'inflate_blocks'
+IdCompressionIntercept.pas(160) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'inflate_blocks_reset'
+IdCompressionIntercept.pas(161) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'inflate_blocks_free'
+IdCompressionIntercept.pas(162) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'inflate_set_dictionary'
+IdCompressionIntercept.pas(163) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'inflate_trees_bits'
+IdCompressionIntercept.pas(164) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'inflate_trees_dynamic'
+IdCompressionIntercept.pas(165) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'inflate_trees_fixed'
+IdCompressionIntercept.pas(166) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'inflate_trees_free'
+IdCompressionIntercept.pas(167) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'inflate_codes_new'
+IdCompressionIntercept.pas(168) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'inflate_codes'
+IdCompressionIntercept.pas(169) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'inflate_codes_free'
+IdCompressionIntercept.pas(170) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: '_inflate_mask'
+IdCompressionIntercept.pas(171) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'inflate_flush'
+IdCompressionIntercept.pas(172) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'inflate_fast'
+IdCompressionIntercept.pas(189) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'deflateInit_'
+IdCompressionIntercept.pas(196) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'deflate'
+IdCompressionIntercept.pas(203) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'deflateEnd'
+IdCompressionIntercept.pas(213) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'inflateInit_'
+IdCompressionIntercept.pas(220) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'inflate'
+IdCompressionIntercept.pas(227) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'inflateEnd'
+IdCompressionIntercept.pas(234) Error: Unsatisfied <strong>forward</strong> <strong>or</strong> <strong>external</strong> declaration: 'inflateReset'
+Indy40.dpk(196) Fatal: Could <strong>not</strong> compile used <strong>unit</strong> 'IdCompressionIntercept.pas'</pre></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+Do not be alarmed. This is due to a bug in DCC32 in Delphi 4, 5, 6, plus C++Builder, 4, 5, and 6.&nbsp;</p>
+<p class="Element10">
+There is a workaround for this issue. The workaround is to compile this unit separately from the other units and than build Indy with a command such as DCC32 using the /M parameter. DO not use the /B parameter as that does force everything to be recompiled triggering the DCC32 error.&nbsp;</p>
+<p class="Element10">
+The batch files FULLC4.BAT, FULLC5.BAT, FULLC6.BAT, FULLD4.BAT, FULLD5.BAT and FULLD6.BAT now have the workaround in them so we recommend that you use those to build Indy.&nbsp;</p>
+<p class="Element10">
+Borland is aware of the issue.&nbsp;</p>
+<p class="Element10">
+Original Author: Allen Bauer&nbsp;</p>
+<p class="Element10">
+This source file is submitted to the Indy project on behalf of Borland Sofware Corporation. No warranties, express or implied are given with this source file.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdConnectionIntercept.html">TIdConnectionIntercept</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="!!MEMBERTYPE_Methods_TIdCompressionIntercept.html">TIdCompressionIntercept Methods</a>, <a href="!!MEMBERTYPE_Properties_TIdCompressionIntercept.html">TIdCompressionIntercept Properties</a>, <a href="!!MEMBEROVERVIEW_TIdCompressionIntercept.html">TIdCompressionIntercept Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

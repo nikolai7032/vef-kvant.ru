@@ -1,0 +1,221 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdFTP.List Method (TIdStrings, string, Boolean)</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdFTP_List.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!OVERLOADED_List_TIdFTP.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdFTP_List@string@Boolean.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdFTP.List Method (TIdStrings, string, Boolean)</div>
+<div class="Element7">
+<a href="TIdFTP.html">TIdFTP Class</a> | <a href="!!MEMBEROVERVIEW_TIdFTP.html">TIdFTP Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Description,Example,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Description,Example,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Retrieves a list of files and directories on the FTP server.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>procedure</strong> List(
+    ADest: TIdStrings; 
+    <strong>const</strong> ASpecifier: <strong>string</strong> = ''; 
+    ADetails: Boolean = True
+); <strong>overload</strong>;</pre></div></div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+ADest&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+List for files and directories in the current directory.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+ASpecifier&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+File mask for the listing. Default value is ''.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+ADetails&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Include file details. Default value is True.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+List is an overloaded procedure used to request a list of files or directories in the current or specified directory on the FTP server.&nbsp;</p>
+<p class="Element10">
+ADest is a <a href="TIdStringList.html">TIdStringList</a> argument used to store the raw text values returned from the FTP server directory listing.&nbsp;</p>
+<p class="Element10">
+ASpecifier is a String value that contains a mask indicating the files and/or directories to be included in the listing. ASpecifier can contain common wildcard characters like '*' and '?'. Some useful masks include:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="7%">
+<div class="Element66">
+Mask&nbsp;</div></td><td class="Element65" valign="top" width="93%">
+<div class="Element66">
+Usage&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="7%">
+<div class="Element68">
+&nbsp;</p><div class="Element15">
+.</div>
+<p class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="93%">
+<div class="Element68">
+All files in the current directory.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="7%">
+<div class="Element68">
+*&nbsp;</div></td><td class="Element67" valign="top" width="93%">
+<div class="Element68">
+All directory entries in the current directory.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="7%">
+<div class="Element68">
+*.&nbsp;</div></td><td class="Element67" valign="top" width="93%">
+<div class="Element68">
+All files regardless of extension in the current directory.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="7%">
+<div class="Element68">
+A??.txt&nbsp;</div></td><td class="Element67" valign="top" width="93%">
+<div class="Element68">
+All text files that have a 3-character name starting with the letter 'A'.&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+Please note that the actual use and meaning of a wildcard character is dependent on the file system implmented on the remote FTP server. There is no universal definition for any one particular wildcard character.&nbsp;</p>
+<p class="Element10">
+ADetails is a Boolean value that indicates if the list should contain details about the files and directories that match the mask in ASpecifier.&nbsp;</p>
+<p class="Element10">
+If CanUseMLS contains True, the <a href="TIdFTP_ExtListDir@TIdStrings@string.html">ExtListDir</a> is called to capture and store the results of the FTP MLSD command in the ADest parameter variable instead of the LIST or <a href="NLST.html">NLST</a> commands. No additional processing is performed in the List method under this circumstance, and the method is exited.&nbsp;</p>
+<p class="Element10">
+When ADetails is False, only the file or directory name is returned in the ADest string list using the FTP <a href="NLST.html">NLST</a> command. When ADetails is True, List can return FTP server-dependent details including the file <a href="TIdFTP_Size@String.html">size</a>, date modified, and file permissions for the Owner, Group, and User using the FTP LIST command.&nbsp;</p>
+<p class="Element10">
+Prior to executing the LIST or <a href="NLST.html">NLST</a> commands, the <a href="TIdFTP_TransferType.html">TransferType</a> for the control channel is set to ftASCII. While this is not a requirement of the FTP protocol, it is a common practice in most FTP clients. The previous value of the <a href="TIdFTP_TransferType.html">TransferType</a> property is restored before exiting from the List method.&nbsp;</p>
+<p class="Element10">
+Textual responses to the FTP command are captured and stored in both the ADest parameter variable and the <a href="TIdFTP_ListResult.html">ListResult</a> property. The value of the UsedMLS property is set to False to indicate that the <a href="MLST.html">MLST</a> parser should not be used on textual values in the <a href="TIdFTP_ListResult.html">ListResult</a> property.&nbsp;</p>
+<p class="Element10">
+List will clear any existing entries found in the <a href="TIdFTP_DirectoryListing.html">DirectoryListing</a> property, and free the collection used for the structured directory listing. The collection is recreated and values in the <a href="TIdFTP_ListResult.html">ListResult</a> are parsed into collection items on the initial read access to the <a href="TIdFTP_DirectoryListing.html">DirectoryListing</a> property.</p></div>
+</div>
+</div>
+<a name="Example"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Example');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgExample">Example</a></div>
+<div id="divExample">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+[Delphi] </p><div class="Element13"><div class="Element12"><pre class="Element12">  AFiles := TIdStringList.Create;
+  AFtp.List(AFiles, '*.zip', True);
+
+  <strong>if</strong> AFtp.DirectoryListing.Count &lt;&gt; 0 <strong>then</strong>
+  <strong>begin</strong>
+  FillDirListView(AFtp.DirectoryListing)
+  <strong>end</strong>;</pre></div></div>
+</div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdFTP_ListResult.html">ListResult</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTP_DirectoryListing.html">DirectoryListing</a>&nbsp;</p>
+<p class="Element10">
+ List&nbsp;</p>
+<p class="Element10">
+ CanUseMLS&nbsp;</p>
+<p class="Element10">
+ UsedMLS&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTP_ExtListDir@TIdStrings@string.html">ExtListDir</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTP_TransferType.html">TransferType</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdFTP.html">TIdFTP Class</a>, <a href="!!MEMBEROVERVIEW_TIdFTP.html">TIdFTP Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

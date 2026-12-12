@@ -1,0 +1,164 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdSocketList.Select Method</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdSocketList_Remove@TIdStackSocketHandle.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!MEMBERTYPE_Methods_TIdSocketList.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdSocketList_SelectRead@Integer.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdSocketList.Select Method</div>
+<div class="Element7">
+<a href="TIdSocketList.html">TIdSocketList Class</a> | <a href="!!MEMBEROVERVIEW_TIdSocketList.html">TIdSocketList Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Returns,Description,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Returns,Description,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Determine the status of one or more sockets handles.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>class</strong> <strong>function</strong> Select(
+    AReadList: TIdSocketList; 
+    AWriteList: TIdSocketList; 
+    AExceptList: TIdSocketList; 
+    <strong>const</strong> ATimeout: Integer = IdTimeoutInfinite
+): Boolean; <strong>virtual</strong>;</pre></div></div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AReadList&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+List of socket handles checked for readability.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AWriteList&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+List of socket handles checked for writability.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AExceptList&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+List of socket handles checked for exceptions or OOB data.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+ATimeout&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Timeout value for the Select() API call.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Returns"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Returns');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgReturns">Returns</a></div>
+<div id="divReturns">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Boolean - True if an error did not occur in the Select() API call.</p></div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Select is a virtual Boolean class function that specifies the method used to access the Select() API for a protocol stack implementation.&nbsp;</p>
+<p class="Element10">
+Select is used to determine the status of one or more sockets.&nbsp;</p>
+<p class="Element10">
+AReadList is a list of socket handles to be checked for readability. AReadList will include socket handles where listen has been called and a connection is pending, data is available for reading (including OOB data), or the connection has been closed/reset/terminated.&nbsp;</p>
+<p class="Element10">
+AWriteList is a list of socket handles to be checked for writability. AWriteList will include socket handles where a connection has opened, and data can be sent.&nbsp;</p>
+<p class="Element10">
+AExceptList is a list of socket handles to be checked for the presence of Out-Of-Band data or any error conditions. AExceptList will include socket handles where Out-Of-Band data is available for reading when SO_OOBINLINE is disabled.&nbsp;</p>
+<p class="Element10">
+Any two of the socket handle lists may be omitted, but at least one socket handle list must be provided to the Select() API call.&nbsp;</p>
+<p class="Element10">
+ATimeout indicates the number of milliseconds to wait for successful completion of the Select() API call.&nbsp;</p>
+<p class="Element10">
+Select must be implemented in a descendant class using the protocol stack and list implementation for a specific operating system or platform.&nbsp;</p>
+<p class="Element10">
+Select will return a Boolean value that indicates if the numeric error code for the operation was a positive non-zero value.&nbsp;</p>
+<p class="Element10">
+Please note that Select is not declared as an abstract method in <a href="TIdSocketList.html">TIdSocketList</a> because C++ Builder does not allow abstract class functions. It's implementation in <a href="TIdSocketList.html">TIdSocketList</a> simply returns False to satisfy the requirements of the C++ Builder compiler.</p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdSocketList.html">TIdSocketList Class</a>, <a href="!!MEMBEROVERVIEW_TIdSocketList.html">TIdSocketList Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

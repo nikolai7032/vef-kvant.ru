@@ -1,0 +1,142 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdCustomTCPServer.Scheduler Property</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdCustomTCPServer_ReuseSocket.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!MEMBERTYPE_Properties_TIdCustomTCPServer.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdCustomTCPServer_TerminateWaitTime.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdCustomTCPServer.Scheduler Property</div>
+<div class="Element7">
+<a href="TIdCustomTCPServer.html">TIdCustomTCPServer Class</a> | <a href="!!MEMBEROVERVIEW_TIdCustomTCPServer.html">TIdCustomTCPServer Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Identifies the thread-based or fiber-based scheduler used in the server.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>property</strong> Scheduler: TIdScheduler;</pre></div></div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Scheduler is a <a href="TIdScheduler.html">TIdScheduler</a> property that provides the mechanism used for thread or fiber management for client connections to the server. The Scheduler handles creation, execution, and termination of tasks for client connections found in <a href="TIdCustomTCPServer_Contexts.html">Contexts</a>.&nbsp;</p>
+<p class="Element10">
+There are two basic types of Schedulers available for <a href="TIdCustomTCPServer.html">TIdCustomTCPServer</a>: Thread-based and Fiber-based. Each is designed to work with a specific type of executable task that represents the client connections.&nbsp;</p>
+<p class="Element10">
+The default Scheduler implementation in <a href="TIdCustomTCPServer.html">TIdCustomTCPServer</a> uses a Thread to represent each client connection (<a href="TIdSchedulerOfThread.html">TIdSchedulerOfThread</a>). The default Scheduler (<a href="TIdSchedulerOfThreadDefault.html">TIdSchedulerOfThreadDefault</a>) allows creating and executing Thread-based tasks for client connections to the Server.&nbsp;</p>
+<p class="Element10">
+There are further Scheduler refinements (in descendant classes) that allow a pool of pre-allocated Threads, or Threads which perform scheduling for dependent Fibers. Use <a href="TIdSchedulerOfThreadPool.html">TIdSchedulerOfThreadPool</a> or TIdSchedulerOfFiber to access one of the alternative scheduler implementation.&nbsp;</p>
+<p class="Element10">
+<a href="TIdCustomTCPServer.html">TIdCustomTCPServer</a> requires that a Scheduler be assigned to allow creating and managing the executable tasks for client connections to the server. If a <a href="TIdScheduler.html">TIdScheduler</a> (or descendant class) instance has not been assigned to the Scheduler property at startup, an instance of <a href="TIdSchedulerOfThreadDefault.html">TIdSchedulerOfThreadDefault</a> is created and assigned to the property. The <a href="TIdCustomTCPServer_ImplicitScheduler.html">ImplicitScheduler</a> property is set to True to indicate that the Scheduler is managed by the <a href="TIdCustomTCPServer.html">TIdCustomTCPServer</a> instance.&nbsp;</p>
+<p class="Element10">
+Assigning a new value to Scheduler causes an implicitly created Scheduler to be freed. A reference to the new Scheduler instance is also maintained an existing <a href="TIdCustomTCPServer_IOHandler.html">IOHandler</a>.&nbsp;</p>
+<p class="Element10">
+While the server is running (<a href="TIdCustomTCPServer_Active.html">Active</a> contain True), Scheduler is used in the listener threads for the server acquire a new Yarn (thread or fiber) for client connection requests. If the connection request is accepted in <a href="TIdCustomTCPServer_IOHandler.html">IOHandler</a> and <a href="TIdCustomTCPServer_MaxConnections.html">MaxConnections</a> has not been exceeded, a new <a href="TIdCustomTCPServer_ContextClass.html">ContextClass</a> instance is created and added to <a href="TIdCustomTCPServer_Contexts.html">Contexts</a> using the TIdTCPConnecion, <a href="TIdYarn.html">TIdYarn</a>, and <a href="TIdCustomTCPServer_Contexts.html">Contexts</a> values for the clients executable task. The Scheduler is used to start execution of the task using its <a href="TIdYarn.html">TIdYarn</a> and <a href="TIdContext.html">TIdContext</a> values. If an exception occurs in the listener thread, the Scheduler is used to terminate the <a href="TIdYarn.html">TIdYarn</a> for the client connection.&nbsp;</p>
+<p class="Element10">
+During shutdown of the server (when <a href="TIdCustomTCPServer_Active.html">Active</a> is set to False), all active Yarns (threads or fibers) for the client connections are terminated using the TerminateAllYarns method in the Scheduler. When <a href="TIdCustomTCPServer_ImplicitScheduler.html">ImplicitScheduler</a> contains True, the Scheduler is set to Nil to prevent any further access to its scheduling capabilities.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdCustomTCPServer_Active.html">Active</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdCustomTCPServer_Contexts.html">Contexts</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdCustomTCPServer_ImplicitScheduler.html">ImplicitScheduler</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdCustomTCPServer_IOHandler.html">IOHandler</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdCustomTCPServer_MaxConnections.html">MaxConnections</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdListenerThread.html">TIdListenerThread</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdScheduler.html">TIdScheduler</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdSchedulerOfThread.html">TIdSchedulerOfThread</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdSchedulerOfThreadPool.html">TIdSchedulerOfThreadPool</a>&nbsp;</p>
+<p class="Element10">
+ TIdSchedulerOfFiber&nbsp;</p>
+<p class="Element10">
+ <a href="TIdYarn.html">TIdYarn</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdYarnOfThread.html">TIdYarnOfThread</a>&nbsp;</p>
+<p class="Element10">
+ TIdYarnOfFiber</p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdCustomTCPServer.html">TIdCustomTCPServer Class</a>, <a href="!!MEMBEROVERVIEW_TIdCustomTCPServer.html">TIdCustomTCPServer Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

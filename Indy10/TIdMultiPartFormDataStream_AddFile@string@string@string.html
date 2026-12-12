@@ -1,0 +1,181 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdMultiPartFormDataStream.AddFile Method</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="!!MEMBERTYPE_Methods_TIdMultiPartFormDataStream.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!MEMBERTYPE_Methods_TIdMultiPartFormDataStream.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdMultiPartFormDataStream_AddFormField@string@string.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdMultiPartFormDataStream.AddFile Method</div>
+<div class="Element7">
+<a href="TIdMultiPartFormDataStream.html">TIdMultiPartFormDataStream Class</a> | <a href="!!MEMBEROVERVIEW_TIdMultiPartFormDataStream.html">TIdMultiPartFormDataStream Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Description,Example,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Description,Example,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Adds a form field representing file data.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>procedure</strong> AddFile(
+    <strong>const</strong> AFieldName: <strong>string</strong>; 
+    <strong>const</strong> AFileName: <strong>string</strong>; 
+    <strong>const</strong> AContentType: <strong>string</strong>
+);</pre></div></div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AFieldName&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Name to be used to reference the field content.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AFileName&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+File to use as the content of the field.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AContentType&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+MIME content type represented by the data in the file.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+AddFile is a procedure used to add a content field representing a file to be uploaded as part of the multipart data stream. AddFile creates a <a href="TIdFormDataField.html">TIdFormDataField</a> instance in the internal collection of fields for the multipart data stream. AddFile creates a TFileStream used to <a href="TIdBaseStream_Read@@Longint.html">read</a> the contents of the file, and AFieldName, AFileName, AContentType, and the file stream to the content field.&nbsp;</p>
+<p class="Element10">
+AddFile updates the Size property to include the size of any exisiting content fields and the size of the newly added content field (including headers).</p></div>
+</div>
+</div>
+<a name="Example"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Example');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgExample">Example</a></div>
+<div id="divExample">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+(Delphi) Adding an upload file to a multipart data stream.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element13"><div class="Element12"><pre class="Element12">  AValues := TIdStringList.Create;
+
+  AValues.Values['usr'] := '&quot;John Doe&quot;';
+  AValues.Values['grp'] := 'public';
+  AValues.Values['fil'] := 'c:imageslogo.gif';
+
+  PostStream:= TIdMultiPartFormDataStream.Create;
+  ResponseStream := TIdStringStream.Create('');
+
+  <strong>try</strong>
+    PostStream.AddFormField('usr', AValues.Values['usr']);
+    PostStream.AddFormField('grp', AValues.Values['grp']);
+
+    PostStream.AddFile('fil', AValues.Values['fil'],
+      GetMIMETypeFromFile(AValues.Values['fil']));
+
+    IdHTTP1.Request.ContentType := PostStream.RequestContentType;
+    IdHTTP1.Post(sURL, PostStream, ResponseStream);
+  <strong>finally</strong>
+    Memo1.Text := ResponseStream.DataString;
+    ResponseStream.Free;
+    PostStream.Free;
+    AValues.Free;
+  <strong>end</strong>;</pre></div></div>
+</div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdMultiPartFormDataStream_AddFormField@string@string.html">TIdMultiPartFormDataStream.AddFormField</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdMultiPartFormDataStream_AddObject@string@string@TObject@string.html">TIdMultiPartFormDataStream.AddObject</a>&nbsp;</p>
+<p class="Element10">
+ TIdMultiPartFormDataStream.Size</p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdMultiPartFormDataStream.html">TIdMultiPartFormDataStream Class</a>, <a href="!!MEMBEROVERVIEW_TIdMultiPartFormDataStream.html">TIdMultiPartFormDataStream Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

@@ -1,0 +1,139 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdAttachmentMemory.PrepareTempStream Method</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdAttachmentMemory_OpenLoadStream.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!MEMBERTYPE_Methods_TIdAttachmentMemory.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="!!MEMBERTYPE_Properties_TIdAttachmentMemory.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdAttachmentMemory.PrepareTempStream Method</div>
+<div class="Element7">
+<a href="TIdAttachmentMemory.html">TIdAttachmentMemory Class</a> | <a href="!!MEMBEROVERVIEW_TIdAttachmentMemory.html">TIdAttachmentMemory Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Returns,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Returns,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Provides a stream for accessing the contents of the message part.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>function</strong> PrepareTempStream: TIdStream; <strong>override</strong>;</pre></div></div>
+<a name="Returns"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Returns');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgReturns">Returns</a></div>
+<div id="divReturns">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+TStream - Stream containing the contents for the message part.</p></div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+PrepareTempStream is an overridden <a href="TIdStream.html">TIdStream</a> function that implements the method used to obtain a stream containing data for the message part.&nbsp;</p>
+<p class="Element10">
+The return value for the method is the <a href="TIdStream.html">TIdStream</a> instance in the <a href="TIdAttachmentMemory_DataStream.html">DataStream</a> property.&nbsp;</p>
+<p class="Element10">
+PrepareTempStream is called when loading or receiving a message with in-memory attachments. When a <a href="TIdMessage.html">TIdMessage</a> instance is received and processed using <a href="TIdMessageClient.html">TIdMessageClient</a>, or a descendant class, the overridden PrepareTempStream and <a href="TIdAttachmentMemory_FinishTempStream.html">FinishTempStream</a> methods for the attachment are called. These methods apply to both receiving a message from a remote mail server or accessing a message from a local mail store. Essentially, loading a message and receiving a message are the same - differing only in the type of stream used to read the message contents.&nbsp;</p>
+<p class="Element10">
+PrepareTempStream ensures that the temporary stream used for processing the contents of the message part is set to its origin prior to reading values to be stored in a <a href="TIdMessage.html">TIdMessage</a> instance.&nbsp;</p>
+<p class="Element10">
+<a href="TIdAttachmentMemory_FinishTempStream.html">FinishTempStream</a> is used to ensure that the temporary stream used for processing the contents of the message part is reset after reading values stored in the message part.&nbsp;</p>
+<p class="Element10">
+The ProcessMessage, ReceiveHeader, and ReceiveBody methods in <a href="TIdMessageClient.html">TIdMessageClient</a> rely on the overridden methods.&nbsp;</p>
+<p class="Element10">
+Make sure all content in the message or message part has been saved using <a href="TIdAttachment_SaveToFile@String.html">SaveToFile</a> prior to calling <a href="TIdAttachmentMemory_Destroy.html">Destroy</a> for the <a href="TIdMessage.html">TIdMessage</a> or the <a href="TIdAttachmentMemory.html">TIdAttachmentMemory</a> message part.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+TIdAttachmentMemory.PrepareTempStream&nbsp;</p>
+<p class="Element10">
+ <a href="TIdAttachmentMemory_FinishTempStream.html">TIdAttachmentMemory.FinishTempStream</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdAttachment_FinishTempStream.html">TIdAttachment.FinishTempStream</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdMessage_LoadFromFile@string@Boolean.html">TIdMessage.LoadFromFile</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdMessage_LoadFromStream@TIdStream@Boolean.html">TIdMessage.LoadFromStream</a>&nbsp;</p>
+<p class="Element10">
+ TIdMessage.ProcessMessage&nbsp;</p>
+<p class="Element10">
+ TIdMessage.ReceiveHeader&nbsp;</p>
+<p class="Element10">
+ TIdMessage.ReceiveBody</p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdAttachmentMemory.html">TIdAttachmentMemory Class</a>, <a href="!!MEMBEROVERVIEW_TIdAttachmentMemory.html">TIdAttachmentMemory Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

@@ -1,0 +1,158 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdFTP.ExtListDir Method</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdFTP_DisconnectNotifyPeer.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!MEMBERTYPE_Methods_TIdFTP.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="!!OVERLOADED_ExtListItem_TIdFTP.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdFTP.ExtListDir Method</div>
+<div class="Element7">
+<a href="TIdFTP.html">TIdFTP Class</a> | <a href="!!MEMBEROVERVIEW_TIdFTP.html">TIdFTP Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Implements support for the MLSD directory listing format.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>procedure</strong> ExtListDir(
+    <strong>const</strong> ADest: TIdStrings = <strong>nil</strong>; 
+    <strong>const</strong> ADirectory: <strong>string</strong> = ''
+);</pre></div></div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+ADest&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Storage for the textual results in the FTP response.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+ADirectory&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Directory name for the standardized kisting format.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+ExtListDir is a procedure used to implement the FTP MLSD extension command for servers supporting the capability. The <a href="MLST.html">MLST</a> and MLSD commands provide a defined format for directories and files apprearing on the remote file system.&nbsp;</p>
+<p class="Element10">
+The MLSD command, supported in ExtListDir, accepts an optional directory name or relative path in Adirectory for the directory listing. If am empty string is passed in ADirectory, the current directory is used for the directory listing operation.&nbsp;</p>
+<p class="Element10">
+MLSD returns a a listing with the contents of the named directory using the control channel for the FTP client. MLSD includes information about files and directories found in the named or implied directory. MLSD does not include any title, header, or summary lines, or any other formatting, and conforms to the facts indicated in the <a href="TIdExplicitTLSClient_Capabilities.html">Capabilities</a> for the FTP server.&nbsp;</p>
+<p class="Element10">
+ADest is used to capture and store the textual results returned in the response for the MLSD command in the <a href="TIdFTP_ListResult.html">ListResult</a> property. In addition, ExtListDir frees any existing entries and the container represented by the <a href="TIdFTP_DirectoryListing.html">DirectoryListing</a> property. Values in <a href="TIdFTP_ListResult.html">ListResult</a> will be parsed into item entries on the initial access to the <a href="TIdFTP_DirectoryListing.html">DirectoryListing</a> property. <a href="TIdFTP.html">TIdFTP</a> uses the <a href="TIdFTPLPMList.html">TIdFTPLPMList</a> <a href="TIdFTP_List.html">list</a> parser to access the facts included in the ListResults property.&nbsp;</p>
+<p class="Element10">
+ExtListDir sets the value in UsedMLS to True to indicate the method used to capture the textual results in ListResults.&nbsp;</p>
+<p class="Element10">
+ExtListDir is used in the implementation of the <a href="TIdFTP_List.html">List</a> method when CanUseMLS contains the value True.&nbsp;</p>
+<p class="Element10">
+Use <a href="TIdFTP_ExtListItem@TIdFTPListItems@String.html">ExtListItem</a> to <a href="TIdFTP_Get@string@TIdStream@Boolean.html">get</a> a directory listing for a single file or directory entry using the FTP <a href="MLST.html">MLST</a> command.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdExplicitTLSClient_Capabilities.html">Capabilities</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTP_ListResult.html">ListResult</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTP_DirectoryListing.html">DirectoryListing</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTP_ExtListItem@TIdFTPListItems@String.html">ExtListItem</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTPLPMList.html">TIdFTPLPMList</a>&nbsp;</p>
+<p class="Element10">
+ UsedMLS&nbsp;</p>
+<p class="Element10">
+ CanUseMLS</p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdFTP.html">TIdFTP Class</a>, <a href="!!MEMBEROVERVIEW_TIdFTP.html">TIdFTP Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

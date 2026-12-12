@@ -1,0 +1,128 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdSASLLogin Class</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdSASLListEntry_SASL.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!CLASSES.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="!!MEMBEROVERVIEW_TIdSASLLogin.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdSASLLogin Class</div>
+<div class="Element7">
+<a href="!!MEMBERTYPE_Methods_TIdSASLLogin.html">TIdSASLLogin Methods</a> | <a href="!!MEMBEROVERVIEW_TIdSASLLogin.html">TIdSASLLogin Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('File,Hierarchy,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('File,Hierarchy,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Implements a SASL-like mechanism for protocols using Username and Password authentication.</p></div>
+</div>
+<a name="File"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('File');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgFile">File</a></div>
+<div id="divFile">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="IdSASLLogin_pas.html">IdSASLLogin</a></p></div>
+</div>
+</div>
+<a name="Hierarchy"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Hierarchy');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgHierarchy">Hierarchy</a></div>
+<div id="divHierarchy">
+<div class="Element151"><div class="Element150"><pre class="Element150"><img src="TIdSASLLogin.png.webp" border="0" alt="" title="" usemap="#TIdSASLLogin"><map class="Element150" name="TIdSASLLogin"><area class="Element150" shape="rect" coords="139,0,257,15" href="TIdInitializerComponent.html"><area class="Element150" shape="rect" coords="287,0,388,15" href="TIdBaseComponent.html"><area class="Element150" shape="rect" coords="418,0,474,15" href="TIdSASL.html"><area class="Element150" shape="rect" coords="504,0,598,15" href="TIdSASLUserPass.html"><area class="Element150" shape="rect" coords="628,0,705,15" href="TIdSASLLogin.html"></map></pre></div></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100">TIdSASLLogin = <strong>class</strong>(TIdSASLUserPass);</pre></div></div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+TIdSASLLogin is a <a href="TIdSASLUserPass.html">TIdSASLUserPass</a> descendant that implements a SASL-like mechanism for protocols offering basic authentication using Username and Password values.&nbsp;</p>
+<p class="Element10">
+TIdSASLLogin uses the Username and Password values provided by <a href="TIdSASLUserPass.html">TIdSASLUserPass</a> to construct client responses used in StartAutheticate and <a href="TIdSASLLogin_ContinueAuthenticate@String.html">ContinueAuthenticate</a>.&nbsp;</p>
+<p class="Element10">
+StartAutheticate provides a client response that includes the authentication identity (or Username).&nbsp;</p>
+<p class="Element10">
+<a href="TIdSASLLogin_ContinueAuthenticate@String.html">ContinueAuthenticate</a> provides a client response that includes the authentication credentials (or Password).&nbsp;</p>
+<p class="Element10">
+<a href="TIdSASLLogin_ServiceName.html">ServiceName</a> returns the value <strong>LOGIN</strong> as the registered name for the authentication mechanism.&nbsp;</p>
+<p class="Element10">
+During initialization of the component, the <a href="TIdSASL_SecurityLevel.html">SecurityLevel</a> property is set to the value 200.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdSASLUserPass.html">TIdSASLUserPass</a> <a href="TIdSASL_SecurityLevel.html">SecurityLevel</a> <a href="TIdSASLLogin_StartAuthenticate@string.html">StartAuthenticate</a> <a href="TIdSASLLogin_ContinueAuthenticate@String.html">ContinueAuthenticate</a> <a href="TIdSASLLogin_ServiceName.html">ServiceName</a> <a href="TIdSASL_SecurityLevel.html">SecurityLevel</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="!!MEMBERTYPE_Methods_TIdSASLLogin.html">TIdSASLLogin Methods</a>, <a href="!!MEMBEROVERVIEW_TIdSASLLogin.html">TIdSASLLogin Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

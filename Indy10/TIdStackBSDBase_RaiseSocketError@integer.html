@@ -1,0 +1,135 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdStackBSDBase.RaiseSocketError Method</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdStackBSDBase_NewSocketHandle@TIdSocketType@TIdSocketProtocol@TIdIPVersion@Boolean.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!MEMBERTYPE_Methods_TIdStackBSDBase.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdStackBSDBase_Receive@TIdStackSocketHandle@TIdBytes.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdStackBSDBase.RaiseSocketError Method</div>
+<div class="Element7">
+<a href="TIdStackBSDBase.html">TIdStackBSDBase Class</a> | <a href="!!MEMBEROVERVIEW_TIdStackBSDBase.html">TIdStackBSDBase Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Description,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Description,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Raises an exception with the specified error code and associated message.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>procedure</strong> RaiseSocketError(
+    AErr: integer
+);</pre></div></div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AErr&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Error code for the error condition.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+RaiseSocketError is a procedure used to raise an exception with the error code in AErr.&nbsp;</p>
+<p class="Element10">
+When AErr contains <a href="Id_WSAENOTSOCK.html">Id_WSAENOTSOCK</a>, an <a href="EIdNotASocket.html">EIdNotASocket</a> exception is raised with the message for the error condition. You can add this to your list of exceptions.&nbsp;</p>
+<p class="Element10">
+Please note that note that sometimes it is a true error. Your program will still run correctly, but the debugger will not stop on it if you list it in the ignore list. But for most times its fine to put it in the ignore list, it only affects your debugging.&nbsp;</p>
+<p class="Element10">
+For all other values in AErr, an <a href="EIdSocketError.html">EIdSocketError</a> exception is raised with the message for the error condition.&nbsp;</p>
+<p class="Element10">
+It is <strong>normal</strong> to <a href="TIdStackBSDBase_Receive@TIdStackSocketHandle@TIdBytes.html">receive</a> a 10038 exception (10038 <strong>ONLY</strong> - and <strong>NOT</strong> others!) when <strong>shutting down</strong> a <strong>server</strong> connection.&nbsp;</p>
+<p class="Element10">
+It is not normal to <a href="TIdStackBSDBase_Receive@TIdStackSocketHandle@TIdBytes.html">receive</a> a 10038 exception in servers at other times. It is not normal to <a href="TIdStackBSDBase_Receive@TIdStackSocketHandle@TIdBytes.html">receive</a> a 10038 exception in clients.&nbsp;</p>
+<p class="Element10">
+If you <a href="TIdStackBSDBase_Receive@TIdStackSocketHandle@TIdBytes.html">receive</a> a 10038 exception here, please see the FAQ at: <a href="http://www.IndyProject.org/FAQ.html"> http://www.IndyProject.org/FAQ.html </a>&nbsp;</p>
+<p class="Element10">
+If you insist upon requesting help via our email boxes on the 10038 error that is already answered in the FAQ and you are simply too slothful to search for your answer and ask your question in the public forums you may be publicly flogged, tarred and feathered and your name may be added to every chain letter / EMail in existence today.&quot;&nbsp;</p>
+<p class="Element10">
+Otherwise, if you DID read the FAQ and have further questions, please feel free to ask using one of the methods (Carefullly note that these methods do not include provate email) listed on the Tech Support link at: <a href="http://www.IndyProject.org"> http://www.IndyProject.org </a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdStackBSDBase.html">TIdStackBSDBase Class</a>, <a href="!!MEMBEROVERVIEW_TIdStackBSDBase.html">TIdStackBSDBase Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

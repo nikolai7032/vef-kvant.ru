@@ -1,0 +1,3193 @@
+/*
+   This file was automatically generated using Doc-O-Matic.
+*/
+
+pre {
+    margin-top : 0px;
+    margin-bottom : 0px;
+}
+
+.TableDiv {
+    width: 100%;
+}
+
+table.Table4 {
+    width: 100%;
+}
+
+table.Table6 {
+    width: 100%;
+}
+
+table.Table3 {
+    width: 100%;
+}
+
+table.Table2 {
+    width: 20%;
+}
+
+table.Table0 {
+    width: 100%;
+}
+
+table.Table1 {
+}
+
+table.Table5 {
+    width: 100%;
+}
+
+.Element901 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-right : 0px;
+    margin-top : 0px;
+    margin-bottom : 0px;
+    border-left-style : none;
+    border-top-style : none;
+    padding-right : 0px;
+    border-right-width : 1px;
+    border-right-color : #AAAEBD;
+    border-right-style : solid;
+    border-bottom-style : none;
+    text-align : left;
+    overflow: hidden;
+}
+
+.Element900 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-right : 0px;
+    margin-top : 0px;
+    margin-bottom : 0px;
+    border-left-style : none;
+    border-top-style : none;
+    padding-right : 0px;
+    border-right-width : 1px;
+    border-right-color : #AAAEBD;
+    border-right-style : solid;
+    border-bottom-style : none;
+    text-align : left;
+}
+
+a.Element875, a:visited.Element875, a:hover.Element875 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EEEEEE, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 2px;
+    border-left-width : 1px;
+    border-left-color : #999999;
+    border-left-style : solid;
+    padding-top : 0px;
+    border-top-width : 1px;
+    border-top-color : #999999;
+    border-top-style : solid;
+    padding-right : 2px;
+    border-right-width : 1px;
+    border-right-color : #999999;
+    border-right-style : solid;
+    padding-bottom : 0px;
+    border-bottom-width : 1px;
+    border-bottom-color : #999999;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+a.Element874, a:visited.Element874, a:hover.Element874 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EEEEEE, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 2px;
+    border-left-width : 1px;
+    border-left-color : #999999;
+    border-left-style : solid;
+    padding-top : 1px;
+    border-top-width : 1px;
+    border-top-color : #999999;
+    border-top-style : solid;
+    padding-right : 2px;
+    border-right-width : 1px;
+    border-right-color : #999999;
+    border-right-style : solid;
+    padding-bottom : 1px;
+    border-bottom-width : 1px;
+    border-bottom-color : #999999;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+a:hover.Element862 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EEEEEE, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 2px;
+    border-left-width : 1px;
+    border-left-color : #999999;
+    border-left-style : solid;
+    padding-top : 0px;
+    border-top-width : 1px;
+    border-top-color : #999999;
+    border-top-style : solid;
+    padding-right : 2px;
+    border-right-width : 1px;
+    border-right-color : #999999;
+    border-right-style : solid;
+    padding-bottom : 0px;
+    border-bottom-width : 1px;
+    border-bottom-color : #999999;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+a:hover.Element861 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EEEEEE, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: italic;
+    text-decoration: none;
+    padding-left : 2px;
+    border-left-width : 1px;
+    border-left-color : #999999;
+    border-left-style : solid;
+    padding-top : 1px;
+    border-top-width : 1px;
+    border-top-color : #999999;
+    border-top-style : solid;
+    padding-right : 2px;
+    border-right-width : 1px;
+    border-right-color : #999999;
+    border-right-style : solid;
+    padding-bottom : 1px;
+    border-bottom-width : 1px;
+    border-bottom-color : #999999;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+a:hover.Element860 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EEEEEE, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 2px;
+    border-left-width : 1px;
+    border-left-color : #999999;
+    border-left-style : solid;
+    padding-top : 1px;
+    border-top-width : 1px;
+    border-top-color : #999999;
+    border-top-style : solid;
+    padding-right : 2px;
+    border-right-width : 1px;
+    border-right-color : #999999;
+    border-right-style : solid;
+    padding-bottom : 1px;
+    border-bottom-width : 1px;
+    border-bottom-color : #999999;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+a:visited.Element862 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+a:visited.Element861 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: italic;
+    text-decoration: none;
+    text-align : left;
+}
+
+a:visited.Element860 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+a.Element862 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+a.Element861 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: italic;
+    text-decoration: none;
+    text-align : left;
+}
+
+a.Element860 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element862 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-right : 0px;
+    margin-top : 1px;
+    margin-bottom : 1px;
+    padding-left : 2px;
+    border-left-width : 1px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 0px;
+    border-top-width : 1px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 2px;
+    border-right-width : 1px;
+    border-right-color : #FFFFFF;
+    border-right-style : solid;
+    padding-bottom : 0px;
+    border-bottom-width : 1px;
+    border-bottom-color : #FFFFFF;
+    border-bottom-style : solid;
+    text-indent : 0px;
+    text-align : left;
+}
+
+.Element861 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: italic;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-right : 0px;
+    margin-top : 1px;
+    margin-bottom : 1px;
+    padding-left : 2px;
+    border-left-width : 1px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 1px;
+    border-top-width : 1px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 2px;
+    border-right-width : 1px;
+    border-right-color : #FFFFFF;
+    border-right-style : solid;
+    padding-bottom : 1px;
+    border-bottom-width : 1px;
+    border-bottom-color : #FFFFFF;
+    border-bottom-style : solid;
+    text-indent : 0px;
+    text-align : left;
+}
+
+.Element860 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-right : 0px;
+    margin-top : 1px;
+    margin-bottom : 1px;
+    padding-left : 2px;
+    border-left-width : 1px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 1px;
+    border-top-width : 1px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 2px;
+    border-right-width : 1px;
+    border-right-color : #FFFFFF;
+    border-right-style : solid;
+    padding-bottom : 1px;
+    border-bottom-width : 1px;
+    border-bottom-color : #FFFFFF;
+    border-bottom-style : solid;
+    text-indent : 0px;
+    text-align : left;
+}
+
+.Element851 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 0px;
+    margin-bottom : 0px;
+    text-align : left;
+    white-space: nowrap;
+}
+
+.Element850 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 7px;
+    margin-top : 10px;
+    text-align : left;
+}
+
+.Element810 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 3px;
+    text-align : left;
+}
+
+.Element801 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EBF0FF, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 5px;
+    border-left-width : 1px;
+    border-left-color : #C8CDDE;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 1px;
+    border-top-color : #C8CDDE;
+    border-top-style : solid;
+    padding-right : 5px;
+    border-right-width : 1px;
+    border-right-color : #C8CDDE;
+    border-right-style : solid;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+    position: absolute;
+    z-index: 10;
+    visibility: hidden;
+}
+
+.Element800 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EBF0FF, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element740 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element731 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-right : 0px;
+    margin-top : 0px;
+    margin-bottom : 0px;
+    border-left-style : none;
+    padding-top : 0px;
+    border-top-width : 1px;
+    border-top-color : #C8CDDE;
+    border-top-style : solid;
+    border-right-style : none;
+    border-bottom-style : none;
+    text-align : left;
+}
+
+.Element730 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-right : 0px;
+    margin-top : 0px;
+    margin-bottom : 3px;
+    padding-left : 15px;
+    border-left-style : none;
+    padding-top : 3px;
+    border-top-width : 1px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 15px;
+    border-right-style : none;
+    border-bottom-style : none;
+    text-align : left;
+}
+
+.Element721 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element720 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element710 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+    overflow: hidden;
+}
+
+.Element700 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-right : 0px;
+    margin-top : 0px;
+    margin-bottom : 0px;
+    text-align : left;
+    overflow: hidden;
+}
+
+.Element639 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 0px;
+    margin-bottom : 0px;
+    text-align : left;
+}
+
+.Element638 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 0px;
+    margin-bottom : 0px;
+    text-align : left;
+}
+
+.Element637 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 0px;
+    margin-bottom : 0px;
+    text-align : left;
+}
+
+.Element636 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 0px;
+    margin-bottom : 0px;
+    text-align : left;
+}
+
+.Element635 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 0px;
+    margin-bottom : 0px;
+    text-align : left;
+}
+
+.Element634 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 0px;
+    margin-bottom : 0px;
+    text-align : left;
+}
+
+.Element633 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 0px;
+    margin-bottom : 0px;
+    text-align : left;
+}
+
+.Element632 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 0px;
+    margin-bottom : 0px;
+    text-align : left;
+}
+
+.Element631 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 0px;
+    margin-bottom : 0px;
+    text-align : left;
+}
+
+.Element630 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 10px;
+    margin-bottom : 10px;
+    text-align : left;
+}
+
+.Element609 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element608 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element607 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element606 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element605 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element604 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element603 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element602 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element601 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element600 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element315 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : -7px;
+    margin-top : 10px;
+    margin-bottom : 5px;
+    text-align : left;
+}
+
+.Element312 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-top : 10px;
+    margin-bottom : 10px;
+    text-align : left;
+}
+
+.Element311 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element310 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 0px;
+    text-align : left;
+}
+
+.Element309 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element308 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    text-align : left;
+}
+
+.Element307 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element306 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#F7F7FF, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element305 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    text-align : left;
+}
+
+.Element304 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element303 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element302 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#F7F7FF, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element301 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    text-align : left;
+}
+
+.Element300 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element295 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : -7px;
+    margin-top : 10px;
+    margin-bottom : 5px;
+    text-align : left;
+}
+
+.Element292 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-top : 10px;
+    margin-bottom : 10px;
+    text-align : left;
+}
+
+.Element291 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element290 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 0px;
+    text-align : left;
+}
+
+.Element289 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Courier New,Courier,monospace;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element288 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Courier New,Courier,monospace;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    text-align : left;
+}
+
+.Element287 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element286 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#F7F7FF, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element285 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    text-align : left;
+}
+
+.Element284 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element283 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Courier New,Courier,monospace;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element282 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#F7F7FF, var(--vef-surface, #1a2330));
+    font-family: Courier New,Courier,monospace;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element281 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    text-align : left;
+}
+
+.Element280 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element275 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : -7px;
+    margin-top : 10px;
+    margin-bottom : 5px;
+    text-align : left;
+}
+
+.Element272 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-top : 10px;
+    margin-bottom : 10px;
+    text-align : left;
+}
+
+.Element271 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element270 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 0px;
+    text-align : left;
+}
+
+.Element269 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Courier New,Courier,monospace;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element268 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Courier New,Courier,monospace;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    text-align : left;
+}
+
+.Element267 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element266 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#F7F7FF, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element265 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    text-align : left;
+}
+
+.Element264 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element263 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Courier New,Courier,monospace;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element262 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#F7F7FF, var(--vef-surface, #1a2330));
+    font-family: Courier New,Courier,monospace;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element261 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    text-align : left;
+}
+
+.Element260 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element255 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : -7px;
+    margin-top : 10px;
+    margin-bottom : 5px;
+    text-align : left;
+}
+
+.Element252 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-top : 10px;
+    margin-bottom : 10px;
+    text-align : left;
+}
+
+.Element251 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element250 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 0px;
+    text-align : left;
+}
+
+.Element249 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Courier New,Courier,monospace;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element248 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Courier New,Courier,monospace;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    text-align : left;
+}
+
+.Element247 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element246 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#F7F7FF, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element245 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    text-align : left;
+}
+
+.Element244 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element243 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Courier New,Courier,monospace;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element242 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#F7F7FF, var(--vef-surface, #1a2330));
+    font-family: Courier New,Courier,monospace;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element241 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    text-align : left;
+}
+
+.Element240 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element235 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : -7px;
+    margin-top : 10px;
+    margin-bottom : 5px;
+    text-align : left;
+}
+
+.Element232 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-top : 10px;
+    margin-bottom : 10px;
+    text-align : left;
+}
+
+.Element231 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element230 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 0px;
+    text-align : left;
+}
+
+.Element229 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element228 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    text-align : left;
+}
+
+.Element227 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element226 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#F7F7FF, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element225 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    text-align : left;
+}
+
+.Element224 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element223 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element222 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#F7F7FF, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element221 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    text-align : left;
+}
+
+.Element220 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element215 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : -7px;
+    margin-top : 10px;
+    margin-bottom : 5px;
+    text-align : left;
+}
+
+.Element212 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-top : 10px;
+    margin-bottom : 10px;
+    text-align : left;
+}
+
+.Element211 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element210 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 0px;
+    text-align : left;
+}
+
+.Element209 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element208 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    text-align : left;
+}
+
+.Element207 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element206 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#F7F7FF, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element205 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    text-align : left;
+}
+
+.Element204 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element203 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element202 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#F7F7FF, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element201 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    text-align : left;
+}
+
+.Element200 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element190 {
+    color: light-dark(#003399, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 11pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-right : 15px;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element183 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 9pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 10px;
+    margin-bottom : 10px;
+    border-left-style : none;
+    border-top-style : none;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #D4DFFF;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element182 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-top : 10px;
+    margin-bottom : 10px;
+    text-align : center;
+}
+
+.Element181 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element180 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-right : 15px;
+    margin-top : 0px;
+    margin-bottom : 10px;
+    text-align : left;
+}
+
+.Element170 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 3px;
+    margin-bottom : 0px;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 2px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 2px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : right;
+}
+
+.Element161 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-right : 15px;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element160 {
+    color: light-dark(#003399, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 11pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-right : 15px;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element153 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-right : 15px;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element152 {
+    color: light-dark(#003399, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 11pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-right : 15px;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element151 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 3px;
+    text-align : left;
+    white-space: pre;
+}
+
+.Element150 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 0px;
+    text-align : left;
+    white-space: pre;
+}
+
+.Element146 {
+    font-family: Courier New,Courier,monospace;
+    font-size: 8pt;
+}
+
+.Element145 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-style: normal;
+    text-decoration: none;
+}
+
+a:visited {
+    color: light-dark(#0000FF, var(--vef-ink, #e6ebf2));
+    font-style: normal;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: light-dark(#3366FF, var(--vef-ink, #e6ebf2));
+    font-style: normal;
+    text-decoration: underline;
+}
+
+a {
+    color: light-dark(#0000FF, var(--vef-ink, #e6ebf2));
+    font-style: normal;
+    text-decoration: underline;
+}
+
+.Element103 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+    white-space: pre;
+}
+
+.Element102 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#DDDDDD, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+    white-space: pre;
+}
+
+.Element101 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#F7F7FF, var(--vef-surface, #1a2330));
+    font-family: Courier New,Courier,monospace;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 0px;
+    margin-bottom : 10px;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+    white-space: pre;
+}
+
+.Element100 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Courier New,Courier,monospace;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+    white-space: pre;
+}
+
+.Element99 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 10px;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 0px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 0px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.a_Element99 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+}
+
+.Element97 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 7pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-right : 0px;
+    margin-top : 5px;
+    margin-bottom : 0px;
+    text-align : left;
+}
+
+.Element96 {
+    color: light-dark(#003399, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 3px;
+    margin-right : 15px;
+    margin-top : 2px;
+    margin-bottom : 2px;
+    text-align : right;
+}
+
+.Element95 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-right : 15px;
+    margin-top : 10px;
+    margin-bottom : 10px;
+    border-left-style : none;
+    padding-top : 5px;
+    border-top-width : 1px;
+    border-top-color : #C8CDDE;
+    border-top-style : solid;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element94 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-right : 0px;
+    margin-top : 0px;
+    margin-bottom : 0px;
+    padding-left : 15px;
+    border-left-style : none;
+    padding-top : 5px;
+    border-top-style : none;
+    padding-right : 15px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element93 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: italic;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-right : 15px;
+    margin-top : 20px;
+    margin-bottom : 0px;
+    border-left-style : none;
+    padding-top : 0px;
+    border-top-width : 1px;
+    border-top-color : #C8CDDE;
+    border-top-style : solid;
+    border-right-style : none;
+    border-bottom-style : none;
+    text-align : left;
+}
+
+.Element92 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#D4DFFF, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    border-left-style : none;
+    border-top-style : none;
+    border-right-style : none;
+    padding-bottom : 0px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element91 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 7pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-right : 0px;
+    margin-top : 5px;
+    margin-bottom : 0px;
+    text-align : left;
+}
+
+.Element90 {
+    color: light-dark(#003399, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 3px;
+    margin-right : 15px;
+    margin-top : 2px;
+    margin-bottom : 2px;
+    text-align : right;
+    white-space: nowrap;
+}
+
+.Element86 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : justify;
+}
+
+.Element85 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#F7F7FF, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : justify;
+}
+
+.Element84 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    text-align : justify;
+}
+
+.Element83 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : justify;
+}
+
+.Element82 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : right;
+}
+
+.Element81 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#F7F7FF, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : right;
+}
+
+.Element80 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    text-align : right;
+}
+
+.Element79 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : right;
+}
+
+.Element78 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : center;
+}
+
+.Element77 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#F7F7FF, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : center;
+}
+
+.Element76 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    text-align : center;
+}
+
+.Element75 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : center;
+}
+
+.Element68 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+}
+
+.Element67 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#F7F7FF, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element66 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    text-align : left;
+}
+
+.Element65 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element63 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 10px;
+    margin-bottom : 10px;
+    text-align : left;
+}
+
+.Element62 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-right : 0px;
+    margin-top : 10px;
+    margin-bottom : 10px;
+    padding-left : 15px;
+    border-left-width : 1px;
+    border-left-color : #C8CDDE;
+    border-left-style : solid;
+    padding-top : 15px;
+    border-top-width : 1px;
+    border-top-color : #C8CDDE;
+    border-top-style : solid;
+    padding-right : 15px;
+    border-right-width : 1px;
+    border-right-color : #C8CDDE;
+    border-right-style : solid;
+    padding-bottom : 15px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element61 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+}
+
+.Element58 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-right : 15px;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element57 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-right : 0px;
+    margin-top : 0px;
+    margin-bottom : 0px;
+    text-align : left;
+}
+
+.Element56 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: normal;
+    font-style: normal;
+    text-decoration: none;
+    text-align : center;
+}
+
+.Element55 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 20pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 50px;
+    text-align : center;
+}
+
+.Element54 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#FFFFFF, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 50px;
+    text-align : left;
+    height: 100%;
+    background-image: url("Welcome.png.webp");
+    background-position: 50% 70%;
+    background-repeat: no-repeat;
+}
+
+.Element50 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 30px;
+    margin-top : 3px;
+    text-align : left;
+}
+
+.Element49 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 3px;
+    text-align : left;
+}
+
+.Element48 {
+    color: light-dark(#000066, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#EFEFF7, var(--vef-surface, #1a2330));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 11pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 7px;
+    margin-top : 10px;
+    margin-bottom : 3px;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+}
+
+.Element40 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-right : 15px;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element39 {
+    color: light-dark(#003399, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 11pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-right : 15px;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element37 {
+    color: light-dark(#003399, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 11pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-right : 15px;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element35 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-right : 15px;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element34 {
+    color: light-dark(#003399, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 11pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-right : 15px;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element28 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-right : 15px;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element27 {
+    color: light-dark(#003399, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 11pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-right : 15px;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element25 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 3px;
+    margin-bottom : 10px;
+    text-align : left;
+}
+
+.Element15 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : -15px;
+    margin-top : 10px;
+    margin-bottom : 5px;
+    text-align : left;
+}
+
+.Element14 {
+    color: light-dark(#003399, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 11pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 20px;
+    margin-bottom : 20px;
+    text-align : left;
+}
+
+.a_Element14 {
+    color: light-dark(#003399, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 11pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+}
+
+.Element13 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    background-color: light-dark(#F7F7FF, var(--vef-surface, #1a2330));
+    font-family: Courier New,Courier,monospace;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 0px;
+    margin-bottom : 3px;
+    padding-left : 6px;
+    border-left-width : 2px;
+    border-left-color : #FFFFFF;
+    border-left-style : solid;
+    padding-top : 5px;
+    border-top-width : 2px;
+    border-top-color : #FFFFFF;
+    border-top-style : solid;
+    padding-right : 6px;
+    border-right-style : none;
+    padding-bottom : 5px;
+    border-bottom-width : 1px;
+    border-bottom-color : #C8CDDE;
+    border-bottom-style : solid;
+    text-align : left;
+    white-space: pre;
+}
+
+.Element12 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Courier New,Courier,monospace;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    text-align : left;
+    white-space: pre;
+}
+
+.Element11 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 3px;
+    text-align : left;
+}
+
+.Element10 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element9 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-top : 3px;
+    text-align : left;
+}
+
+.Element8 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 3px;
+    text-align : left;
+}
+
+.Element7 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-right : 15px;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element6 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 11pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-top : 10px;
+    text-align : left;
+}
+
+.Element5 {
+    color: light-dark(#003399, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 11pt;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-right : 15px;
+    margin-top : 3px;
+    margin-bottom : 3px;
+    text-align : left;
+}
+
+.Element4 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 7pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-right : 0px;
+    margin-top : 5px;
+    margin-bottom : 0px;
+    text-align : left;
+}
+
+.Element3 {
+    color: light-dark(#000000, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 7pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 0px;
+    margin-right : 0px;
+    margin-top : 5px;
+    margin-bottom : 0px;
+    text-align : left;
+}
+
+.Element2 {
+    color: light-dark(#003399, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 3px;
+    margin-right : 3px;
+    margin-top : 2px;
+    margin-bottom : 2px;
+    text-align : center;
+    white-space: nowrap;
+}
+
+.Element1 {
+    color: light-dark(#003399, var(--vef-ink, #e6ebf2));
+    font-family: Verdana,Arial,Helvetica,sans-serif;
+    font-size: 8pt;
+    font-style: normal;
+    text-decoration: none;
+    margin-left : 15px;
+    margin-right : 3px;
+    margin-top : 2px;
+    margin-bottom : 2px;
+    text-align : left;
+}
+

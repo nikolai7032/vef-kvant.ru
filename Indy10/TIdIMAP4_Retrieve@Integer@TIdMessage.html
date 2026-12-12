@@ -1,0 +1,164 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdIMAP4.Retrieve Method</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdIMAP4_RenameMailBox@String@String.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!MEMBERTYPE_Methods_TIdIMAP4.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdIMAP4_RetrieveAllEnvelopes@TIdMessageCollection.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdIMAP4.Retrieve Method</div>
+<div class="Element7">
+<a href="TIdIMAP4.html">TIdIMAP4 Class</a> | <a href="!!MEMBEROVERVIEW_TIdIMAP4.html">TIdIMAP4 Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Returns,Description,Todo,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Returns,Description,Todo,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Retrieves a message from a mailbox and marks it as read on the server.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>function</strong> Retrieve(
+    <strong>const</strong> AMsgNum: Integer; 
+    AMsg: TIdMessage
+): Boolean;</pre></div></div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AMsgNum&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Message number to retreive from the mailbox.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AMsg&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Stores the retrieved message headers, body, and attachments.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Returns"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Returns');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgReturns">Returns</a></div>
+<div id="divReturns">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Boolean - True on success.</p></div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Retrieve is a Boolean function that retrieves the entire contents for a message from a mailbox and marks it as read on the remote IMAP4 server. Retrieve requires that <a href="TIdIMAP4_ConnectionState.html">ConnectionState</a> contain the value csSelected, or an <a href="EIdConnectionStateError.html">EIdConnectionStateError</a> exception will be raised.&nbsp;</p>
+<p class="Element10">
+Retrieve calls a protected method that sends the IMAP4 FETCH command for the message number specified in AMsgNum. Retrieve performs validation for the relative message number to ensure that it contains a positive non-zero value. An <a href="EIdNumberInvalid.html">EIdNumberInvalid</a> exception can be raised if the relative message number in aMsgNum is invalid.&nbsp;</p>
+<p class="Element10">
+On successful retrieval of the RFC 822 envelope data, Retrieve calls ReceiveHeader and ReceiveBody to load the message contents into the <a href="TIdMessage.html">TIdMessage</a> instance specified by AMsg. All headers, message parts, and the body of the message instance are cleared prior to storing values retrieved from the remote IMAP4 server. The value of the UID and Flags properties for the message in AMsg are updated based on the values found in the IMAP4 server response.</p></div>
+</div>
+</div>
+<a name="Todo"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Todo');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgTodo">Todo</a></div>
+<div id="divTodo">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Update to reflect optional UID and Flags usage.&nbsp;</p>
+<p class="Element10">
+Retrieve creates an internal <a href="TIdTCPStream.html">TIdTCPStream</a> instance to read message parts in the serve response, and assigns event handlers for the operation using procedure stored in <a href="TIdIMAP4_OnWorkBeginForPart.html">OnWorkBeginForPart</a>, <a href="TIdIMAP4_OnWorkForPart.html">OnWorkForPart</a>, and <a href="TIdIMAP4_OnWorkEndForPart.html">OnWorkEndForPart</a>.&nbsp;</p>
+<p class="Element10">
+Retrieve sets the return value to True when the IMAP4 server response contains the value <a href="IMAP_OK.html">IMAP_OK</a>.&nbsp;</p>
+<p class="Element10">
+Use <a href="TIdIMAP4_SelectMailBox@String.html">SelectMailBox</a> or <a href="TIdIMAP4_ExamineMailBox@String@TIdMailBox.html">ExamineMailBox</a> to select a mailbox and retrieve messages or headers in Mailbox prior to calling the Retrieve method.&nbsp;</p>
+<p class="Element10">
+Use on of the UIDRetrieveXxx methods to retrieve messages using the unique identifier (UID) for a message in the selected mailbox.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdIMAP4_ConnectionState.html">ConnectionState</a> <a href="TIdIMAP4_SelectMailBox@String.html">SelectMailBox</a> <a href="TIdIMAP4_ExamineMailBox@String@TIdMailBox.html">ExamineMailBox</a> <a href="EIdConnectionStateError.html">EIdConnectionStateError</a> <a href="TIdMessage.html">TIdMessage</a> <a href="TIdMessage_Headers.html">TIdMessage.Headers</a> <a href="TIdMessage_Body.html">TIdMessage.Body</a> <a href="TIdMessage_MessageParts.html">TIdMessage.MessageParts</a> <a href="TIdMessage_UID.html">TIdMessage.UID</a> <a href="TIdMessage_Flags.html">TIdMessage.Flags</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdIMAP4.html">TIdIMAP4 Class</a>, <a href="!!MEMBEROVERVIEW_TIdIMAP4.html">TIdIMAP4 Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

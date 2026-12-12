@@ -1,0 +1,936 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>IdDNSCommon.pas</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="IdDiscardUDPServer_pas.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!FILES.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="IdDNSResolver_pas.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+IdDNSCommon.pas</div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Description,Classes,Enumerations,Functions,Constants,Legend', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Description,Classes,Enumerations,Functions,Constants,Legend', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Contains Classes, Types, Procedures, and Functions needed to define and implement common facilities required for DNS protocol resolvers and servers.</p></div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+IdDNSCommon.pas contains Classes, Types, Procedures, and Functions needed to define and implement common facilities required for DNS protocol resolvers and servers.&nbsp;</p>
+<p class="Element10">
+The DNS protocol is described in the Internet Standards documents:&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc1034.txt"> RFC 1034 - Domain Names Concepts and Facilities </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc1035.txt"> RFC 1035 - Domain Names - Implementation and Specification </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc1591.txt"> RFC 1591 - Domain Name System Structure and Delegation </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc1183.txt"> RFC 1183 - New DNS RR Definitions </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc2181.txt"> RFC 2181 - Clarifications to the DNS Specification. </a>&nbsp;</p></div>
+</div>
+</div>
+<a name="Classes"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Classes');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgClasses">Classes</a></div>
+<div id="divClasses">
+<div class="Element11">
+<div class="Element10">
+<div class="Element212">
+<div class="TableDiv">
+<table cellspacing="0" class="Table0">
+<tr>
+<td class="Element200" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element201">
+ &nbsp;</div></td><td class="Element200" valign="top" width="24%">
+<div class="Element201">
+Name&nbsp;</div></td><td class="Element204" valign="top" width="66%">
+<div class="Element205">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="EIdDNSServerSettingException.html">EIdDNSServerSettingException</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="EIdDNSServerSyncException.html">EIdDNSServerSyncException</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TDNSHeader.html">TDNSHeader</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the Header section in a DNS message packet.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdRR_A.html">TIdRR_A</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdRR_AAAA.html">TIdRR_AAAA</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdRR_CName.html">TIdRR_CName</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdRR_Error.html">TIdRR_Error</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdRR_HINFO.html">TIdRR_HINFO</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdRR_MB.html">TIdRR_MB</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdRR_MG.html">TIdRR_MG</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdRR_MINFO.html">TIdRR_MINFO</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdRR_MR.html">TIdRR_MR</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdRR_MX.html">TIdRR_MX</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdRR_NS.html">TIdRR_NS</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdRR_PTR.html">TIdRR_PTR</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdRR_SOA.html">TIdRR_SOA</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdRR_TXT.html">TIdRR_TXT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdRR_WKS.html">TIdRR_WKS</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdTextModeResourceRecord.html">TIdTextModeResourceRecord</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdTextModeRRs.html">TIdTextModeRRs</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Enumerations"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Enumerations');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgEnumerations">Enumerations</a></div>
+<div id="divEnumerations">
+<div class="Element11">
+<div class="Element10">
+<div class="Element212">
+<div class="TableDiv">
+<table cellspacing="0" class="Table0">
+<tr>
+<td class="Element200" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element201">
+ &nbsp;</div></td><td class="Element200" valign="top" width="24%">
+<div class="Element201">
+Name&nbsp;</div></td><td class="Element204" valign="top" width="66%">
+<div class="Element205">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_enum.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TDNSQueryRecordTypes.html">TDNSQueryRecordTypes</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Identifies resource record types that can be requested in a DNS query.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_enum.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TDNSServerTypes.html">TDNSServerTypes</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Indicates if the DNS server is operating as a Primary or a Secondary server.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Functions"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Functions');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgFunctions">Functions</a></div>
+<div id="divFunctions">
+<div class="Element11">
+<div class="Element10">
+<div class="Element212">
+<div class="TableDiv">
+<table cellspacing="0" class="Table0">
+<tr>
+<td class="Element200" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element201">
+ &nbsp;</div></td><td class="Element200" valign="top" width="24%">
+<div class="Element201">
+Name&nbsp;</div></td><td class="Element204" valign="top" width="66%">
+<div class="Element205">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_method.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="ConvertToCanonical6IP@String.html">ConvertToCanonical6IP</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_method.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="ConvertToValidv6IP@String.html">ConvertToValidv6IP</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_method.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="DomainNameToDNSStr@String.html">DomainNameToDNSStr</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_method.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="GetErrorStr@Integer@Integer.html">GetErrorStr</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_method.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="GetRCodeStr@Integer.html">GetRCodeStr</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_method.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="IPAddrToDNSStr@String.html">IPAddrToDNSStr</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_method.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="IPv6AAAAToDNSStr@String.html">IPv6AAAAToDNSStr</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_method.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="IsBig5@char@char.html">IsBig5</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_method.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="IsValidIPv6@String.html">IsValidIPv6</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_method.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="NormalStrToDNSStr@String.html">NormalStrToDNSStr</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_method.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="ReplaceSpecString@string@string@string@boolean.html">ReplaceSpecString</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Constants"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Constants');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgConstants">Constants</a></div>
+<div id="divConstants">
+<div class="Element11">
+<div class="Element10">
+<div class="Element212">
+<div class="TableDiv">
+<table cellspacing="0" class="Table0">
+<tr>
+<td class="Element200" valign="top" width="34%">
+<div class="Element201">
+Name&nbsp;</div></td><td class="Element204" valign="top" width="66%">
+<div class="Element205">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cA.html">cA</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cAAAA.html">cAAAA</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cAt.html">cAt</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cAXFR.html">cAXFR</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cCName.html">cCName</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cHINFO.html">cHINFO</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cInclude.html">cInclude</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cIXFR.html">cIXFR</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cLOC.html">cLOC</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cMB.html">cMB</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cMD.html">cMD</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cMF.html">cMF</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cMG.html">cMG</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cMINFO.html">cMINFO</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cMR.html">cMR</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cMX.html">cMX</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cNS.html">cNS</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cNSAP.html">cNSAP</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cNSAP_PTR.html">cNSAP_PTR</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cNULL.html">cNULL</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cOrigin.html">cOrigin</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cPTR.html">cPTR</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cRCodeFormatErr.html">cRCodeFormatErr</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cRCodeNameErr.html">cRCodeNameErr</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cRCodeNoError.html">cRCodeNoError</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cRCodeNotImplemented.html">cRCodeNotImplemented</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cRCodeQueryCacheFindError.html">cRCodeQueryCacheFindError</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cRCodeQueryCacheOK.html">cRCodeQueryCacheOK</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cRCodeQueryNotFound.html">cRCodeQueryNotFound</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cRCodeQueryNotImplement.html">cRCodeQueryNotImplement</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cRCodeQueryOK.html">cRCodeQueryOK</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cRCodeQueryReturned.html">cRCodeQueryReturned</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cRCodeRefused.html">cRCodeRefused</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cRCodeServerErr.html">cRCodeServerErr</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cRCodeStrs.html">cRCodeStrs</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cSOA.html">cSOA</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cSTAR.html">cSTAR</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cTXT.html">cTXT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="cWKS.html">cWKS</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="iAA_Authoritative.html">iAA_Authoritative</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="iAA_NotAuthoritative.html">iAA_NotAuthoritative</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdDNSServerVersion.html">IdDNSServerVersion</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="iQr_Answer.html">iQr_Answer</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="iQr_Question.html">iQr_Question</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="iRCodeFormatError.html">iRCodeFormatError</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="iRCodeNameError.html">iRCodeNameError</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="iRCodeNoError.html">iRCodeNoError</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="iRCodeNotImplemented.html">iRCodeNotImplemented</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="iRCodeQueryNotFound.html">iRCodeQueryNotFound</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="iRCodeQueryNotImplement.html">iRCodeQueryNotImplement</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="iRCodeQueryOK.html">iRCodeQueryOK</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="iRCodeQueryReturned.html">iRCodeQueryReturned</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="iRCodeRefused.html">iRCodeRefused</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="iRCodeServerFailure.html">iRCodeServerFailure</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="RSDNSServerAXFRError_QuerySequenceError.html">RSDNSServerAXFRError_QuerySequenceError</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="RSDNSServerSettingError_MappingHostError.html">RSDNSServerSettingError_MappingHostError</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="RSQueryMustProvideSOARecord.html">RSQueryMustProvideSOARecord</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+This is constant RSQueryMustProvideSOARecord.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_A.html">TypeCode_A</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_AAAA.html">TypeCode_AAAA</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_AFSDB.html">TypeCode_AFSDB</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_AXFR.html">TypeCode_AXFR</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_CERT.html">TypeCode_CERT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_CName.html">TypeCode_CName</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_DNAME.html">TypeCode_DNAME</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_Error.html">TypeCode_Error</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_HINFO.html">TypeCode_HINFO</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_ISDN.html">TypeCode_ISDN</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_IXFR.html">TypeCode_IXFR</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_KEY.html">TypeCode_KEY</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_KX.html">TypeCode_KX</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_LOC.html">TypeCode_LOC</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_MB.html">TypeCode_MB</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_MD.html">TypeCode_MD</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_MF.html">TypeCode_MF</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_MG.html">TypeCode_MG</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_MINFO.html">TypeCode_MINFO</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_MR.html">TypeCode_MR</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_MX.html">TypeCode_MX</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_NAPTR.html">TypeCode_NAPTR</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_NS.html">TypeCode_NS</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_NSAP.html">TypeCode_NSAP</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_NSAP_PTR.html">TypeCode_NSAP_PTR</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_NULL.html">TypeCode_NULL</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_NXT.html">TypeCode_NXT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_OPTIONAL.html">TypeCode_OPTIONAL</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_PTR.html">TypeCode_PTR</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_PX.html">TypeCode_PX</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_QPOS.html">TypeCode_QPOS</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_R31.html">TypeCode_R31</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_R32.html">TypeCode_R32</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_R34.html">TypeCode_R34</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_R40.html">TypeCode_R40</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_RP.html">TypeCode_RP</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_RT.html">TypeCode_RT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_Service.html">TypeCode_Service</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_SIG.html">TypeCode_SIG</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_SOA.html">TypeCode_SOA</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_STAR.html">TypeCode_STAR</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_TXT.html">TypeCode_TXT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_V6Addr.html">TypeCode_V6Addr</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_WKS.html">TypeCode_WKS</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TypeCode_X25.html">TypeCode_X25</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Legend"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Legend');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgLegend">Legend</a></div>
+<div id="divLegend">
+<div class="Element11">
+<div class="Element10">
+<div class="Element212">
+<div class="TableDiv">
+<table cellspacing="0" class="Table2">
+<tr>
+<td class="Element202" valign="top" width="50%">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element206" valign="top" width="50%">
+<div class="Element207">
+Class&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="50%">
+<div class="Element203">
+<img src="indicator_enum.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element206" valign="top" width="50%">
+<div class="Element207">
+Enumeration&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="50%">
+<div class="Element203">
+<img src="indicator_method.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element206" valign="top" width="50%">
+<div class="Element207">
+Method&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

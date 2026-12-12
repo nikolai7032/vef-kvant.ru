@@ -1,0 +1,178 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdCustomHTTPServer Class</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdCustomHTTP_OnSelectProxyAuthorization.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!CLASSES.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="!!MEMBEROVERVIEW_TIdCustomHTTPServer.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdCustomHTTPServer Class</div>
+<div class="Element7">
+<a href="!!MEMBERTYPE_Methods_TIdCustomHTTPServer.html">TIdCustomHTTPServer Methods</a> | <a href="!!MEMBERTYPE_Properties_TIdCustomHTTPServer.html">TIdCustomHTTPServer Properties</a> | <a href="!!MEMBERTYPE_Events_TIdCustomHTTPServer.html">TIdCustomHTTPServer Events</a> | <a href="!!MEMBEROVERVIEW_TIdCustomHTTPServer.html">TIdCustomHTTPServer Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('File,Hierarchy,Description,Exceptions,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('File,Hierarchy,Description,Exceptions,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Specifies properties, methods, and events for the base HTTP Server implementation in Indy.</p></div>
+</div>
+<a name="File"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('File');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgFile">File</a></div>
+<div id="divFile">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="IdCustomHTTPServer_pas.html">IdCustomHTTPServer</a></p></div>
+</div>
+</div>
+<a name="Hierarchy"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Hierarchy');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgHierarchy">Hierarchy</a></div>
+<div id="divHierarchy">
+<div class="Element151"><div class="Element150"><pre class="Element150"><img src="TIdCustomHTTPServer.png.webp" border="0" alt="" title="" usemap="#TIdCustomHTTPServer"><map class="Element150" name="TIdCustomHTTPServer"><area class="Element150" shape="rect" coords="139,0,257,15" href="TIdInitializerComponent.html"><area class="Element150" shape="rect" coords="287,0,388,15" href="TIdBaseComponent.html"><area class="Element150" shape="rect" coords="418,0,499,15" href="TIdComponent.html"><area class="Element150" shape="rect" coords="529,0,641,15" href="TIdCustomTCPServer.html"><area class="Element150" shape="rect" coords="671,0,789,15" href="TIdCustomHTTPServer.html"></map></pre></div></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100">TIdCustomHTTPServer = <strong>class</strong>(TIdCustomTCPServer);</pre></div></div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+TIdCustomHTTPServer is a <a href="TIdTCPServer.html">TIdTCPServer</a> descendant that specifies properties, methods, and events for an implementation of the Hypertext Transfer Protocol (HTTP) as described in the Internet Standards document:&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc1945.txt"> RFC 1945 - Hypertext Transfer Protocol [HTTP] version 1.0 </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc2616.txt"> RFC 2616 - Hypertext Transfer Protocol [HTTP] version 1.1 </a>&nbsp;</p>
+<p class="Element10">
+TIdCustomHTTPServer also supports the Secure Hypertext Transport protocol (HTTPS) as described in the Internet Standards document:&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc2660.txt"> RFC 2660 - The Secure HyperText Transfer Protocol </a>&nbsp;</p>
+<p class="Element10">
+Assign an instance of TIdServerInterceptOpenSSL to the <a href="TIdCustomTCPServer_Intercept.html">Intercept</a> property to allow use of the HTTPS protocol. For the Windows platform, you must install the Indy OpenSSL support .DLL's available at the <a href="http://www.intelicom.si/index.php?newlang=eng"> Intelicom website </a> to enable Secure Socket Layer support.&nbsp;</p>
+<p class="Element10">
+Application do not normally <a href="TIdBaseComponent_Create@TComponent.html">create</a> instances of TIdCustomHTTPServer. Most properties, methods, and events in TIdCustomHTTPServer are protected to allow descendant classes to override their implementation. Use <a href="TIdHTTPServer.html">TIdHTTPServer</a> to access published properties, method, and events.&nbsp;</p>
+<p class="Element10">
+TIdCustomHTTPServer implements an overridden protected method that defines the behavior during execution of threaded client connections. The method (DoExecute) performs processing required to read and process an HTTP request from the client connection, as well as prepare and send an HTTP response.&nbsp;</p>
+<p class="Element10">
+DoExecute reads the raw HTTP command, HTTP header values including Cookies, and any optional content stream from the client connection. HTTP request data is parsed into an <a href="TIdHTTPRequestInfo.html">TIdHTTPRequestInfo</a> class instance used during execution of the client thread.&nbsp;</p>
+<p class="Element10">
+DoExecute handles retrieving or creating persistent Sessions for threaded client connections. This is done using the IP for the client connection and the IDSESSIONID Cookie value included in the HTTP request.&nbsp;</p>
+<p class="Element10">
+DoExecute constructs an HTTP response for the client request using an <a href="TIdHTTPResponseInfo.html">TIdHTTPResponseInfo</a> instance. It initializes server and Session properties in the response, and relies on the OnCommandGet or <a href="TIdCustomHTTPServer_OnCommandOther.html">OnCommandOther</a> event handlers to complete the content of the HTTP response. The HTTP response, and any optional content stream, are written to the client connection.&nbsp;</p>
+<p class="Element10">
+DoExecute will close the client connection prior to exiting when <a href="TIdCustomHTTPServer_KeepAlive.html">KeepAlive</a> is not supported on the server, or if the client omits the HTTP &quot;Keep-Alive&quot; header in the HTTP request.&nbsp;</p>
+<p class="Element10">
+During execution of a threaded client connection, the following</p></div>
+</div>
+</div>
+<a name="Exceptions"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Exceptions');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgExceptions">Exceptions</a></div>
+<div id="divExceptions">
+<div class="Element11">
+<div class="Element10">
+<div class="Element312">
+<div class="TableDiv">
+<table cellspacing="0" class="Table4">
+<tr>
+<td class="Element300" valign="top" width="34%">
+<div class="Element301">
+Exceptions&nbsp;</div></td><td class="Element304" valign="top" width="66%">
+<div class="Element305">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element302" valign="top" width="34%">
+<div class="Element303">
+<a href="EIdHTTPErrorParsingCommand.html">EIdHTTPErrorParsingCommand</a>&nbsp;</div></td><td class="Element306" valign="top" width="66%">
+<div class="Element307">
+Malformed command in the HTTP request.&nbsp;</div></td></tr><tr>
+<td class="Element302" valign="top" width="34%">
+<div class="Element303">
+<a href="EIdHTTPUnsupportedAuthorisationScheme.html">EIdHTTPUnsupportedAuthorisationScheme</a>&nbsp;</div></td><td class="Element306" valign="top" width="66%">
+<div class="Element307">
+Invalid or unsupported authorization scheme in the HTTP request.&nbsp;</div></td></tr><tr>
+<td class="Element302" valign="top" width="34%">
+<div class="Element303">
+<a href="EIdSocketError.html">EIdSocketError</a>&nbsp;</div></td><td class="Element306" valign="top" width="66%">
+<div class="Element307">
+Raised when a connection is closed by the peer prior to writing the HTTP response. All Other Exceptions should be handled and included in the HTTP response using the HTTP response number and response message as defined in the HTTP protocol.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdHTTPServer.html">TIdHTTPServer</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdTCPServer.html">TIdTCPServer</a>&nbsp;</p>
+<p class="Element10">
+ <a href="IndySupport.html">IndySupport</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="!!MEMBERTYPE_Methods_TIdCustomHTTPServer.html">TIdCustomHTTPServer Methods</a>, <a href="!!MEMBERTYPE_Properties_TIdCustomHTTPServer.html">TIdCustomHTTPServer Properties</a>, <a href="!!MEMBERTYPE_Events_TIdCustomHTTPServer.html">TIdCustomHTTPServer Events</a>, <a href="!!MEMBEROVERVIEW_TIdCustomHTTPServer.html">TIdCustomHTTPServer Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

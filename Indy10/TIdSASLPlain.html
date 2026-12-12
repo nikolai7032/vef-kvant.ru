@@ -1,0 +1,189 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdSASLPlain Class</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdSASLOTP_StartAuthenticate@string.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!CLASSES.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="!!MEMBEROVERVIEW_TIdSASLPlain.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdSASLPlain Class</div>
+<div class="Element7">
+<a href="!!MEMBERTYPE_Methods_TIdSASLPlain.html">TIdSASLPlain Methods</a> | <a href="!!MEMBERTYPE_Properties_TIdSASLPlain.html">TIdSASLPlain Properties</a> | <a href="!!MEMBEROVERVIEW_TIdSASLPlain.html">TIdSASLPlain Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('File,Hierarchy,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('File,Hierarchy,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Implements the PLAIN SASL authentication mechanism.</p></div>
+</div>
+<a name="File"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('File');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgFile">File</a></div>
+<div id="divFile">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="IdSASLPlain_pas.html">IdSASLPlain</a></p></div>
+</div>
+</div>
+<a name="Hierarchy"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Hierarchy');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgHierarchy">Hierarchy</a></div>
+<div id="divHierarchy">
+<div class="Element151"><div class="Element150"><pre class="Element150"><img src="TIdSASLPlain.png.webp" border="0" alt="" title="" usemap="#TIdSASLPlain"><map class="Element150" name="TIdSASLPlain"><area class="Element150" shape="rect" coords="139,0,257,15" href="TIdInitializerComponent.html"><area class="Element150" shape="rect" coords="287,0,388,15" href="TIdBaseComponent.html"><area class="Element150" shape="rect" coords="418,0,474,15" href="TIdSASL.html"><area class="Element150" shape="rect" coords="504,0,598,15" href="TIdSASLUserPass.html"><area class="Element150" shape="rect" coords="628,0,704,15" href="TIdSASLPlain.html"></map></pre></div></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100">TIdSASLPlain = <strong>class</strong>(TIdSASLUserPass);</pre></div></div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+TIdSASLPlain is a <a href="TIdSASLUserPass.html">TIdSASLUserPass</a> descendant that implements the PLAIN SASL Mechanism, as described in the Internet Standards documents:&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc2245.txt"> RFC 2595 - Using TLS with IMAP, POP3 and ACAP </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc2222.txt"> RFC 2222 - Simple Authentication and Security Layer (SASL) </a>&nbsp;</p>
+<p class="Element10">
+SASL authentication mechanism names must be registered with the <a href="IANA.html">IANA</a>. The current list of registered SASL authentication mechanisms is located at:&nbsp;</p>
+<p class="Element10">
+<a href="http://www.iana.org/assignments/sasl-mechanisms"> IANA Official Simple Authentication and Security Layer Mechanisms </a>&nbsp;</p>
+<p class="Element10">
+The PLAIN SASL authentication mechanism provides simple password authentication for systems where authentication is not tightly bound to the privacy layer for the authentication infrastructure.&nbsp;</p>
+<p class="Element10">
+PLAIN SASL is normally used in conjunction with TLS (Transport Layer Security) to eliminated transmission of clear-text passwords over unencrypted channels.&nbsp;</p>
+<p class="Element10">
+Clients and servers which implement PLAIN SASL must be configurable to refuse all clear-text login commands or mechanisms (including both standards-track and nonstandard mechanisms) unless an encryption layer of adequate strength is active. Servers which allow unencrypted clear-text logins should be configurable to refuse clear-text logins both for the entire server, and on a per-user basis.&nbsp;</p>
+<p class="Element10">
+Use of PLAIN SASL assumes that a TLS negotiation between the client and server has been successfully completed prior to using the properties or methods in the authentication mechanism. PLAIN SASL authentication eliminates the need to exchange clear-text passwords by relying on the security provided by the encrypted TLS network connection.&nbsp;</p>
+<p class="Element10">
+The PLAIN SASL authentication mechanism consists of a single message from the client to the server, including the following:&nbsp;</p>
+<p class="Element10">
+
+<ul class="Element631">
+<li class="Element601">authorization identity (optional identity to login as)</li>
+<li class="Element601">US-ASCII NUL character</li>
+<li class="Element601">authentication identity (identity whose password will be used)</li>
+<li class="Element601">US-ASCII NUL character</li>
+<li class="Element601">clear-text password (for the authentication identity)</li>
+</ul>&nbsp;</p>
+<p class="Element10">
+The client may use a blank authorization identity to indicate that it is the same as the authentication identity.&nbsp;</p>
+<p class="Element10">
+Servers supporting the PLAIN SASL authentication mechanism will verify the authentication identity and password with the system authentication database, and verify that the authentication credentials (password) permit the client to login as the authorization identity. If both steps succeed, the user is successfully logged in.&nbsp;</p>
+<p class="Element10">
+Non-US-ASCII characters are permitted in values used for the authorization identity, authentication identity, or password as long as they are represented in UTF-8 form. Use of non-visible characters or characters which a user may be unable to enter on some keyboards is discouraged. The following table represents the UTF-8 character ranges allowed in the values:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="100%">
+<div class="Element66">
+(Hex)&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+01-09&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+0B-0C&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+0E-7F&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+C0-DF&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+E0-EF&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+F0-F7&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+F8-FB&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+FC-FD&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+TIdSASLPlain extends the ancestor class by implementing the <a href="TIdSASLPlain_ServiceName.html">ServiceName</a> and <a href="TIdSASLPlain_StartAuthenticate@string.html">StartAuthenticate</a> methods from <a href="TIdSASL.html">TIdSASL</a>, and the <a href="TIdSASLPlain_LoginAs.html">LoginAs</a> property that represents the authorization identity for the PLAIN SASL mechanism.&nbsp;</p>
+<p class="Element10">
+TIdSASLPlain utilizes the <a href="TIdUserPassProvider.html">TIdUserPassProvider</a> to acquire username and passwords used in SAL authentication mechanisms.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdSASLUserPass.html">TIdSASLUserPass</a> <a href="TIdSASL.html">TIdSASL</a> <a href="TIdUserPassProvider.html">TIdUserPassProvider</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="!!MEMBERTYPE_Methods_TIdSASLPlain.html">TIdSASLPlain Methods</a>, <a href="!!MEMBERTYPE_Properties_TIdSASLPlain.html">TIdSASLPlain Properties</a>, <a href="!!MEMBEROVERVIEW_TIdSASLPlain.html">TIdSASLPlain Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

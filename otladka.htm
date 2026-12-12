@@ -1,0 +1,823 @@
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<title>Основные отладочные операции </title>
+<meta name="keywords" content="Основные отладочные операции ">
+<meta name="description" content="Основные отладочные операции ">
+<style>
+<!--
+div.Section25
+	{page:Section25;}
+ table.MsoNormalTable
+	{mso-style-parent:"";
+	font-size:10.0pt;
+	font-family:"Times New Roman","serif"}
+div.Section26
+	{page:Section26;}
+div.Section27
+	{page:Section27;}
+div.Section28
+	{page:Section28;}
+-->
+</style>
+<!--mstheme--><link rel="stylesheet" type="text/css" href="_themes/mstheme29707/msth1011-1251.css"><meta name="Microsoft Theme" content="mstheme29707 1011, default">
+<meta name="Microsoft Border" content="tlb, default">
+<link rel="stylesheet" href="vef-theme.css">
+<script src="vef-theme.js" defer></script>
+</head>
+
+<body><!--msnavigation--><table border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td>
+
+
+<table border="0" cellspacing="0" cellpadding="0" height="213" width="923">
+	<tr>
+		<td height="211" width="186" rowspan="2" background="_borders/statja59.jpg.webp">&nbsp;</td>
+		<td height="110" width="353" background="_borders/21.jpg.webp">&nbsp;</td>
+		<td height="110" width="125" background="_borders/20.jpg.webp">&nbsp;</td>
+		<td height="110" width="125" background="_borders/14.jpg.webp">&nbsp;</td>
+		<td height="110" width="135" background="_borders/1.jpg">&nbsp;</td>
+	</tr>
+	<tr>
+		<td height="110" width="353" background="_borders/27.jpg.webp">&nbsp;</td>
+		<td height="110" width="125" background="_borders/31.jpg.webp" align="center">&nbsp;</td>
+		<td height="103" width="119" background="_borders/33.jpg.webp">&nbsp;</td>
+		<td height="103" width="135" background="_borders/30.jpg.webp" align="justify" valign="bottom">&nbsp;</td>
+	</tr>
+</table>
+
+</td></tr><!--msnavigation--></table><!--msnavigation--><table dir="ltr" border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td valign="top" width="1%">
+
+
+<table border="0" width="184" height="25" style="border-collapse: collapse">
+	<tr>
+		<td colspan="2"><span class="vef-brand">Vef-Kvant</span></td>
+	</tr>
+	<tr>
+		<td width="90"><a target="_self" href="index.htm" class="vef-menu-link">&#1043;&#1083;&#1072;&#1074;&#1085;&#1072;&#1103;</a></td>
+		<td><a target="_parent" href="metal.htm" class="vef-menu-link">&#1044;&#1086;&#1082;&#1091;&#1084;&#1077;&#1085;&#1090;&#1072;&#1094;&#1080;&#1103;</a></td>
+	</tr>
+	<tr>
+		<td width="90"><a target="_parent" href="products.htm" class="vef-menu-link">&#1054;&#1073;&#1086;&#1088;&#1091;&#1076;&#1086;&#1074;&#1072;&#1085;&#1080;&#1077;</a></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="90"><a target="_parent" href="downloads.htm" class="vef-menu-link">&#1047;&#1072;&#1075;&#1088;&#1091;&#1079;&#1082;&#1080;</a></td>
+		<td><a target="_parent" href="contact.htm" class="vef-menu-link">&#1050;&#1086;&#1085;&#1090;&#1072;&#1082;&#1090;&#1099;</a></td>
+	</tr>
+	<tr>
+		<td width="90">&nbsp;</td>
+		<td><a target="_parent" href="services.htm" class="vef-menu-link">&#1059;&#1089;&#1083;&#1091;&#1075;&#1080;</a></td>
+	</tr>
+	<tr>
+		<td width="90"></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="90"><span lang="en-us">&nbsp;</span></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr>
+		<td width="90">&nbsp;</td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr>
+		<td colspan="2" valign="middle"><a href="Black_list.htm">
+		<img border="0" src="_borders/57272474274272727272_2.gif.webp" width="201" height="220"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2" valign="middle">
+		<p align="center"><a href="oIP.htm">
+		<img border="0" src="_borders/tdm.jpg.webp" width="201" height="266"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2" valign="middle">
+		<p align="center"><a href="FDUSB.htm">
+		<img border="0" src="_borders/left.h10.jpg.webp"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2" valign="middle">
+		<p align="center"><a href="FDUSB.htm">
+		<img border="0" src="11120128293144229876.jpg.webp" width="204" height="48"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<p align="center"><a href="FDUSB.htm">
+		<img border="0" src="_borders/left.h6.jpg.webp"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2"><a href="sorm.htm"><img border="0" src="_borders/left.h7.jpg.webp"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<p align="center"><a href="ss7.htm">
+		<img border="0" src="_borders/left.h8.jpg.webp"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<p align="center">
+		<a title="На Одной Плате Универсального Интерфейса " target="_blank" href="ats_ps.htm">
+		<img border="0" src="_borders/left.h3.gif.webp"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2" valign="middle">
+		<p style="margin-top: 0; margin-bottom: 0" align="center">
+		<font size="2">&nbsp;<a href="ihn_red_cto.htm"><img border="0" src="_borders/left.h4.jpg.webp" width="200" height="33" align="middle"></a></font></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<p align="center"><a target="_blank" href="ui_mal_ats.htm">
+		<img border="0" src="_borders/ca23c5f.gif.webp" width="200" height="107"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<p align="center">
+		<a target="_blank" title="Caller-ID" href="callerid.htm">
+		<img border="0" src="_borders/ca23c61.gif.webp" width="200" height="21"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<p align="center"><a href="dor_kv_e.htm" class="vef-topic">&#1052;&#1086;&#1076;&#1077;&#1088;&#1085;&#1080;&#1079;&#1072;&#1094;&#1080;&#1103;&#32;&#1059;&#1059;&#1057;&#32;&#1050;&#1074;&#1072;&#1085;&#1090;&#45;&#1045;&#32;&#1076;&#1083;&#1103;&#32;&#1079;&#1072;&#1075;&#1088;&#1091;&#1079;&#1082;&#1080;&#32;&#1055;&#1054;&#32;&#1095;&#1077;&#1088;&#1077;&#1079;&#32;&#85;&#83;&#66;&#32;&#1080;&#32;&#67;&#70;</a></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<p align="center"><a target="_blank" href="dor_sis.htm" class="vef-topic">&#1052;&#1086;&#1076;&#1077;&#1088;&#1085;&#1080;&#1079;&#1072;&#1094;&#1080;&#1103;&#32;&#1050;&#1074;&#1072;&#1085;&#1090;&#45;&#1057;&#1048;&#1057;&#32;&#1089;&#32;&#1087;&#1083;&#1072;&#1090;&#1086;&#1081;&#32;&#1059;&#1048;</a></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<p align="center"><a href="tmn_kvant.htm" class="vef-topic">&#1044;&#1080;&#1089;&#1090;&#1072;&#1085;&#1094;&#1080;&#1086;&#1085;&#1085;&#1086;&#1077;&#32;&#1080;&#1079;&#1084;&#1077;&#1088;&#1077;&#1085;&#1080;&#1077;&#44;&#32;&#1091;&#1087;&#1088;&#1072;&#1074;&#1083;&#1077;&#1085;&#1080;&#1077;&#32;&#1080;&#32;&#1084;&#1086;&#1085;&#1080;&#1090;&#1086;&#1088;&#1080;&#1085;&#1075;&#32;&#1040;&#1058;&#1057;&#32;&#40;&#84;&#77;&#78;&#41;</a></td>
+	</tr>
+</table>
+
+<table border="0" width="204" height="58" cellspacing="0" cellpadding="0" style="border-color: #FFFFFF">
+	<tr>
+		<td align="center" style="border-color: #FFFFFF">
+		<a target="_blank" href="http://www.webmoney.ru/rus/index.shtml">
+		<img border="0" src="_borders/p19cf.gif.webp" width="200" height="107"></a></td>
+	</tr>
+	<tr>
+		<td align="center" style="border-color: #FFFFFF">&nbsp;</td>
+	</tr>
+	<tr>
+		<td align="center" style="border-color: #FFFFFF" bgcolor="#0000FF"><b>
+		<a class="vef-topic" href="sitemap-generator.html">&#1057;&#1075;&#1077;&#1085;&#1077;&#1088;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100;&#32;&#1082;&#1072;&#1088;&#1090;&#1091;&#32;&#1089;&#1072;&#1081;&#1090;&#1072;</a></b></td>
+	</tr>
+	
+</table>
+<p align="center"><a href="record.htm">
+<img border="0" src="_borders/rec_1.gif.webp" width="200" height="173"></a></p>
+<p align="center"><span lang="en-us">
+
+&nbsp; </span></p>
+<p align="center"><script>URL='http://img.gismeteo.ru/flash/mtown.swf?cset=2&tnumber=12&city0=27612&city1=26422&city2=38457&city3=33345&city4=33837&city5=24959&city6=3372&city7=16270&city8=38567&city9=16076&city10=34731&city11=34635';w='160';h='215';value='cset=2&tnumber=12&city0=27612&city1=26422&city2=38457&city3=33345&city4=33837&city5=24959&city6=3372&city7=16270&city8=38567&city9=16076&city10=34731&city11=34635';lang='ru';</script></p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center"><A title="Курсы валют. Подробнее..." href="http://www.othello.ru/currency"></A></p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center"></p>
+<p align="center">&nbsp;</p>
+
+</td><td valign="top" width="24"></td><!--msnavigation--><td valign="top">
+
+<div class="Section25">
+	<p align="left" style="text-indent: 1px; margin: 0 1px">
+	&nbsp;</p>
+	<p align="left" style="text-indent: 1px; margin: 0 1px">
+	<font face="Arial"><b>Основные отладочные 
+	операции<span style="text-transform:uppercase"> </span></b></font></p>
+	<p align="left" style="text-indent: 1px; margin: 0 1px">
+	<font face="Arial" size="2">
+	<b><span style="text-transform: uppercase">&nbsp;</span></b></font></p>
+	<hr>
+	<p align="left" style="text-indent: 1px; margin: 0 1px">
+	<font face="Arial">
+	<b><span style="text-transform: uppercase"><font size="2">&nbsp;</font></span></b><span style="text-transform: uppercase; font-weight:700"><font size="2">&nbsp;</font></span></font></p>
+	<table class="MsoNormalTable" border="0" cellspacing="0" cellpadding="0" style="border-collapse: collapse; margin-left: 5.4pt">
+		<thead>
+			<tr style="page-break-inside:avoid">
+				<td width="654" colspan="2" valign="top" style="width:490.5pt;padding:0cm 5.4pt 0cm 5.4pt">
+				<p align="left" style="text-indent: 1px; margin: 0 1px">
+				<font face="Arial" size="2">
+				<b>Таблица<span style="text-transform:uppercase"> 
+				1.9.1 </span>Основные отладочные операции</b></font></p>
+				<p align="left" style="text-indent: 1px; margin: 0 1px">
+				<b><font face="Arial" size="2">&nbsp;</font></b></td>
+			</tr>
+			<tr style="page-break-inside:avoid">
+				<td width="186" valign="top" style="width:139.5pt;border:solid windowtext 1.5pt;
+   border-bottom:none;padding:0cm 5.4pt 0cm 5.4pt">
+				<p align="left" style="text-indent: 1px; margin: 0 1px">
+				<font face="Arial" size="2">
+				<b>Коды директив</b></font></p>
+				<p align="left" style="text-indent: 1px; margin: 0 1px">
+				<b><font face="Arial" size="2">&nbsp;</font></b></td>
+				<td width="468" valign="top" style="width: 351.0pt; border-left: medium none; border-right: 1.5pt solid windowtext; border-top: 1.5pt solid windowtext; border-bottom: medium none; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+				<p align="left" style="text-indent: 1px; margin: 0 1px">
+				<font face="Arial" size="2">
+				<b>Назначение пуско - наладочных 
+				операций</b></font></td>
+			</tr>
+		</thead>
+		<tr style="page-break-inside:avoid">
+			<td width="186" valign="top" style="width: 139.5pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: 1.5pt solid windowtext; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>ОО 0,0-</b></font></td>
+			<td width="468" valign="top" style="width: 351.0pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: 1.5pt solid windowtext; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">Установка ОЗУ в исходное состояние 
+			со сбросом ДВО.</font></b></td>
+		</tr>
+		<tr style="page-break-inside:avoid">
+			<td width="186" valign="top" style="width: 139.5pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>ОО 0,1-</b></font></td>
+			<td width="468" valign="top" style="width: 351.0pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">Установка ОЗУ в исходное состояние 
+			без сброса ДВО.</font></b></td>
+		</tr>
+		<tr style="page-break-inside:avoid">
+			<td width="186" valign="top" style="width: 139.5pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>ОО 1-</b></font></td>
+			<td width="468" valign="top" style="width: 351.0pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial"><font size="2">Полная установка телефонной&nbsp; 
+			периферии в исходное состояние. Запуск&nbsp; от типа 1</font><span lang="LV"><font size="2">F 
+			до типа 00 – в ручном режиме (ТО 7 -).</font></span></font></b></td>
+		</tr>
+		<tr style="page-break-inside:avoid">
+			<td width="186" valign="top" style="width: 139.5pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial">
+			<b><font size="2">ТО 3</font><span lang="LV"><font size="2">F 
+			- </font> </span></b></font></td>
+			<td width="468" valign="top" style="width: 351.0pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial"><font size="2">Установка ТЛФ периферии в исходное 
+			состояние. Запуск от типа 1</font><span lang="LV"><font size="2">F</font></span><font size="2"> 
+			до типа 00 в автоматическом режиме с включением АТС в нагрузку</font><span lang="LV"><font size="2">.</font></span></font></b></td>
+		</tr>
+		<tr style="page-break-inside:avoid">
+			<td width="186" valign="top" style="width: 139.5pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>ОО 2,Х-</b></font></td>
+			<td width="468" valign="top" style="width: 351.0pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">Установка ТЛФ периферии по типу УТП. 
+			Где: Х - тип УТП, где</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial"><font size="2">Х</font><span lang="LV"><font size="2">:= 
+			6 – </font> </span><font size="2">по комплектам ИК,</font></font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">&nbsp;&nbsp; = 7 - по комплектам ВК,</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">&nbsp;&nbsp; = 13 - по комплектам ЦСЛЕ,</font></b></td>
+		</tr>
+		<tr style="page-break-inside:avoid">
+			<td width="186" valign="top" style="width: 139.5pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>ОО 3-</b></font></td>
+			<td width="468" valign="top" style="width: 351.0pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2"><b>Перевод АТСЭ из ручного режима 
+			обслуживания в автоматический (после ТО 7 -). Применяйте после 
+			запуска директивы 00 1- для включения АТС в ОВ.</b></font></td>
+		</tr>
+		<tr style="page-break-inside:avoid">
+			<td width="186" valign="top" style="width: 139.5pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>ОО 4,0,<u>ХХХ</u>,-</b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1</b></font></td>
+			<td width="468" valign="top" style="width: 351.0pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">Директива чтения АЗУ</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">1 - Адрес выхода.</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2"><b>Пример ответа: АЗУ ХХХ.</b></font></td>
+		</tr>
+		<tr style="page-break-inside:avoid">
+			<td width="186" valign="top" style="width: 139.5pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>ОО 4,1,<u>ХХХ</u>,<u>ХХХ </u>–</b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2</b></font></td>
+			<td width="468" valign="top" style="width: 351.0pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">Директива записи в АЗУ с контролем.</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">1 - Адрес выхода,</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">2 - Адрес входа.</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">Пример ответной печати:</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>АЗУ ВКЛ ХХХ</b></font></td>
+		</tr>
+		<tr style="page-break-inside:avoid">
+			<td width="186" valign="top" style="width: 139.5pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>ОО 4,2,<u>ХХХ</u> –</b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1</b></font></td>
+			<td width="468" valign="top" style="width: 351.0pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">Директива чтения КВВ9. </font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">1 - Адрес КВВ9.</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">Пример ответной печати:</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>КВВ9 НЕ ВКЛ ХХХ</b></font></td>
+		</tr>
+		<tr style="page-break-inside: avoid">
+			<td width="186" valign="top" style="width: 139.5pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>ОО 4,2,<u>ХХХ</u> –</b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1</b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>&nbsp;</b></font></td>
+			<td width="468" valign="top" style="width: 351.0pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">Частный случай для контроля ТЭЗ ФГС 
+			(чтение информации из КВВ9, соответствующей E-ым циклам каждого 
+			БАЛ-а.</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">1 - АдрФГС.</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b>
+			<font size="2" face="Arial">Пример ответной печати:</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>КВВ9&nbsp; ВКЛ ХХХ</b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">Структура байта информации, 
+			читаемого из ФГС:</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">P/7/ - ТГ2 Цикл однократный сбой,</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">P/6/ - ТГ1 Цикл многократный сбой,</font></b></td>
+		</tr>
+	</table>
+</div>
+<span lang="LV" style="font-family: 'Arial'; font-weight:700">
+<font size="2">
+<br clear="all" style="page-break-before: always">
+&nbsp;</font></span><div class="Section26">
+	<p align="left" style="text-indent: 1px; margin: 0 1px">
+	<b><font face="Arial" size="2">&nbsp;</font></b></p>
+	<table class="MsoNormalTable" border="0" cellspacing="0" cellpadding="0" style="border-collapse: collapse; margin-left: -3.6pt">
+		<tr style="page-break-inside: avoid">
+			<td style="border-left: medium none; border-right: medium none; border-top: medium none; border-bottom: 1.5pt solid windowtext; padding: 0cm" width="5">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b>
+			<font size="2" face="Arial">&nbsp;</font></b></td>
+			<td width="631" colspan="2" valign="top" style="width:473.2pt;padding:0cm 5.4pt 0cm 5.4pt">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>Продолжение таблицы 1.9.1</b></font></td>
+			<td style="border-left: medium none; border-right: medium none; border-top: medium none; border-bottom: 1.5pt solid windowtext; padding: 0cm" width="30">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b>
+			<font size="2" face="Arial">&nbsp;</font></b></td>
+		</tr>
+		<thead>
+			<tr style="page-break-inside:avoid">
+				<td width="192" colspan="2" valign="top" style="width: 144.0pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.5pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+				<p align="left" style="text-indent: 1px; margin: 0 1px">
+				<font face="Arial" size="2">
+				<b>Коды директив</b></font></p>
+				<p align="left" style="text-indent: 1px; margin: 0 1px">
+				<b><font face="Arial" size="2">&nbsp;</font></b></td>
+				<td width="474" colspan="2" valign="top" style="width: 355.5pt; border-left: medium none; border-right: 1.5pt solid windowtext; border-top: 1.5pt solid windowtext; border-bottom: 1.5pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+				<p align="left" style="text-indent: 1px; margin: 0 1px">
+				<font face="Arial" size="2">
+				<b>Назначение пуско - наладочных 
+				операций</b></font></td>
+			</tr>
+		</thead>
+		<tr style="page-break-inside:avoid">
+			<td width="192" colspan="2" valign="top" style="width: 144.0pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: medium none; border-bottom: medium none; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>&nbsp;</b></font></td>
+			<td width="474" colspan="2" valign="top" style="width: 355.5pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: medium none; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">P/5/ - ТГ0 Сверхцикл однократный 
+			сбой,</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">P/4/ - 0*,</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">P/3/ - 0*&nbsp; Разряды P/4...0/ ,</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">P/2/ - 1*&nbsp; синхрогруппа сверхцикла,</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">P/1/ - 0*&nbsp; жестко зашитая на ФГС,</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">P/0/ - 1*.</font></b></td>
+		</tr>
+		<tr style="page-break-inside:avoid">
+			<td width="192" colspan="2" valign="top" style="width: 144.0pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: 1.0pt solid windowtext; border-bottom: 1.5pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial">
+			<b><font size="2">ОО 4,3, <u>ХХХ</u>,</font><u><font size="2">ХХХ</font></u><font size="2"> 
+			–</font></b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2</font></b></td>
+			<td width="474" colspan="2" valign="top" style="width: 355.5pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: 1.0pt solid windowtext; border-bottom: 1.5pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">Директива записи в КВВ9 с контролем.
+			</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">1 – Адрес КВВ9,</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">2 – информация.</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">Пример ответной печати: </font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>КВВ9&nbsp; ВКЛ ХХХ</b></font></td>
+		</tr>
+		<tr style="page-break-inside:avoid">
+			<td width="192" colspan="2" valign="top" style="width: 144.0pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: medium none; border-bottom: 1.5pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>ОО 5,Х -</b></font></td>
+			<td width="474" colspan="2" valign="top" style="width: 355.5pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.5pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2"><b>Выбор номера ствола. Отображение 
+			находится в ячейке 11079.</b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">Х = 0 - 0 ствол</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">Х = 1 - 1 ствол</font></b></td>
+		</tr>
+		<tr style="page-break-inside:avoid">
+			<td width="192" colspan="2" valign="top" style="width: 144.0pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>ОО 7,Х,Т-</b></font></td>
+			<td width="474" colspan="2" valign="top" style="width: 355.5pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b>
+			<span style="font-family: 'Arial'">
+			<font size="2">Запуск УТП по типу и номеру обьекта УТП. Индивидуальная установка в 
+			исходное состояние по типу оборудования Т и по номеру комплекта 
+			(пакета) </font> </span>
+			<span lang="EN-AU" style="font-family: 'Arial'">
+			<font size="2">X</font></span><span style="font-family: 'Arial'"><font size="2">. 
+			Применяйте в ручном режиме для установки комплекта в исходное 
+			состояние. Тип и действия УТП указаны в таблице 1.1.1.1 </font> </span>
+			<span lang="EN-AU" style="font-family: 'Arial'">
+			<font size="2">E</font></span><span style="font-family: 'Arial'"><font size="2">сли 
+			эта операция не завершается успешно, то она зацикливается.</font></span></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b>
+			<span lang="EN-AU" style="font-family: 'Arial'">
+			<font size="2">T</font></span><span style="font-family: 'Arial'"><font size="2"> 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; 6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; по комплектам ИК;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font>
+			</span>
+			<span lang="EN-AU" style="font-family: 'Arial'">
+			<font size="2">X</font></span><span style="font-family: 'Arial'"><font size="2"> 
+			- линейный номер К</font></span><span lang="EN-AU" style="font-family: 'Arial'"><font size="2">C</font></span><span style="font-family: 'Arial'"><font size="2">Л;</font></span></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<span style="font-family: 'Arial'; font-weight:700">
+			<font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp; 7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; по комплектам ВК;</font></span></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			13&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; по комплектам ЦСЛЕ;
+			</font>
+			<span lang="EN-GB"><font size="2">X</font></span><font size="2"> 
+			- номер пакета ЦСЛЕ.</font></font></b></td>
+		</tr>
+		<tr style="page-break-inside:avoid">
+			<td width="192" colspan="2" valign="top" style="width: 144.0pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p style="punctuation-wrap: simple; text-autospace: none; vertical-align: baseline; text-indent: 1px; margin: 0 1px" align="left">
+			<b>
+			<font size="2" face="Arial">ТО 20,<u>ХХ</u>,<u>ХХ</u>,<u><span lang="EN-GB">XXYY</span></u> 
+			–</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3</font></b></td>
+			<td width="474" colspan="2" valign="top" style="width: 355.5pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: medium none; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">Директива чтения массива ЦСЛ4, где:</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">1 - номер пакета ЦСЛЕ,</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">2 - начальный адрес;</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial">
+			<b><font size="2">3 </font>
+			<span lang="LV"><font size="2">: </font> </span>
+			<span lang="EN-GB"><font size="2">XX</font></span><font size="2">&nbsp;&nbsp;&nbsp;&nbsp; 
+			- код операции:</font></b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial">
+			<b><font size="2">02 
+			- чтение, при этом </font>
+			<span lang="EN-GB"><font size="2">YY</font></span><font size="2"> 
+			- количество читаемых байт.-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Количество читаемых байт 
+			должно быть кратно восьми (т.е. 00, 08, 10, 18, 20... в 
+			шестнадцатиричной системе счисления);</font></b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial">
+			<b><font size="2">03 
+			- запись, при этом </font>
+			<span lang="EN-GB"><font size="2">YY</font></span><font size="2"> 
+			– информация для записи (для обеспечения возможности записи 
+			необходимо взвести флаг разрешения записи, т.е. по адресу </font>
+			<span lang="LV"><font size="2">F</font></span><font size="2">018 
+			записать </font><span lang="LV"><font size="2">3C</font></span><font size="2">);</font></b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial">
+			<b><font size="2">05</font></b><font size="2"><b> 
+			– сброс счетчиков аварий, при этом Ан и </b></font><b>
+			<span lang="EN-GB"><font size="2">YY</font></span></b><font size="2"><b> 
+			значения не имеет (ТО 20,,500 &#8209;).</b></font></font></td>
+		</tr>
+		<tr style="page-break-inside: avoid">
+			<td width="192" colspan="2" valign="top" style="width: 144.0pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>ТО 22,<u>ХХХ</u>,<u>Х</u> –</b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			&nbsp;1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2</b></font></td>
+			<td width="474" colspan="2" valign="top" style="width: 355.5pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: 1.0pt solid windowtext; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2"><b>Блокировка , разблокировка &nbsp;ВК 
+			по номеру.</b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">1 - № ВК,</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">При 2&nbsp; = 0 – разблокировка ВК,</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;= 1 – блокировка ВК.</font></b></td>
+		</tr>
+		<tr height="0">
+			<td width="5" style="border:none">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">&nbsp;</td>
+			<td width="187" style="border:none">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">&nbsp;</td>
+			<td width="444" style="border:none">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">&nbsp;</td>
+			<td width="30" style="border:none">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">&nbsp;</td>
+		</tr>
+	</table>
+</div>
+<span lang="LV" style="font-family: 'Arial'; font-weight:700">
+<font size="2">
+<br clear="all" style="page-break-before: always">
+&nbsp;</font></span><div class="Section27">
+	<p align="left" style="text-indent: 1px; margin: 0 1px">
+	<b><font face="Arial" size="2">
+	<span lang="LV">&nbsp;</span></font></b></p>
+	<table class="MsoNormalTable" border="0" cellspacing="0" cellpadding="0" style="border-collapse: collapse; margin-left: -3.6pt">
+		<tr style="page-break-inside: avoid">
+			<td style="border-left: medium none; border-right: medium none; border-top: medium none; border-bottom: 1.5pt solid windowtext; padding: 0cm" width="5">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b>
+			<font size="2" face="Arial">&nbsp;</font></b></td>
+			<td width="631" colspan="2" valign="top" style="width:473.2pt;padding:0cm 5.4pt 0cm 5.4pt">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>Продолжение таблицы 1.9.1</b></font></td>
+			<td style="border-left: medium none; border-right: medium none; border-top: medium none; border-bottom: 1.5pt solid windowtext; padding: 0cm" width="30">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b>
+			<font size="2" face="Arial">&nbsp;</font></b></td>
+		</tr>
+		<thead>
+			<tr style="page-break-inside:avoid">
+				<td width="192" colspan="2" valign="top" style="width: 144.0pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: medium none; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+				<p align="left" style="text-indent: 1px; margin: 0 1px">
+				<font face="Arial" size="2">
+				<b>Коды директив</b></font></p>
+				<p align="left" style="text-indent: 1px; margin: 0 1px">
+				<b><font face="Arial" size="2">&nbsp;</font></b></td>
+				<td width="474" colspan="2" valign="top" style="width: 355.5pt; border-left: medium none; border-right: 1.5pt solid windowtext; border-top: 1.5pt solid windowtext; border-bottom: medium none; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+				<p align="left" style="text-indent: 1px; margin: 0 1px">
+				<font face="Arial" size="2">
+				<b>Назначение пуско - наладочных 
+				операций</b></font></td>
+			</tr>
+		</thead>
+		<tr style="page-break-inside:avoid">
+			<td width="192" colspan="2" valign="top" style="width: 144.0pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: 1.0pt solid windowtext; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>ТО 23,<u>ХХХ</u>,<u>ХХ</u> –</b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2</b></font></td>
+			<td width="474" colspan="2" valign="top" style="width: 355.5pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: 1.0pt solid windowtext; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">Установка ИК в заданном направлении.</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">1 - номер исходящего комплекта,
+			</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">2 - номер нового направления, в 
+			которое необходимо перевести ИК.</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2"><b>Печать: ХХ</b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">Где ХХ - № стаpого напpавления.</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">Пpи ХХ = FF - блокиpовка ИК.</font></b></td>
+		</tr>
+		<tr style="page-break-inside:avoid">
+			<td width="192" colspan="2" valign="top" style="width: 144.0pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial">
+			<b><font size="2">ТО 39,YХХ - </font></b></font></td>
+			<td width="474" colspan="2" valign="top" style="width: 355.5pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">Определение состояния КСЛ в заданном 
+			направлении.</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">У = 0, группа ИК;</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">У = 1, группа ВК;</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">ХХ - номер направления.</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2"><b>В распечатке указывается текущее 
+			состояние комплекта. Распечатка аналогична распечатке директивы 
+			ТО 32....</b></font></td>
+		</tr>
+		<tr style="page-break-inside:avoid">
+			<td width="192" colspan="2" valign="top" style="width: 144.0pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: medium none; border-bottom: 1.5pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>УК 6,0 - .</b></font></td>
+			<td width="474" colspan="2" valign="top" style="width: 355.5pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.5pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2"><b>Подсчет контрольных сумм по&nbsp; блокам 
+			ЗУ. </b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial"><font size="2">Ответная печать</font><span lang="LV"><font size="2">:</font></span></font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>00160 +<u>ХХХХХ</u>.-<u>ХХХХХ</u>.-<u>ХХХХХ</u>.-<u>ХХХХХ</u>.</b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial">
+			<b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			1&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			2&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			3&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			4</font></b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>00164 +<u>ХХХХХ</u>.-<u>ХХХХХ</u>.-<u>ХХХХХ</u>.-<u>ХХХХХ</u>.</b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			5&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			6&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			7&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			8</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2">
+			<b>00168 +<u>ХХХХХ</u>.</b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			9</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial" size="2"><b>Контрольные суммы выводятся на 
+			дисплей в машинном коде для следующих областей памяти:</b></font></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">1 - 1 доп. блок. ЗУ,</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">2 - 2 доп. блок. ЗУ,</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">3 - 3 доп. блок. ЗУ,</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">4 - 4 доп. блок. ЗУ ППЗУ,</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b>
+			<font size="2" face="Arial">5 - 5 доп. блок. ЗУ, </font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b>
+			<font size="2" face="Arial">6 - 6 доп. блок. ЗУ, </font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b>
+			<font size="2" face="Arial">7 - 1 осн. блок. ЗУ, первая половина, </font>
+			</b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b>
+			<font size="2" face="Arial">8 - 1 осн. блок. ЗУ, вторая половина, </font>
+			</b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">9 -4 доп. блок. ЗУ, ОЗУ.</font></b></td>
+		</tr>
+		<tr style="page-break-inside: avoid">
+			<td width="192" colspan="2" valign="top" style="width: 144.0pt; border-left: 1.5pt solid windowtext; border-right: medium none; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial">
+			<b><font size="2">УК 6,1 - 
+			.</font></b></font></td>
+			<td width="474" colspan="2" valign="top" style="width: 355.5pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b>
+			<font size="2" face="Arial">Директива для сравнения контрольных сумм со снятыми 
+			ранее. </font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<b><font face="Arial" size="2">В адрес сравнения не входит сумма 
+			первого основного блока вторая половина и сумма четвертого 
+			дополнительного блока ОЗУ, т.к. в этих областях расположены 
+			переменные данные и их сумма во время работы ЭАТС&nbsp; может меняться.</font></b></p>
+			<p align="left" style="text-indent: 1px; margin: 0 1px">
+			<font face="Arial"><b><font size="2">При несовпадении печать</font><span lang="LV"><font size="2">: 
+			&nbsp;</font></span><font size="2">НСП.</font></b></font></td>
+		</tr>
+		<tr height="0">
+			<td width="5" style="border:none">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">&nbsp;</td>
+			<td width="187" style="border:none">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">&nbsp;</td>
+			<td width="444" style="border:none">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">&nbsp;</td>
+			<td width="30" style="border:none">
+			<p align="left" style="text-indent: 1px; margin: 0 1px">&nbsp;</td>
+		</tr>
+	</table>
+	<p align="left" style="text-indent: 1px; margin: 0 1px">
+	<b><font face="Arial" size="2">
+	<span lang="LV">&nbsp;</span></font></b></div>
+<span lang="LV" style="font-family: 'Arial'; font-weight:700">
+<font size="2">
+<br clear="all" style="page-break-before: always">
+&nbsp;</font></span><div class="Section28">
+	<p align="left" style="text-indent: 1px; margin: 0 1px">&nbsp;</p>
+</div>
+
+<!--msnavigation--></td></tr><!--msnavigation--></table><!--msnavigation--><table border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td>
+
+<h5>Отправить сообщение для:
+<a href="mailto:supportkvant@gmail.com?subject=WebMaster">
+<span style="text-decoration: none" lang="en-us">Web Master</span></a> с 
+вопросами и замечаниями об этом веб-узле.<br>
+Дата изменения: <span lang="ru">2</span><span lang="en-us">3</span>.03.201<span lang="ru">6</span>
+</h5>
+
+</td></tr><!--msnavigation--></table></body>
+
+</html>

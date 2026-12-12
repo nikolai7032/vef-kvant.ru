@@ -1,0 +1,345 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdStackBSDBase.WSTranslateSocketErrorMsg Method</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdStackBSDBase_WSSocket@Integer@Integer@Integer@Boolean.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!MEMBERTYPE_Methods_TIdStackBSDBase.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdStackDotNet.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdStackBSDBase.WSTranslateSocketErrorMsg Method</div>
+<div class="Element7">
+<a href="TIdStackBSDBase.html">TIdStackBSDBase Class</a> | <a href="!!MEMBEROVERVIEW_TIdStackBSDBase.html">TIdStackBSDBase Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Returns,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Returns,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Builds an exception message using the specified socket error number.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>function</strong> WSTranslateSocketErrorMsg(
+    <strong>const</strong> AErr: integer
+): <strong>string</strong>; <strong>virtual</strong>;</pre></div></div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AErr&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Error number to socket error.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Returns"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Returns');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgReturns">Returns</a></div>
+<div id="divReturns">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+string - <a href="IdSys_pas.html">Exception</a> message text built using the error number and the exception message text.</p></div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+WSTranslateSocketErrorMsg is a string function used to build an exception message using the specified socket error number.&nbsp;</p>
+<p class="Element10">
+WSTranslateSocketErrorMsg merges the value in AErr and the resource string for the error message into the the format specifed in <a href="RSStackError.html">RSStackError</a> using the following numbers and values:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="48%">
+<div class="Element66">
+Error Number&nbsp;</div></td><td class="Element65" valign="top" width="52%">
+<div class="Element66">
+<a href="IdSys_pas.html">Exception</a> Message Resource String&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEINTR.html">Id_WSAEINTR</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEINTR.html">RSStackEINTR</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEBADF.html">Id_WSAEBADF</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEBADF.html">RSStackEBADF</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEACCES.html">Id_WSAEACCES</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEACCES.html">RSStackEACCES</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEFAULT.html">Id_WSAEFAULT</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEFAULT.html">RSStackEFAULT</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEINVAL.html">Id_WSAEINVAL</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEINVAL.html">RSStackEINVAL</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEMFILE.html">Id_WSAEMFILE</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEMFILE.html">RSStackEMFILE</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEWOULDBLOCK.html">Id_WSAEWOULDBLOCK</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEWOULDBLOCK.html">RSStackEWOULDBLOCK</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEINPROGRESS.html">Id_WSAEINPROGRESS</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEINPROGRESS.html">RSStackEINPROGRESS</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEALREADY.html">Id_WSAEALREADY</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEALREADY.html">RSStackEALREADY</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAENOTSOCK.html">Id_WSAENOTSOCK</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackENOTSOCK.html">RSStackENOTSOCK</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEDESTADDRREQ.html">Id_WSAEDESTADDRREQ</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEDESTADDRREQ.html">RSStackEDESTADDRREQ</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEMSGSIZE.html">Id_WSAEMSGSIZE</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEMSGSIZE.html">RSStackEMSGSIZE</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEPROTOTYPE.html">Id_WSAEPROTOTYPE</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEPROTOTYPE.html">RSStackEPROTOTYPE</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAENOPROTOOPT.html">Id_WSAENOPROTOOPT</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackENOPROTOOPT.html">RSStackENOPROTOOPT</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEPROTONOSUPPORT.html">Id_WSAEPROTONOSUPPORT</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEPROTONOSUPPORT.html">RSStackEPROTONOSUPPORT</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAESOCKTNOSUPPORT.html">Id_WSAESOCKTNOSUPPORT</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackESOCKTNOSUPPORT.html">RSStackESOCKTNOSUPPORT</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEOPNOTSUPP.html">Id_WSAEOPNOTSUPP</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEOPNOTSUPP.html">RSStackEOPNOTSUPP</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEPFNOSUPPORT.html">Id_WSAEPFNOSUPPORT</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEPFNOSUPPORT.html">RSStackEPFNOSUPPORT</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEAFNOSUPPORT.html">Id_WSAEAFNOSUPPORT</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEAFNOSUPPORT.html">RSStackEAFNOSUPPORT</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEADDRINUSE.html">Id_WSAEADDRINUSE</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEADDRINUSE.html">RSStackEADDRINUSE</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEADDRNOTAVAIL.html">Id_WSAEADDRNOTAVAIL</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEADDRNOTAVAIL.html">RSStackEADDRNOTAVAIL</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAENETDOWN.html">Id_WSAENETDOWN</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackENETDOWN.html">RSStackENETDOWN</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAENETUNREACH.html">Id_WSAENETUNREACH</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackENETUNREACH.html">RSStackENETUNREACH</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAENETRESET.html">Id_WSAENETRESET</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackENETRESET.html">RSStackENETRESET</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAECONNABORTED.html">Id_WSAECONNABORTED</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackECONNABORTED.html">RSStackECONNABORTED</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAECONNRESET.html">Id_WSAECONNRESET</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackECONNRESET.html">RSStackECONNRESET</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAENOBUFS.html">Id_WSAENOBUFS</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackENOBUFS.html">RSStackENOBUFS</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEISCONN.html">Id_WSAEISCONN</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEISCONN.html">RSStackEISCONN</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAENOTCONN.html">Id_WSAENOTCONN</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackENOTCONN.html">RSStackENOTCONN</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAESHUTDOWN.html">Id_WSAESHUTDOWN</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackESHUTDOWN.html">RSStackESHUTDOWN</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAETOOMANYREFS.html">Id_WSAETOOMANYREFS</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackETOOMANYREFS.html">RSStackETOOMANYREFS</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAETIMEDOUT.html">Id_WSAETIMEDOUT</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackETIMEDOUT.html">RSStackETIMEDOUT</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAECONNREFUSED.html">Id_WSAECONNREFUSED</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackECONNREFUSED.html">RSStackECONNREFUSED</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAELOOP.html">Id_WSAELOOP</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackELOOP.html">RSStackELOOP</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAENAMETOOLONG.html">Id_WSAENAMETOOLONG</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackENAMETOOLONG.html">RSStackENAMETOOLONG</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEHOSTDOWN.html">Id_WSAEHOSTDOWN</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEHOSTDOWN.html">RSStackEHOSTDOWN</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAEHOSTUNREACH.html">Id_WSAEHOSTUNREACH</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackEHOSTUNREACH.html">RSStackEHOSTUNREACH</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="48%">
+<div class="Element68">
+<a href="Id_WSAENOTEMPTY.html">Id_WSAENOTEMPTY</a>&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+<a href="RSStackENOTEMPTY.html">RSStackENOTEMPTY</a>&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+When AErr contains a value other those specified above, the exception text will be blank.&nbsp;</p>
+<p class="Element10">
+WSTranslateSocketErrorMsg is used in <a href="TIdStackBSDBase_RaiseSocketError@integer.html">RaiseSocketError</a> to perpare the exception message for the socket error.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdStackBSDBase_RaiseSocketError@integer.html">TIdStackBSDBase.RaiseSocketError</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdStackBSDBase.html">TIdStackBSDBase Class</a>, <a href="!!MEMBEROVERVIEW_TIdStackBSDBase.html">TIdStackBSDBase Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

@@ -1,0 +1,546 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>IdTelnet.pas</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="IdTCPStream_pas.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!FILES.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="IdTelnetServer_pas.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+IdTelnet.pas</div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Description,See_Also,Classes,Enumerations,Types,Constants,Legend', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Description,See_Also,Classes,Enumerations,Types,Constants,Legend', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Contains Classes, Types, Procedures, and Functions needed to define and implement a Telnet client.</p></div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+IdTelnet.pas contains Classes, Types, Procedures, and Functions needed to define and implement a Telnet client.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdTelnet.html">TIdTelnet</a>&nbsp;</p>
+<p class="Element10">
+ <a href="IndySupport.html">IndySupport</a></p></div>
+</div>
+</div>
+<a name="Classes"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Classes');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgClasses">Classes</a></div>
+<div id="divClasses">
+<div class="Element11">
+<div class="Element10">
+<div class="Element212">
+<div class="TableDiv">
+<table cellspacing="0" class="Table0">
+<tr>
+<td class="Element200" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element201">
+ &nbsp;</div></td><td class="Element200" valign="top" width="24%">
+<div class="Element201">
+Name&nbsp;</div></td><td class="Element204" valign="top" width="66%">
+<div class="Element205">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="EIdTelnetClientConnectError.html">EIdTelnetClientConnectError</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Exception for Telnet connection errors.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="EIdTelnetError.html">EIdTelnetError</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Ancestor for Indy Telnet exceptions.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="EIdTelnetServerOnDataAvailableIsNil.html">EIdTelnetServerOnDataAvailableIsNil</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Exception for Telnet OnDataAvailable event notification.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdTelnet.html">TIdTelnet</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Implements a TELNET protocol client.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdTelnetReadThread.html">TIdTelnetReadThread</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+TELNET client thread that listens for responses to key input and protocol negotiations.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Enumerations"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Enumerations');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgEnumerations">Enumerations</a></div>
+<div id="divEnumerations">
+<div class="Element11">
+<div class="Element10">
+<div class="Element212">
+<div class="TableDiv">
+<table cellspacing="0" class="Table0">
+<tr>
+<td class="Element200" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element201">
+ &nbsp;</div></td><td class="Element200" valign="top" width="24%">
+<div class="Element201">
+Name&nbsp;</div></td><td class="Element204" valign="top" width="66%">
+<div class="Element205">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_enum.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdTelnetCommand.html">TIdTelnetCommand</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Specifies the commands recognized by the TELNET command event handler.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_enum.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdTelnetState.html">TIdTelnetState</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents TELNET client states.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Types"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Types');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgTypes">Types</a></div>
+<div id="divTypes">
+<div class="Element11">
+<div class="Element10">
+<div class="Element212">
+<div class="TableDiv">
+<table cellspacing="0" class="Table0">
+<tr>
+<td class="Element200" valign="top" width="34%">
+<div class="Element201">
+Name&nbsp;</div></td><td class="Element204" valign="top" width="66%">
+<div class="Element205">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TIdTelnetCommandEvent.html">TIdTelnetCommandEvent</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Event type raised to handle and respond to TELNET commands.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TIdTelnetDataAvailEvent.html">TIdTelnetDataAvailEvent</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Event type that occurs when data is received by the TELNET client.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Constants"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Constants');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgConstants">Constants</a></div>
+<div id="divConstants">
+<div class="Element11">
+<div class="Element10">
+<div class="Element212">
+<div class="TableDiv">
+<table cellspacing="0" class="Table0">
+<tr>
+<td class="Element200" valign="top" width="34%">
+<div class="Element201">
+Name&nbsp;</div></td><td class="Element204" valign="top" width="66%">
+<div class="Element205">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNC_AO.html">TNC_AO</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Abort Output command.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNC_AYT.html">TNC_AYT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET command Are You There.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNC_BREAK.html">TNC_BREAK</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Break command.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNC_DATA_MARK.html">TNC_DATA_MARK</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Data Mark in a Synch stream.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNC_DO.html">TNC_DO</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET command to perform or confirm an option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNC_DONT.html">TNC_DONT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET command to stop or confirm stopping an option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNC_EC.html">TNC_EC</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Erase Character command.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNC_EL.html">TNC_EL</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Erase Line command.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNC_EOR.html">TNC_EOR</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET End-of-Record command.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNC_GA.html">TNC_GA</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Go Ahead command.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNC_IAC.html">TNC_IAC</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Interpret As Command directive.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNC_IP.html">TNC_IP</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Interrupt Process command.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNC_NOP.html">TNC_NOP</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET No Operation command.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNC_SB.html">TNC_SB</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Subnegotiation Begin command.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNC_SE.html">TNC_SE</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Subnegotiation End command.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNC_WILL.html">TNC_WILL</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET command to begin or confirm an option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNC_WONT.html">TNC_WONT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET command to refuse or cease performing an option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_3270REGIME.html">TNO_3270REGIME</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET 3270 Regime option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_AMSN.html">TNO_AMSN</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Approximate Message Size Negotiation option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_AUTH.html">TNO_AUTH</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Authenticate option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_BINARY.html">TNO_BINARY</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Binary Transmission option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_BYTE_MACRO.html">TNO_BYTE_MACRO</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Byte Macro option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_DET.html">TNO_DET</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Data Entry Terminal option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_EA.html">TNO_EA</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Extended ASCII option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_ECHO.html">TNO_ECHO</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Echo option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_ENCRYPT.html">TNO_ENCRYPT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Encryption option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_EOL.html">TNO_EOL</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Extended-Options-List option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_EOR.html">TNO_EOR</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET End-of-Record option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_LINEMODE.html">TNO_LINEMODE</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Line Mode option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_LOGOUT.html">TNO_LOGOUT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Logout option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_NAWS.html">TNO_NAWS</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET NVT Approximate Window Size option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_OCRD.html">TNO_OCRD</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Output Carriage-Return Disposition option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_OFD.html">TNO_OFD</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET option Output FormFeed Disposition.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_OHTD.html">TNO_OHTD</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Output Horizontal Tab Disposition option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_OHTS.html">TNO_OHTS</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Output Horizontal Tab Stops option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_OLD.html">TNO_OLD</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Output Linefeed Disposition option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_OLW.html">TNO_OLW</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Output Line Width option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_OM.html">TNO_OM</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Output Marking option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_OPS.html">TNO_OPS</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Output Page Size option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_OVT.html">TNO_OVT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Output Vertical Tabstops option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_OVTD.html">TNO_OVTD</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Output Vertical Tab Disposition option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_RCTE.html">TNO_RCTE</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Remote Controlled Transmit and Echo option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_RECONNECT.html">TNO_RECONNECT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Reconnection option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_RFLOW.html">TNO_RFLOW</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Remote Flow Control option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_SGA.html">TNO_SGA</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Suppress Go Ahead option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_SL.html">TNO_SL</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Send Location option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_STATUS.html">TNO_STATUS</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Status option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_SUPDUP.html">TNO_SUPDUP</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET SUPDUP Terminal Service option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_SUPDUP_OUTPUT.html">TNO_SUPDUP_OUTPUT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET SUPDUP Terminal Output option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_TACACS_ID.html">TNO_TACACS_ID</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET TACACS User Identification option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_TERM_SPEED.html">TNO_TERM_SPEED</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Terminal Speed option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_TERMTYPE.html">TNO_TERMTYPE</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Terminal Type option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_TIMING_MARK.html">TNO_TIMING_MARK</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Timing Mark option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_TLN.html">TNO_TLN</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Terminal Location Number option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_X3PAD.html">TNO_X3PAD</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET X.3 PAD option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNO_XDISPLOC.html">TNO_XDISPLOC</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET X Display Location option.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNOS_NAME.html">TNOS_NAME</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents a TELNET Suboption Name.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNOS_REPLY.html">TNOS_REPLY</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents a TELNET Suboption reply.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNOS_TERM_IS.html">TNOS_TERM_IS</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Temrinal Identification Suboption.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TNOS_TERMTYPE_SEND.html">TNOS_TERMTYPE_SEND</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Represents the TELNET Terminal Type Send Suboption.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Legend"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Legend');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgLegend">Legend</a></div>
+<div id="divLegend">
+<div class="Element11">
+<div class="Element10">
+<div class="Element212">
+<div class="TableDiv">
+<table cellspacing="0" class="Table2">
+<tr>
+<td class="Element202" valign="top" width="50%">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element206" valign="top" width="50%">
+<div class="Element207">
+Class&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="50%">
+<div class="Element203">
+<img src="indicator_enum.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element206" valign="top" width="50%">
+<div class="Element207">
+Enumeration&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

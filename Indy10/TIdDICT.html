@@ -1,0 +1,392 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdDICT Class</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdDefinitions_Items.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!CLASSES.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="!!MEMBEROVERVIEW_TIdDICT.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdDICT Class</div>
+<div class="Element7">
+<a href="!!MEMBERTYPE_Methods_TIdDICT.html">TIdDICT Methods</a> | <a href="!!MEMBERTYPE_Properties_TIdDICT.html">TIdDICT Properties</a> | <a href="!!MEMBEROVERVIEW_TIdDICT.html">TIdDICT Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('File,Hierarchy,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('File,Hierarchy,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Implements a client for the Dictionary <a href="TIdDICT_Server.html">Server</a> Protocol.</p></div>
+</div>
+<a name="File"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('File');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgFile">File</a></div>
+<div id="divFile">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="IdDICT_pas.html">IdDICT</a></p></div>
+</div>
+</div>
+<a name="Hierarchy"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Hierarchy');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgHierarchy">Hierarchy</a></div>
+<div id="divHierarchy">
+<div class="Element151"><div class="Element150"><pre class="Element150"><img src="TIdDICT.png.webp" border="0" alt="" title="" usemap="#TIdDICT"><map class="Element150" name="TIdDICT"><area class="Element150" shape="rect" coords="139,0,257,15" href="TIdInitializerComponent.html"><area class="Element150" shape="rect" coords="287,0,388,15" href="TIdBaseComponent.html"><area class="Element150" shape="rect" coords="418,0,499,15" href="TIdComponent.html"><area class="Element150" shape="rect" coords="795,0,871,15" href="TIdTCPClient.html"><area class="Element150" shape="rect" coords="901,0,958,15" href="TIdDICT.html"><area class="Element150" shape="rect" coords="657,0,765,15" href="TIdTCPClientCustom.html"><area class="Element150" shape="rect" coords="529,0,627,15" href="TIdTCPConnection.html"></map></pre></div></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100">TIdDICT = <strong>class</strong>(TIdTCPClient);</pre></div></div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+TIdDICT is a <a href="TIdTCPClient.html">TIdTCPClient</a> descendant that implements a client for the Dictionary <a href="TIdDICT_Server.html">Server</a> Protocol, as described in the Internet Standards document:&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc2229.txt"> RFC 2229 - A Dictionary Server Protocol </a>&nbsp;</p>
+<p class="Element10">
+The DICT protocol is designed to provide access to multiple databases. Word definitions can be requested, the word index can be searched (using an easily extended set of algorithms), information about the server can be provided (e.g., which index search strategies are supported, or which databases are available), and information about a database can be provided (e.g., copyright, citation, or distribution information). Further, the DICT protocol has hooks that can be used to restrict access to some or all of the databases available on a DICT server.&nbsp;</p>
+<p class="Element10">
+TIdDICT provides properties and methods needed to implement the following DICT commands:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+AUTH&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+CLIENT&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+DEFINE&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+HELP&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+MATCH&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+OPTION MIME&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+QUIT&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+SASLAUTH&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+SHOW DB&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+SHOW INFO&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+SHOW SERVER&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+SHOW STRAT&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+STATUS&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<div class="Element15">
+Summary of Response Codes</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+Below is a summary of response codes used in the DICT protocol. (x) in the first column indicates the response has defined arguments that must be provided.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="2%">
+<div class="Element66">
+?&nbsp;</div></td><td class="Element65" valign="top" width="9%">
+<div class="Element66">
+Rsp&nbsp;</div></td><td class="Element65" valign="top" width="89%">
+<div class="Element66">
+Meaning&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+x&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+110&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+n databases present - text follows&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+x&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+111&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+n strategies available - text follows&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+112&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+database information follows&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+113&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+help text follows&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+114&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+server information follows&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+130&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+challenge follows&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+x&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+150&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+n definitions retrieved - definitions follow&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+x&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+151&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+word database name - text follows&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+x&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+152&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+n matches found - text follows&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+210&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+(optional timing and statistical information here)&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+x&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+220&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+text msg-id&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+221&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+Closing Connection&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+230&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+Authentication successful&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+250&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+ok (optional timing information here)&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+330&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+send response&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+420&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+<a href="TIdDICT_Server.html">Server</a> temporarily unavailable&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+421&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+<a href="TIdDICT_Server.html">Server</a> shutting down at operator request&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+500&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+Syntax error, command not recognized&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+501&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+Syntax error, illegal parameters&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+502&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+Command not implemented&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+503&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+Command parameter not implemented&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+530&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+Access denied&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+531&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+Access denied, use &quot;SHOW INFO&quot; for server information&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+532&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+Access denied, unknown mechanism&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+550&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+Invalid database, use &quot;SHOW DB&quot; for list of databases&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+551&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+Invalid strategy, use &quot;SHOW STRAT&quot; for a list of strategies&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+552&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+No <a href="TIdDICT_Match@String@String@String@TIdMatchList.html">match</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+554&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+No databases present&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+&nbsp;</div></td><td class="Element67" valign="top" width="9%">
+<div class="Element68">
+555&nbsp;</div></td><td class="Element67" valign="top" width="89%">
+<div class="Element68">
+No strategies available&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdTCPClient.html">TIdTCPClient</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="!!MEMBERTYPE_Methods_TIdDICT.html">TIdDICT Methods</a>, <a href="!!MEMBERTYPE_Properties_TIdDICT.html">TIdDICT Properties</a>, <a href="!!MEMBEROVERVIEW_TIdDICT.html">TIdDICT Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

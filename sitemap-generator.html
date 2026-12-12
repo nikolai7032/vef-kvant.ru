@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Генерация карты сайта — Vef-Kvant</title>
+  <link rel="stylesheet" href="vef-theme.css">
+  <script src="vef-theme.js" defer></script>
+  <script src="sitemap-generator.js" defer></script>
+</head>
+<body>
+  <main class="vef-sitemap">
+    <a href="index.html">На главную</a>
+    <h1>Генерация карты сайта</h1>
+    <form>
+      <label for="site-url">Публичный адрес сайта</label>
+      <input id="site-url" type="url" required placeholder="https://example.org/vef-kvant/">
+      <button type="submit">Скачать sitemap.xml</button>
+    </form>
+    <p role="status"></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdCommandHandler Class</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdCommand_UnparsedParams.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!CLASSES.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="!!MEMBEROVERVIEW_TIdCommandHandler.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdCommandHandler Class</div>
+<div class="Element7">
+<a href="!!MEMBERTYPE_Methods_TIdCommandHandler.html">TIdCommandHandler Methods</a> | <a href="!!MEMBERTYPE_Properties_TIdCommandHandler.html">TIdCommandHandler Properties</a> | <a href="!!MEMBERTYPE_Events_TIdCommandHandler.html">TIdCommandHandler Events</a> | <a href="!!MEMBEROVERVIEW_TIdCommandHandler.html">TIdCommandHandler Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('File,Hierarchy,Description,Todo,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('File,Hierarchy,Description,Todo,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Collection item representing command handlers for a server implementation.</p></div>
+</div>
+<a name="File"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('File');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgFile">File</a></div>
+<div id="divFile">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="IdCommandHandlers_pas.html">IdCommandHandlers</a></p></div>
+</div>
+</div>
+<a name="Hierarchy"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Hierarchy');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgHierarchy">Hierarchy</a></div>
+<div id="divHierarchy">
+<div class="Element151"><div class="Element150"><pre class="Element150"><img src="TIdCommandHandler.png.webp" border="0" alt="" title="" usemap="#TIdCommandHandler"><map class="Element150" name="TIdCommandHandler"><area class="Element150" shape="rect" coords="123,0,231,15" href="TIdCommandHandler.html"></map></pre></div></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100">TIdCommandHandler = <strong>class</strong>(TIdCollectionItem);</pre></div></div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+TIdCommandHandler is a TCollectionItem descendant that implements a mechanism for recognizing valid commands for a Server, and provides methods and properties needed handle parameters, perform actions, and formulate error and success responses.&nbsp;</p>
+<p class="Element10">
+TIdCommandHandler implements an <a href="TIdCommandHandler_OnCommand.html">OnCommand</a> event handler that receives a <a href="TIdCommandEvent.html">TIdCommandEvent</a> event type representing the unique command to be executed. TIdCommandHandler implements the virtual <a href="TIdCommandHandler_Check@string@TIdContext.html">Check</a> method that handles creation of <a href="TIdCommand.html">TIdCommand</a> object instances, signalling of event notifications for the associated command object, as well as preparation of reply and response values for the associated threaded peer connection.&nbsp;</p>
+<p class="Element10">
+TIdCommandHandler is an optional feature for use with <a href="TIdTCPServer.html">TIdTCPServer</a> and descendant classes. TIdCommandHandler can be used when TIdTCPServer.CommandHandlersEnabled indicates that command handlers are desired, and the server has valid TIdCommandHandler instances assigned in the CommandHandlers collection. Under any other circumstance, <a href="TIdTCPServer.html">TIdTCPServer</a> reverts to the default behavior implemented using the <a href="TIdTCPServer_OnExecute.html">TIdTCPServer.OnExecute</a> event handler.</p></div>
+</div>
+</div>
+<a name="Todo"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Todo');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgTodo">Todo</a></div>
+<div id="divTodo">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Update to reflect new <a href="TIdCmdTCPServer.html">TIdCmdTCPServer</a> hierarchy.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdCommandHandler_Check@string@TIdContext.html">Check</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdCommandHandler_OnCommand.html">OnCommand</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdCommandEvent.html">TIdCommandEvent</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdCommand.html">TIdCommand</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdCommandHandlers.html">TIdCommandHandlers</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdCmdTCPServer_CommandHandlersEnabled.html">TIdCmdTCPServer.CommandHandlersEnabled</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdCmdTCPServer_CommandHandlers.html">TIdCmdTCPServer.CommandHandlers</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdTCPServer_OnExecute.html">TIdTCPServer.OnExecute</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="!!MEMBERTYPE_Methods_TIdCommandHandler.html">TIdCommandHandler Methods</a>, <a href="!!MEMBERTYPE_Properties_TIdCommandHandler.html">TIdCommandHandler Properties</a>, <a href="!!MEMBERTYPE_Events_TIdCommandHandler.html">TIdCommandHandler Events</a>, <a href="!!MEMBEROVERVIEW_TIdCommandHandler.html">TIdCommandHandler Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

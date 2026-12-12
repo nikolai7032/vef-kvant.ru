@@ -1,0 +1,1803 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv="Content-Language" content="en-us">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<title>CPMD </title>
+<meta name="keywords" content="CPMD  1.      Оборудование и программы.....................................................   3 1.1. Стандартное оборудование и приборы.....................................   3 1.2. Оборудование &quot;Квант&quot;.............................................................   3  1.3. Программы и прошивки.............................................................   3  2. Схема  подключений....................................................................   5 3. Подготовка  рабочего места........................................................   5 4. Программирование......................................................................   6 5. Тестирование..............................................................................   7 Приложение 1. Перечень программ &quot;Квант-Е&quot;..................................   8 Приложение 2. Список трактов и соответствующих им разъемов......  9 Приложение 3. Схема кросс-колодки для проверки 2 Мв потоков...... 10 Приложение 4. Пример печати рестарта контроллера ТЭЗ УКС128.... 11 Приложение 5. Световая индикация ТЭЗ ЦПМД................................. 13 Приложение 6. Директивы Монитора ТЭЗ УКС128.............................. 14 ">
+<meta name="description" content="CPMD ">
+<link rel="File-List" href="CPMD.files/filelist.xml">
+<style>
+<!--
+div.Section1
+	{page:Section1;}
+div.Section2
+	{page:Section2;}
+div.Section3
+	{page:Section3;}
+div.Section4
+	{page:Section4;}
+div.Section5
+	{page:Section5;}
+ table.MsoNormalTable
+	{mso-style-parent:"";
+	font-size:10.0pt;
+	font-family:"Times New Roman","serif"}
+-->
+</style>
+<!--[if !mso]>
+<style>
+v\:*         { behavior: url(#default#VML) }
+o\:*         { behavior: url(#default#VML) }
+.shape       { behavior: url(#default#VML) }
+</style>
+<![endif]--><!--[if gte mso 9]>
+<xml><o:shapedefaults v:ext="edit" spidmax="1027"/>
+</xml><![endif]-->
+<!--mstheme--><link rel="stylesheet" type="text/css" href="_themes/mstheme29707/msth1011-1251.css"><meta name="Microsoft Theme" content="mstheme29707 1011, default">
+<meta name="Microsoft Border" content="tlb, default">
+<link rel="stylesheet" href="vef-theme.css">
+<script src="vef-theme.js" defer></script>
+</head>
+
+<body><!--msnavigation--><table border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td>
+
+
+<table border="0" cellspacing="0" cellpadding="0" height="213" width="923">
+	<tr>
+		<td height="211" width="186" rowspan="2" background="_borders/statja59.jpg.webp">&nbsp;</td>
+		<td height="110" width="353" background="_borders/21.jpg.webp">&nbsp;</td>
+		<td height="110" width="125" background="_borders/20.jpg.webp">&nbsp;</td>
+		<td height="110" width="125" background="_borders/14.jpg.webp">&nbsp;</td>
+		<td height="110" width="135" background="_borders/1.jpg">&nbsp;</td>
+	</tr>
+	<tr>
+		<td height="110" width="353" background="_borders/27.jpg.webp">&nbsp;</td>
+		<td height="110" width="125" background="_borders/31.jpg.webp" align="center">&nbsp;</td>
+		<td height="103" width="119" background="_borders/33.jpg.webp">&nbsp;</td>
+		<td height="103" width="135" background="_borders/30.jpg.webp" align="justify" valign="bottom">&nbsp;</td>
+	</tr>
+</table>
+
+</td></tr><!--msnavigation--></table><!--msnavigation--><table dir="ltr" border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td valign="top" width="1%">
+
+
+<table border="0" width="184" height="25" style="border-collapse: collapse">
+	<tr>
+		<td colspan="2"><span class="vef-brand">Vef-Kvant</span></td>
+	</tr>
+	<tr>
+		<td width="90"><a target="_self" href="index.htm" class="vef-menu-link">&#1043;&#1083;&#1072;&#1074;&#1085;&#1072;&#1103;</a></td>
+		<td><a target="_parent" href="metal.htm" class="vef-menu-link">&#1044;&#1086;&#1082;&#1091;&#1084;&#1077;&#1085;&#1090;&#1072;&#1094;&#1080;&#1103;</a></td>
+	</tr>
+	<tr>
+		<td width="90"><a target="_parent" href="products.htm" class="vef-menu-link">&#1054;&#1073;&#1086;&#1088;&#1091;&#1076;&#1086;&#1074;&#1072;&#1085;&#1080;&#1077;</a></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="90"><a target="_parent" href="downloads.htm" class="vef-menu-link">&#1047;&#1072;&#1075;&#1088;&#1091;&#1079;&#1082;&#1080;</a></td>
+		<td><a target="_parent" href="contact.htm" class="vef-menu-link">&#1050;&#1086;&#1085;&#1090;&#1072;&#1082;&#1090;&#1099;</a></td>
+	</tr>
+	<tr>
+		<td width="90">&nbsp;</td>
+		<td><a target="_parent" href="services.htm" class="vef-menu-link">&#1059;&#1089;&#1083;&#1091;&#1075;&#1080;</a></td>
+	</tr>
+	<tr>
+		<td width="90"></td>
+		<td></td>
+	</tr>
+	<tr>
+		<td width="90"><span lang="en-us">&nbsp;</span></td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr>
+		<td width="90">&nbsp;</td>
+		<td>&nbsp;</td>
+	</tr>
+	<tr>
+		<td colspan="2" valign="middle"><a href="Black_list.htm">
+		<img border="0" src="_borders/57272474274272727272_2.gif.webp" width="201" height="220"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2" valign="middle">
+		<p align="center"><a href="oIP.htm">
+		<img border="0" src="_borders/tdm.jpg.webp" width="201" height="266"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2" valign="middle">
+		<p align="center"><a href="FDUSB.htm">
+		<img border="0" src="_borders/left.h10.jpg.webp"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2" valign="middle">
+		<p align="center"><a href="FDUSB.htm">
+		<img border="0" src="11120128293144229876.jpg.webp" width="204" height="48"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<p align="center"><a href="FDUSB.htm">
+		<img border="0" src="_borders/left.h6.jpg.webp"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2"><a href="sorm.htm"><img border="0" src="_borders/left.h7.jpg.webp"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<p align="center"><a href="ss7.htm">
+		<img border="0" src="_borders/left.h8.jpg.webp"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<p align="center">
+		<a title="На Одной Плате Универсального Интерфейса " target="_blank" href="ats_ps.htm">
+		<img border="0" src="_borders/left.h3.gif.webp"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2" valign="middle">
+		<p style="margin-top: 0; margin-bottom: 0" align="center">
+		<font size="2">&nbsp;<a href="ihn_red_cto.htm"><img border="0" src="_borders/left.h4.jpg.webp" width="200" height="33" align="middle"></a></font></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<p align="center"><a target="_blank" href="ui_mal_ats.htm">
+		<img border="0" src="_borders/ca23c5f.gif.webp" width="200" height="107"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<p align="center">
+		<a target="_blank" title="Caller-ID" href="callerid.htm">
+		<img border="0" src="_borders/ca23c61.gif.webp" width="200" height="21"></a></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<p align="center"><a href="dor_kv_e.htm" class="vef-topic">&#1052;&#1086;&#1076;&#1077;&#1088;&#1085;&#1080;&#1079;&#1072;&#1094;&#1080;&#1103;&#32;&#1059;&#1059;&#1057;&#32;&#1050;&#1074;&#1072;&#1085;&#1090;&#45;&#1045;&#32;&#1076;&#1083;&#1103;&#32;&#1079;&#1072;&#1075;&#1088;&#1091;&#1079;&#1082;&#1080;&#32;&#1055;&#1054;&#32;&#1095;&#1077;&#1088;&#1077;&#1079;&#32;&#85;&#83;&#66;&#32;&#1080;&#32;&#67;&#70;</a></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<p align="center"><a target="_blank" href="dor_sis.htm" class="vef-topic">&#1052;&#1086;&#1076;&#1077;&#1088;&#1085;&#1080;&#1079;&#1072;&#1094;&#1080;&#1103;&#32;&#1050;&#1074;&#1072;&#1085;&#1090;&#45;&#1057;&#1048;&#1057;&#32;&#1089;&#32;&#1087;&#1083;&#1072;&#1090;&#1086;&#1081;&#32;&#1059;&#1048;</a></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<p align="center"><a href="tmn_kvant.htm" class="vef-topic">&#1044;&#1080;&#1089;&#1090;&#1072;&#1085;&#1094;&#1080;&#1086;&#1085;&#1085;&#1086;&#1077;&#32;&#1080;&#1079;&#1084;&#1077;&#1088;&#1077;&#1085;&#1080;&#1077;&#44;&#32;&#1091;&#1087;&#1088;&#1072;&#1074;&#1083;&#1077;&#1085;&#1080;&#1077;&#32;&#1080;&#32;&#1084;&#1086;&#1085;&#1080;&#1090;&#1086;&#1088;&#1080;&#1085;&#1075;&#32;&#1040;&#1058;&#1057;&#32;&#40;&#84;&#77;&#78;&#41;</a></td>
+	</tr>
+</table>
+
+<table border="0" width="204" height="58" cellspacing="0" cellpadding="0" style="border-color: #FFFFFF">
+	<tr>
+		<td align="center" style="border-color: #FFFFFF">
+		<a target="_blank" href="http://www.webmoney.ru/rus/index.shtml">
+		<img border="0" src="_borders/p19cf.gif.webp" width="200" height="107"></a></td>
+	</tr>
+	<tr>
+		<td align="center" style="border-color: #FFFFFF">&nbsp;</td>
+	</tr>
+	<tr>
+		<td align="center" style="border-color: #FFFFFF" bgcolor="#0000FF"><b>
+		<a class="vef-topic" href="sitemap-generator.html">&#1057;&#1075;&#1077;&#1085;&#1077;&#1088;&#1080;&#1088;&#1086;&#1074;&#1072;&#1090;&#1100;&#32;&#1082;&#1072;&#1088;&#1090;&#1091;&#32;&#1089;&#1072;&#1081;&#1090;&#1072;</a></b></td>
+	</tr>
+	
+</table>
+<p align="center"><a href="record.htm">
+<img border="0" src="_borders/rec_1.gif.webp" width="200" height="173"></a></p>
+<p align="center"><span lang="en-us">
+
+&nbsp; </span></p>
+<p align="center"><script>URL='http://img.gismeteo.ru/flash/mtown.swf?cset=2&tnumber=12&city0=27612&city1=26422&city2=38457&city3=33345&city4=33837&city5=24959&city6=3372&city7=16270&city8=38567&city9=16076&city10=34731&city11=34635';w='160';h='215';value='cset=2&tnumber=12&city0=27612&city1=26422&city2=38457&city3=33345&city4=33837&city5=24959&city6=3372&city7=16270&city8=38567&city9=16076&city10=34731&city11=34635';lang='ru';</script></p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center"><A title="Курсы валют. Подробнее..." href="http://www.othello.ru/currency"></A></p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center">&nbsp;</p>
+<p align="center"></p>
+<p align="center">&nbsp;</p>
+
+</td><td valign="top" width="24"></td><!--msnavigation--><td valign="top">
+
+<table border="0" width="700">
+	<tr>
+		<td>
+		<p align="justify" style="margin-top: 0; margin-bottom: 0">&nbsp;</td>
+	</tr>
+	<tr>
+		<td>
+		<div class="Section1">
+			<p class="MsoCaption" align="left" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span lang="LV"><font size="2">&nbsp;</font></span></b></p>
+			<p class="MsoCaption" align="center" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" align="center" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">ТЭЗ ЦПМД</font></b></p>
+			<p class="MsoNormal" align="center" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">СК3.069.016 ТО</font></b></p>
+			<p class="MsoNormal" style="text-align: center; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" align="center" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">Техническое описание</font></b></p>
+			<p class="MsoHeader" align="center" style="margin-top: 0; margin-bottom: 0">
+			<b><span lang="EN-US"><font size="2">&nbsp;</font></span></b></p>
+			<p class="MsoHeader" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><span lang="EN-GB"><font size="2">&nbsp;</font></span></b></div>
+		<p align="justify" style="margin-top: 0; margin-bottom: 0">&nbsp;</p>
+		<div class="Section2">
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">СОДЕРЖАНИЕ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			Стр.</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">1. Введение............................................................................................................. 
+			3</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">2. Назначение.......................................................................................................... 
+			3</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">3. Технические данные.............................................................................................. 
+			3</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">4. Состав..................................................................................................................
+			</font><span lang="EN-US"><font size="2">3</font></span></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">5. Устройство и работа.............................................................................................. 
+			4</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span lang="EN-US"><font size="2">&nbsp;</font></span></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">1. ВВЕДЕНИЕ</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<span style="font-weight: 700"><font size="2">&nbsp;</font></span></p>
+			<p class="MsoBodyTextIndent" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">1.1. В настоящем техническом описании (ТО) 
+			представлены сведения о назначении, составе и логической структуре 
+			типового элемента замены (ТЭЗ) ЦПМД, используемого в составе 
+			коммутационного оборудования автоматических телефонных станций (АТС).</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">1.2. В настоящем ТО приняты следующие сокращенные 
+			обозначения:</font></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<span style="font-family: Wingdings"><b><font size="2">§</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;
+			</font></span></span><b><font size="2">КИ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			канальный интервал;</font></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<span style="font-family: Wingdings"><b><font size="2">§</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;
+			</font></span></span><b><font size="2">ТЭЗ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			типовой элемент замены;</font></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<span style="font-family: Wingdings"><b><font size="2">§</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;
+			</font></span></span><b><font size="2">ПЛМ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			программируемая логическая матрица.</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">2. НАЗНАЧЕНИЕ</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">2.1. ТЭЗ ЦПМД исполнения СК3.069.016-01 
+			предназначен для преобразования одного 8-мегабитового потока в 
+			четыре &nbsp;2-мегабитовых потока и обратного преобразования четырех 
+			2-мегабитовых потоков в один 8-ми мегабитовый поток. Устанавливается 
+			в блок ЦСЛ.</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">3. ТЕХНИЧЕСКИЕ ДАННЫЕ</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">3.1. Нап<span lang="EN-GB">p</span>яжение элект<span lang="EN-GB">p</span>опитания&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			5,00 В +- 0,25 В</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">3.2. Пот<span lang="EN-GB">p</span>ебляемый ток, 
+			не более:</font></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">от источника &quot;5 В&quot;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			0,80 А</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">3.<span lang="LV">3</span>. Количество 
+			2-мегабитовых потоков<span lang="LV">:</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			4</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><span lang="LV"><font size="2">&nbsp;</font></span></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">3.4. Количество 8-мегабитовых потоков<span lang="LV">:</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			1</font></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">&nbsp;</font></b></div>
+		<div class="Section3">
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">4. СОСТАВ</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">4.1. ТЭЗ ЦПМД состоит из следующих основных 
+			функциональных узлов:</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Wingdings"><b><font size="2">§</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;
+			</font></span></span><b><font size="2">ПЛМ преобразователя скорости 
+			передачи;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Wingdings"><b><font size="2">§</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;
+			</font></span></span><b><font size="2">приемники 2-мегабитовых 
+			потоков;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Wingdings"><b><font size="2">§</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;
+			</font></span></span><b><font size="2">передатчики 2-мегабитовых 
+			потоков;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Wingdings"><b><font size="2">§</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;
+			</font></span></span><b><font size="2">приемник 8-мегабитового 
+			потока;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Wingdings"><b><font size="2">§</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;
+			</font></span></span><b><font size="2">передатчик 8-мегабитового 
+			потока;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Wingdings"><b><font size="2">§</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;
+			</font></span></span><b><font size="2">индикаторы.</font></b></p>
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2"><br clear="all" style="page-break-before:always">
+			</font></span>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">5. УСТРОЙСТВО И </font><span lang="EN-GB">
+			<font size="2">P</font></span><font size="2">АБОТА</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-weight: 700"><font size="2">&nbsp;</font></span></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">5.1. Принципиальная схема ТЭЗ ЦПМД соответствует
+			<span lang="EN-GB">C</span>К3.069.016 Э3.</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">Исполнение СК3.069.016-01.</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">5.2 ПЛМ преобразователя скорости передачи (<span lang="EN-US">DD</span>5) 
+			выполнен на микросхемах</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span lang="EN-US"><font size="2">EPM</font></span><font size="2">7192<span lang="EN-US">RC</span>160. 
+			Предназначена для обеспечения синхронной работы ТЭЗа </font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">с оборудованием УКС, преобразования скоростей 
+			передачи 8мегабит/сек в 2мегабита/сек</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">при передаче сигналов от ТЭЗа УКС128 в сторону 
+			пертиферийного оборудования и </font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">обратного преобразования при приеме сигналов из 
+			периферийного оборудования </font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">в ТЭЗ УКС128. ПЛМ также управляет индикатором для&nbsp; 
+			отображения состояния ТЭЗа . Программируются ПЛМ через разъем
+			<span lang="EN-US">X</span>2.</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			5.3 Приемники 2-мегабитовых потоков выполнены на трансформаторах&nbsp;
+			<span lang="EN-US">TV</span>1…<span lang="EN-US">TV</span>4 &nbsp;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">компараторах <span lang="EN-US">DD</span>17,<span lang="EN-US">DD</span>18 
+			и предназначены для преобразования квазиторичного кода поступающего 
+			от периферийного оборудования в уровни <span lang="EN-US">TTL </span>
+			логики, а также для обеспечения гальванической развязки оборудования 
+			УКС и периферийного оборудования.</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">5.4 Передатчики 2-мегабитовых потоков выполнены на 
+			трансформаторах&nbsp; <span lang="EN-US">TV</span>1…<span lang="EN-US">TV</span>4 
+			и </font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">преобразователях <span lang="EN-US">DD</span>19,<span lang="EN-US">DD</span>20 
+			и предназначены для преобразования уровней <span lang="EN-US">TTL
+			</span>логики в квазиторичный код, необходимый для передачи на 
+			встречное оборудование, а также для обеспечения гальванической 
+			развязки оборудования УКС и периферийного оборудования.</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			5.5 Приемник&nbsp;&nbsp; 8-мегабитового потока &nbsp;<span lang="EN-US">DD</span>11 
+			&nbsp;&nbsp;предназначен для преобразования сигнала&nbsp; парафазного вида, 
+			поступающего с ТЭЗа УКС128 в сигнал <span lang="EN-US">TTL </span>
+			уровня. </font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">5.6 Передатчик&nbsp;&nbsp; 8-мегабитового потока&nbsp;&nbsp;
+			<span lang="EN-US">DD</span>10 предназначен для преобразования 
+			сигнала&nbsp; <span lang="EN-US">TTL </span>уровня &nbsp;в сигнал 
+			парафазного вида, поступающий на&nbsp; ТЭЗа УКС128. </font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">5.7. Индикатор предназначен для визуального 
+			контроля работы ТЭЗ. Выполнен на двух светодиодах расположенных на 
+			передней панели. Индикатор <span lang="EN-US">VD</span>5 (зеленый)&nbsp; 
+			индицирует о подключенни ТЭЗа к ТЭЗу ПКСЕ . В данном исполнении эта 
+			функция не используется. Индикатор <span lang="EN-US">VD</span>6 (красный) 
+			индицирует аварийное состояние схем синхронизации ПЛМ
+			<span lang="EN-US">DD</span>5 .&nbsp; </font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoCaption" align="left" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoCaption" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;&nbsp;</font></b></p>
+			<p class="MsoCaption" align="center" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" align="center" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">ТЭЗ ЦПМД</font></b></p>
+			<p class="MsoNormal" align="center" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">Инструкция по настройке</font></b></p>
+			<p class="MsoNormal" align="center" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">СК3.069.016 И1</font></b></p>
+			<p class="MsoNormal" style="text-align: center; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<h5 align="justify" style="margin-top: 0; margin-bottom: 0">
+			<span lang="EN-US" style="font-weight: 700">&nbsp;</span></h5>
+		</div>
+		<span lang="EN-US" style="font-family: 'Times New Roman',serif; font-weight: 700">
+		<font size="2"><br clear="all" style="page-break-before: always">
+		</font></span>
+		<div class="Section4">
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><span lang="EN-US"><font size="2">&nbsp;</font></span></b></p>
+			<h1 align="justify" style="margin-top: 0; margin-bottom: 0">
+			<font size="2">Содержание</font><b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			Лист</font></b></h1>
+			<p class="MsoNormal" align="right" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoHeader" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">1.</font><span style="font-style: normal; font-variant: normal; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span><font size="2">Оборудование и программы.....................................................&nbsp;&nbsp; 
+			3</font></b></p>
+			<p class="MsoHeader" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">1.1. Стандартное оборудование и приборы.....................................&nbsp;&nbsp; 
+			3</font></b></p>
+			<p class="MsoHeader" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">1.2. Оборудование &quot;Квант&quot;.............................................................&nbsp;&nbsp; 
+			3 </font></b></p>
+			<p class="MsoHeader" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">1.3. Программы и прошивки.............................................................&nbsp;&nbsp; 
+			3 </font></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">2. Схема&nbsp; подключений....................................................................&nbsp;&nbsp; 
+			5</font></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">3. Подготовка&nbsp; рабочего места........................................................&nbsp;&nbsp; 
+			5</font></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">4. Программирование......................................................................&nbsp;&nbsp; 
+			6</font></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">5. 
+			Тестирование..............................................................................&nbsp;&nbsp; 
+			7</font></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">Приложение 1. Перечень программ<span lang="LV"> 
+			&quot;Квант-Е&quot;</span>..................................&nbsp;&nbsp; 8</font></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">Приложение 2. Список трактов и соответствующих им 
+			разъемов......&nbsp; 9</font></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">Приложение 3. Схема кросс-колодки для проверки 2 
+			Мв потоков...... 10</font></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">Приложение 4. Пример печати рестарта контроллера 
+			ТЭЗ УКС128.... 11</font></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">Приложение 5. Световая индикация ТЭЗ ЦПМД................................. 
+			13</font></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">Приложение 6. Директивы Монитора ТЭЗ 
+			УКС128.............................. 14</font></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">&nbsp;</font></b></div>
+		<span style="line-height: 150%; font-family: 'Times New Roman',serif; font-weight: 700">
+		<font size="2"><br clear="all" style="page-break-before: auto">
+		</font></span>
+		<div class="Section5">
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif; color: light-dark(navy, var(--vef-ink, #e6ebf2))">
+			<font size="2">1. ОБОРУДОВАНИЕ.</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">&nbsp;</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">&nbsp;</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">1.1. Стандартное оборудование и приборы</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">&nbsp;</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">&nbsp;</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b>
+			<span style="font-family: 'Times New Roman',serif"><font size="2">
+			Видеотерминал с интерфейсом </font></span>
+			<span lang="EN-US" style="font-family: 'Times New Roman',serif">
+			<font size="2">RS</font></span><span style="font-family: 'Times New Roman',serif"><font size="2">232</font></span><span lang="EN-US" style="font-family: 'Times New Roman',serif"><font size="2">C</font></span><span style="font-family: 'Times New Roman',serif"><font size="2">, 
+			например, </font></span>
+			<span lang="LV" style="font-family: 'Times New Roman',serif">
+			<font size="2">IBM PC</font></span><span style="font-family: 'Times New Roman',serif"><font size="2"> 
+			совместимый компьютер с телекоммуникационной программой&nbsp; - 1 
+			шт.</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b>
+			<span style="font-family: 'Times New Roman',serif"><font size="2">
+			Осциллограф двухлучевой (с полосой пропускания не менее 50 МГц), 
+			например, </font></span>
+			<span lang="LV" style="font-family: 'Times New Roman',serif">
+			<font size="2">THS720</font></span><span style="font-family: 'Times New Roman',serif"><font size="2"> 
+			- 1 шт.</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span>
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">Мультиметр цифровой, например, М830 - 1 шт.</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">&nbsp;</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">&nbsp;</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">1.2. Оборудование &quot;Квант&quot;</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">&nbsp;</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">Оборудование &quot;Квант-Е&quot; в составе:</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span>
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">Удлинитель ТЭЗ РР2.752.003&nbsp; </font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span>
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">Блок УКС128 в составе:</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b>
+			<span lang="EN-US" style="font-family: 'Times New Roman',serif">
+			<font size="2">Kac</font></span><span style="font-family: 'Times New Roman',serif"><font size="2">с</font></span><span lang="EN-US" style="font-family: 'Times New Roman',serif"><font size="2">e</font></span><span style="font-family: 'Times New Roman',serif"><font size="2">та 
+			УКС128&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font></span>
+			<span lang="EN-US" style="font-family: 'Times New Roman',serif">
+			<font size="2">C</font></span><span style="font-family: 'Times New Roman',serif"><font size="2">К4.212.068&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 шт.</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b>
+			<span lang="EN-US" style="font-family: 'Times New Roman',serif">
+			<font size="2">T</font></span><span style="font-family: 'Times New Roman',serif"><font size="2">ЭЗ 
+			ПНФ&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; СК2.114.104&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2 шт.</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b>
+			<span style="font-family: 'Times New Roman',serif"><font size="2">
+			ТЭЗ УКС128&nbsp; СК3.069.000&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font>
+			</span><span lang="LV" style="font-family: 'Times New Roman',serif">
+			<font size="2">1</font></span><span style="font-family: 'Times New Roman',serif"><font size="2"> 
+			шт.</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span>
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">Блок СКСЦ в составе:</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b>
+			<span style="font-family: 'Times New Roman',serif"><font size="2">
+			Кассета СКСЦ СК</font></span><span lang="LV" style="font-family: 'Times New Roman',serif"><font size="2">4</font></span><span style="font-family: 'Times New Roman',serif"><font size="2">.</font></span><span lang="LV" style="font-family: 'Times New Roman',serif"><font size="2">212</font></span><span style="font-family: 'Times New Roman',serif"><font size="2">.0</font></span><span lang="LV" style="font-family: 'Times New Roman',serif"><font size="2">4</font></span><span style="font-family: 'Times New Roman',serif"><font size="2">4</font></span><span lang="LV" style="font-family: 'Times New Roman',serif"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span><span style="font-family: 'Times New Roman',serif">
+			<font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 шт.</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b>
+			<span style="font-family: 'Times New Roman',serif"><font size="2">
+			ТЭЗ ПН1 </font></span>
+			<span lang="LV" style="font-family: 'Times New Roman',serif">
+			<font size="2">СК3.</font></span><span style="font-family: 'Times New Roman',serif"><font size="2">099.010&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 шт.</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span>
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">ТЭЗ ГЭСЦ СК3.099.039&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 шт.</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span>
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">ТЭЗ УМСЦ СК2.114.044&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 шт.</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span>
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">Блок ЦСЛ в составе:</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b>
+			<span style="font-family: 'Times New Roman',serif"><font size="2">
+			Кассета ЦСЛ СК4.212.034</font></span><span lang="LV" style="font-family: 'Times New Roman',serif"><font size="2"> 
+			(</font></span><span style="font-family: 'Times New Roman',serif"><font size="2">СТ8-</font></span><span lang="LV" style="font-family: 'Times New Roman',serif"><font size="2">III</font></span><span style="font-family: 'Times New Roman',serif"><font size="2">)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 шт.</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span>
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">ТЭЗ ПН3 СК3.099.062&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 шт.</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span>
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">ТЭЗ ПКСЕ СК3.055.006&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 шт.</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span>
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">Кабель УМСЦ-УКС128 СК4.854.058&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 шт.</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b>
+			<span style="font-family: 'Times New Roman',serif"><font size="2">
+			Кабель </font></span>
+			<span lang="LV" style="font-family: 'Times New Roman',serif">
+			<font size="2">RS232&nbsp; </font></span>
+			<span style="font-family: 'Times New Roman',serif"><font size="2">
+			СК4.854.0</font></span><span lang="LV" style="font-family: 'Times New Roman',serif"><font size="2">50&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span><span style="font-family: 'Times New Roman',serif">
+			<font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 шт.</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span>
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">Кабель ЦПМД-УКС128 СК4.854.085&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1 шт.</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span lang="EN-US" style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b>
+			<span style="font-family: 'Times New Roman',serif"><font size="2">
+			Кабель </font></span>
+			<span lang="LV" style="font-family: 'Times New Roman',serif">
+			<font size="2">Parallel Download Cable ByteBlaster&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1
+			</font></span><span style="font-family: 'Times New Roman',serif">
+			<font size="2">шт</font></span><span lang="EN-US" style="font-family: 'Times New Roman',serif"><font size="2">.</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span>
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">Кросс-колодка 2Мб&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4 шт.</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b>
+			<span style="font-family: 'Times New Roman',serif"><font size="2">
+			Перемычка питания</font></span><span lang="LV" style="font-family: 'Times New Roman',serif"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 6
+			</font></span><span style="font-family: 'Times New Roman',serif">
+			<font size="2">шт.</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoBodyTextIndent" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">Примечаниие: <span lang="EN-US">FLASH</span> 
+			память ТЭЗ УКС128 должна быть проинициализирована тестовой 
+			конфигурацией s<span lang="LV">tend</span>.<span lang="LV">dat</span>.</font></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">1.3. Программы и прошивки.</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">&nbsp;</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">При наладке ТЭЗ ЦПМД используется следующее 
+			программное обеспечение.</font></span></p>
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2"><br clear="all" style="page-break-before: always">
+			</font></span>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">Стандартные программы:</font></span></p>
+			<p class="MsoBodyTextIndent3" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<span style="font-family: Symbol; text-shadow: none"><b>
+			<font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b><span style="text-shadow: none">
+			<font size="2">Телекоммуникационная программа для работы с 
+			последовательным портом в режиме: 9600 бит/с,&nbsp; контроль 
+			нечетности, 8 бит, 2 стоповых бита (9600, 0, 8, 2) для выполнения 
+			директив в процессе тестирования и наладки в программе Монитор</font></span><span lang="LV" style="text-shadow: none"><font size="2">.</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b>
+			<span style="font-family: 'Times New Roman',serif"><font size="2">
+			Программа MAX+PLUS II для программирования микросхемы </font></span>
+			<span lang="LV" style="font-family: 'Times New Roman',serif">
+			<font size="2">ALTERA DD5</font></span><span style="font-family: 'Times New Roman',serif"><font size="2">.</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span lang="LV" style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">Программы &quot;Квант-Е&quot;:</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b>
+			<span style="font-family: 'Times New Roman',serif"><font size="2">
+			Файл для программирования микросхемы </font></span>
+			<span lang="LV" style="font-family: 'Times New Roman',serif">
+			<font size="2">ALTERA DD</font></span><span style="font-family: 'Times New Roman',serif"><font size="2">5</font></span><span lang="LV" style="font-family: 'Times New Roman',serif"><font size="2"> 
+			cmdm.pof</font></span><span style="font-family: 'Times New Roman',serif"><font size="2">.</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">Перечень программ приведен в приложении 1.</font></span></p>
+			<b>
+			<span lang="LV" style="font-family: 'Times New Roman',serif; color: light-dark(navy, var(--vef-ink, #e6ebf2)); text-transform: uppercase">
+			<font size="2"><br clear="all" style="page-break-before:always">
+			</font></span></b>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b>
+			<span style="font-family: 'Times New Roman',serif; color: light-dark(navy, var(--vef-ink, #e6ebf2)); text-transform: uppercase">
+			<font size="2">Схема ПОДКЛЮЧЕНИЙ.</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; color: light-dark(navy, var(--vef-ink, #e6ebf2)); text-transform: uppercase; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span lang="EN-US"><font size="2"><!--[if gte vml 1]><v:shapetype id="_x0000_t75"
+ coordsize="21600,21600" o:spt="75" o:preferrelative="t" path="m@4@5l@4@11@9@11@9@5xe"
+ filled="f" stroked="f">
+ <v:stroke joinstyle="miter"/>
+ <v:formulas>
+  <v:f eqn="if lineDrawn pixelLineWidth 0"/>
+  <v:f eqn="sum @0 1 0"/>
+  <v:f eqn="sum 0 0 @1"/>
+  <v:f eqn="prod @2 1 2"/>
+  <v:f eqn="prod @3 21600 pixelWidth"/>
+  <v:f eqn="prod @3 21600 pixelHeight"/>
+  <v:f eqn="sum @0 0 1"/>
+  <v:f eqn="prod @6 1 2"/>
+  <v:f eqn="prod @7 21600 pixelWidth"/>
+  <v:f eqn="sum @8 21600 0"/>
+  <v:f eqn="prod @7 21600 pixelHeight"/>
+  <v:f eqn="sum @10 21600 0"/>
+ </v:formulas>
+ <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>
+ <o:lock v:ext="edit" aspectratio="t"/>
+</v:shapetype><v:shape id="_x0000_s1025" type="#_x0000_t75" style='width:417.75pt;
+ height:571.5pt'>
+ <v:imagedata src="CPMD.files/image001.wmz" o:title="sas3"/>
+</v:shape><![endif]--><![if !vml]><img border=0 width=557 height=762
+src="CPMD.files/image002.gif" v:shapes="_x0000_s1025"><![endif]></font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span lang="LV" style="font-family: 'Times New Roman',serif; color: light-dark(navy, var(--vef-ink, #e6ebf2)); text-transform: uppercase; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoPlainText" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">Рисунок 1.&nbsp; Рабочее место наладки ТЭЗ ЦПМД.</font></span></b></p>
+			<b>
+			<span style="font-family: 'Times New Roman',serif; color: light-dark(navy, var(--vef-ink, #e6ebf2)); text-transform: uppercase">
+			<font size="2"><br clear="all" style="page-break-before: always">
+			</font></span></b>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<span style="font-family: 'Times New Roman',serif; color: light-dark(navy, var(--vef-ink, #e6ebf2)); text-transform: uppercase; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2"><!--[if gte vml 1]><v:shape
+ id="_x0000_s1026" type="#_x0000_t75" style='position:absolute;margin-left:0;
+ margin-top:0;width:.75pt;height:.75pt;z-index:1' o:allowincell="f">
+ <v:imagedata src="CPMD.files/image003.wmz" o:title="AK5_MEST"/>
+</v:shape><![endif]--><![if !vml]><span style='mso-ignore:vglayout;position:
+absolute;z-index:1;left:249px;top:3994px;width:1px;height:1px'><img width=1
+height=1 src="CPMD.files/image004.gif" v:shapes="_x0000_s1026"></span><![endif]><br clear="ALL">
+			</font>
+			<span style="font-family: 'Times New Roman',serif; color: light-dark(navy, var(--vef-ink, #e6ebf2)); text-transform: uppercase">
+			<font size="2">3. Подготовка РАБОЧЕГО МЕСТА.</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">&nbsp;</p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; color: light-dark(navy, var(--vef-ink, #e6ebf2)); text-transform: uppercase; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoBodyTextIndent" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">3.1. Перед началом наладки ТЭЗ ЦПМД выполните 
+			следующие действия.</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b><font size="2">Проверьте наличие заводского 
+			номера, даты изготовления ТЭЗ и штампа технического контроля 
+			изготовителя.</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b><font size="2">Проверьте ТЭЗ с помощью 
+			тестера на отсутствие короткого замыкания между контактами 
+			электропитания разъема ТЭЗ Х2:С31, Х2:С32.</font></b></p>
+			<p class="MsoBodyTextIndent2" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol; text-shadow: none"><b>
+			<font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b><span style="text-shadow:none">
+			<font size="2">Визуально проверьте печатную плату ТЭЗ на наличие 
+			замыканий между проводниками и контактными площадками и обрывов 
+			проводников (трещин дорожек) печатной платы. При обнаружении 
+			устраните дефект.</font></span></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">3.2. Соедините проводом заземления корпуса кассеты 
+			и терминала.</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">3.3. Вставьте налаживаемый ТЭЗ на удлинитель на 
+			место ЦПМД в кассету ЦСЛ (см. схему подключений).</font></b></p>
+			<p class="MsoBodyTextIndent3" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span style="text-shadow: none"><font size="2">3.4.Соедините 
+			кабелем </font></span><font size="2">
+			<span lang="EN-US" style="text-shadow:none">RS</span></font><span style="text-shadow: none"><font size="2">232 
+			терминал с ТЭЗ УКС128 (разъем Х3 на передней панели ТЭЭ).</font></span></b></p>
+			<p class="MsoBodyTextIndent3" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span style="text-shadow: none"><font size="2">3.5. Соедините 
+			кабелем СК4.854.085 разъем 2Х35 (8</font></span><font size="2"><span lang="LV" style="text-shadow: none">-</span><span style="text-shadow: none">й 
+			тракт 8 М</span><span lang="LV" style="text-shadow: none">b) </span>
+			<span style="text-shadow: none">блока УКС128 с разъемом Х13 (2
+			</span><span lang="LV" style="text-shadow: none">Mb</span></font><span style="text-shadow: none"><font size="2"> 
+			тракты 20...23) блока ЦСЛ. Установите в разъемы Х14, Х15, Х16, Х17 
+			блока ЦСЛ кросс-колодки. </font></span></b></p>
+			<p class="MsoBodyTextIndent3" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><span style="text-shadow: none"><font size="2">Список трактов и 
+			соответствующих им разъемов, используемых при проверке, приведены в 
+			приложении 2.</font></span></b></p>
+			<p class="MsoBodyTextIndent3" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><span style="text-shadow: none"><font size="2">Схема 
+			кросс-колодки приведена в приложении 3.</font></span></b></p>
+			<p class="MsoBodyTextIndent3" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span style="text-shadow: none"><font size="2">3.6.</font></span><font size="2"><span lang="LV" style="text-shadow: none"> 
+			Включите </span><span style="text-shadow: none">терминал и </span>
+			<span lang="LV" style="text-shadow: none">электропитание стенда, ТЭЗ 
+			ПН1, ПН3</span><span style="text-shadow: none">, ПНФ</span></font><span lang="LV" style="text-shadow: none"><font size="2">.</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; color: light-dark(navy, var(--vef-ink, #e6ebf2)); text-transform: uppercase; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; color: light-dark(navy, var(--vef-ink, #e6ebf2)); text-transform: uppercase; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b>
+			<span style="font-family: 'Times New Roman',serif; color: light-dark(navy, var(--vef-ink, #e6ebf2)); text-transform: uppercase">
+			<font size="2">4. ПРОГРАММИРОВАНИЕ.</font></span></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; color: light-dark(navy, var(--vef-ink, #e6ebf2)); text-transform: uppercase; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; color: light-dark(navy, var(--vef-ink, #e6ebf2)); text-transform: uppercase; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">4.1. <span lang="LV">Соедините кабелем ByteBlaster 
+			параллельный порт компьютера и разъем Х</span>2 н<span lang="LV">а 
+			ТЭЗ ЦПМД</span>.</font></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b><font size="2">Активизируйте программу 
+			MAX+PLUS® II.</font></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b><font size="2">Загрузите файл с<span lang="LV">md</span><span lang="EN-US">m</span><span lang="LV">.pof</span>.</font></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b><font size="2">Запрограммируйте микросхему
+			<span lang="LV">DD5 (EPM</span>7192SQC160</font><span lang="LV"><font size="2">-15).</font></span></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="LV"><font size="2">4.2. </font></span><font size="2">
+			Отключите кабель <span lang="LV">ByteBlaster</span> от ТЭЗ ЦПМД.</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span lang="LV"><font size="2">4.3. </font></span><font size="2">
+			Промаркируйте запрограммированную микросхему, наклеив на ее корпус 
+			идентификационную наклейку <span lang="LV">DD5#01</span>.</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">В случае отрицательного исхода программирования 
+			проверьте цепи и элементы, участвующие в процессе программирования (<span lang="LV">DD5,
+			</span><span lang="EN-US">X</span>2).</font></b></p>
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2"><br clear="all" style="page-break-before: always">
+			</font></span>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span lang="LV" style="color: light-dark(navy, var(--vef-ink, #e6ebf2)); font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b>
+			<span style="font-family: 'Times New Roman',serif; color: light-dark(navy, var(--vef-ink, #e6ebf2)); text-transform: uppercase">
+			<font size="2">5. ТЕСТИРОВАНИЕ.</font></span></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="color: light-dark(navy, var(--vef-ink, #e6ebf2)); text-transform: uppercase; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="color: light-dark(navy, var(--vef-ink, #e6ebf2)); text-transform: uppercase; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">5.1. Выполните рестарт управляющего контроллера 
+			ТЭЗ УКС128 нажатием кнопки <span lang="LV">RESET</span> на передней 
+			панели ТЭЗ. Приблизительно через 10 секунд на экране терминала 
+			появится информация, которая приведена в приложении 4.</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">Проконролируйте мигание красного светодиода &quot;<span lang="LV">SYS</span>&quot; 
+			на передней панели ТЭЗ ЦПМД в течение 1 сек. Затем светодиод гаснет. 
+			Информация о состоянии светодиодов ТЭЗ ЦПМД приведена в приложении 
+			5.</font></b></p>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">5.2. Выполните команду, разрешающую тестирование ТЭЗа 
+			через порт </font></span>
+			<span lang="LV" style="font-family: 'Times New Roman',serif">
+			<font size="2">RS232</font></span><span style="font-family: 'Times New Roman',serif"><font size="2">:</font></span></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<div style="mso-element:para-border-div;border:solid windowtext 1.0pt;
+mso-border-alt:solid windowtext .5pt;padding:1.0pt 4.0pt 1.0pt 4.0pt">
+				<p class="MsoPlainText" style="border: medium none; margin-top: 0; margin-bottom: 0; padding: 0cm" align="justify">
+				<b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font>
+				<span lang="EN-US" style="font-family: 'Times New Roman',serif">
+				<font size="2">work </font></span>
+				<span lang="LV" style="font-family: 'Times New Roman',serif">
+				<font size="2">off</font></span></b></div>
+			<p class="MsoBodyTextIndent" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">5.3. Включите рабочий ствол директивой:</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<div style="mso-element:para-border-div;border:solid windowtext 1.0pt;
+mso-border-alt:solid windowtext .5pt;padding:1.0pt 4.0pt 1.0pt 4.0pt">
+				<p class="MsoNormal" style="text-align: justify; border: medium none; margin-top: 0; margin-bottom: 0; padding: 0cm">
+				<b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				</font><span lang="LV"><font size="2">wro 28 ff</font></span></b></div>
+			<p class="MsoBodyTextIndent" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoBodyTextIndent" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">Проконтролируйте состояния проверяемых трактов по 
+			распечатке:</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<div style="mso-element:para-border-div;border:solid windowtext 1.0pt;
+mso-border-alt:solid windowtext .5pt;padding:1.0pt 4.0pt 1.0pt 4.0pt">
+				<p class="MsoNormal" style="text-align: justify; border: medium none; margin-top: 0; margin-bottom: 0; padding: 0cm">
+				<b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<span lang="LV">trakt = </span><span lang="EN-US">20 </span>
+				<span lang="EN-GB">OK</span></font><span lang="LV"><font size="2">!
+				</font></span></b></p>
+				<p class="MsoNormal" style="text-align: justify; border: medium none; margin-top: 0; margin-bottom: 0; padding: 0cm">
+				<b><span lang="EN-US"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				</font></span><font size="2"><span lang="LV">trakt = </span>
+				<span lang="EN-US">21 </span><span lang="EN-GB">OK</span><span lang="LV">!</span></font><span lang="EN-GB"><font size="2">
+				</font></span></b></p>
+				<p class="MsoNormal" style="text-align: justify; border: medium none; margin-top: 0; margin-bottom: 0; padding: 0cm">
+				<b><span lang="EN-GB"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				</font></span><font size="2"><span lang="LV">trakt = </span>
+				<span lang="EN-US">22 </span><span lang="EN-GB">OK</span><span lang="LV">!</span></font><span lang="EN-GB"><font size="2">
+				</font></span></b></p>
+				<p class="MsoNormal" style="text-align: justify; border: medium none; margin-top: 0; margin-bottom: 0; padding: 0cm">
+				<b><span lang="EN-GB"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				</font></span><font size="2"><span lang="LV">trakt = </span>23
+				<span lang="EN-GB">OK</span><span lang="LV">!</span> </font></b>
+			</div>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">Печать &quot;ОК!&quot; свидетельствует о исправности 
+			проверяемого 2 Мв трактов.</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">При непрохождении теста последует сообшение об 
+			аварии. Пример печати в случае неисправности в 20-м тракте имеет вид:</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<div style="mso-element:para-border-div;border:solid windowtext 1.0pt;
+mso-border-alt:solid windowtext .5pt;padding:1.0pt 4.0pt 1.0pt 4.0pt">
+				<p class="MsoNormal" style="text-align: justify; border: medium none; margin-top: 0; margin-bottom: 0; padding: 0cm">
+				<b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				<span lang="LV">trakt = </span>20<span lang="LV"> BAD!</span>
+				</font></b></div>
+			<p class="MsoPlainText" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoBodyTextIndent" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">В этом случае, используя осциллограф и мультиметр, 
+			обнаружте и устраните неисправность</font></b></p>
+			<p class="MsoBodyTextIndent" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">5.<span lang="LV">4</span>. После окончания 
+			отладки установите защиту доступа командой:</font></b></p>
+			<p class="MsoBodyTextIndent" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<div style="mso-element:para-border-div;border:solid windowtext 1.0pt;
+mso-border-alt:solid windowtext .5pt;padding:1.0pt 4.0pt 1.0pt 4.0pt">
+				<p class="MsoBodyTextIndent" style="border: medium none; margin-top: 0; margin-bottom: 0; padding: 0cm" align="justify">
+				<b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+				</font><span lang="EN-US"><font size="2">work on</font></span></b></div>
+			<p class="MsoBodyTextIndent" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoBodyTextIndent" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">Директивы Монитора УКС128 приведены в приложении 
+			6.</font></b></p>
+			<p class="MsoBodyText2" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">ТЭЗ, успешно прошедший проверку, считается 
+			исправным и годным к эксплуатации.</font></b></p>
+			<b>
+			<span lang="LV" style="font-family: 'Times New Roman',serif; color: light-dark(navy, var(--vef-ink, #e6ebf2))">
+			<font size="2"><br clear="all" style="page-break-before: always">
+			</font></span></b>
+			<p class="MsoPlainText" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b>
+			<span lang="LV" style="font-family: 'Times New Roman',serif; color: light-dark(navy, var(--vef-ink, #e6ebf2))">
+			<font size="2">&nbsp;</font></span></b></p>
+			<p class="MsoPlainText" align="right" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">П</font></span><span lang="LV" style="font-family: 'Times New Roman',serif"><font size="2">риложение</font></span><span style="font-family: 'Times New Roman',serif"><font size="2"> 
+			1</font></span></b></p>
+			<p class="MsoBodyTextIndent" align="right" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoBodyTextIndent" align="right" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoBodyTextIndent" align="right" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoTitle" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><span style="text-decoration: none"><font size="2">Перечень 
+			программ</font></span><span lang="LV" style="text-decoration: none"><font size="2"> 
+			&quot;Квант-Е&quot;.</font></span></b></p>
+			<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span lang="LV"><font size="2">&nbsp;</font></span></b></p>
+			<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<div align="center">
+				<table class="MsoNormalTable" border="1" cellspacing="0" cellpadding="0" style="border-collapse: collapse; border: medium none; margin-left: -204.4pt">
+					<tr style="height: 16.35pt">
+						<td width="218" style="width: 163.25pt; height: 16.35pt; border: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+						<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+						<b>Наименование</b></td>
+						<td width="113" style="width: 3.0cm; height: 16.35pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: 1.0pt solid windowtext; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+						<h1 align="justify" style="margin-top: 0; margin-bottom: 0">
+						<font size="2">Файлы</font></h1>
+						</td>
+						<td width="80" valign="top" style="width: 60.2pt; height: 16.35pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: 1.0pt solid windowtext; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+						<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+						<b>Размер</b></td>
+						<td width="85" valign="top" style="width: 63.8pt; height: 16.35pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: 1.0pt solid windowtext; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+						<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+						<b>Дата</b></td>
+						<td width="165" style="width: 124.1pt; height: 16.35pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: 1.0pt solid windowtext; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+						<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+						<b>Примечание<span lang="LV">.</span></b></td>
+					</tr>
+					<tr style="page-break-inside: avoid">
+						<td width="218" style="width: 163.25pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+						<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+						<b><span lang="LV">Программа работы </span>ALTERA</b></td>
+						<td width="113" style="width: 3.0cm; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+						<p class="TableText" align="justify" style="margin-top: 0; margin-bottom: 0">
+						<b>
+						<span lang="LV" style="font-family: 'Times New Roman',serif; layout-grid-mode: both">
+						cmd</span><span lang="EN-US" style="font-family:&quot;Times New Roman&quot;,&quot;serif&quot;;layout-grid-mode:
+  both">m</span><span lang="LV" style="font-family: 'Times New Roman',serif; layout-grid-mode: both">.pof</span></b></td>
+						<td width="80" valign="top" style="width: 60.2pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+						<p class="MsoHeader" align="justify" style="margin-top: 0; margin-bottom: 0">
+						<b><span lang="LV">&nbsp;</span></b></td>
+						<td width="85" valign="top" style="width: 63.8pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+						<p class="MsoHeader" align="justify" style="margin-top: 0; margin-bottom: 0">
+						<b><span lang="LV">&nbsp;</span></b></td>
+						<td width="165" style="width: 124.1pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+						<p class="MsoHeader" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+						<b><span lang="LV">DD5#01</span></b></td>
+					</tr>
+				</table>
+			</div>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<b><span style="font-size: 10.0pt; font-family: Courier New">
+			<br clear="all" style="page-break-before:always">
+			</span></b>
+			<p class="MsoPlainText" align="right" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span lang="EN-US" style="font-family: 'Times New Roman',serif">
+			<font size="2">П</font></span><span style="font-family: 'Times New Roman',serif"><font size="2">риложение 
+			2</font></span></b></p>
+			<p class="MsoBodyTextIndent" align="right" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoBodyTextIndent" align="right" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoBodyTextIndent" align="right" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoBodyTextIndent" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="line-height: 150%"><font size="2">Список трактов и 
+			соответствующих им разъемов.</font></span></b></p>
+			<p class="MsoBodyTextIndent" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<table class="MsoNormalTable" border="1" cellspacing="0" cellpadding="0" style="border-collapse: collapse; border: medium none; margin-left: 317.6pt">
+				<thead>
+					<tr style="page-break-inside: avoid">
+						<td width="259" colspan="3" valign="top" style="width:194.4pt;border:solid windowtext 1.5pt;
+   padding:0cm 5.4pt 0cm 5.4pt">
+						<p class="MsoNormal" align="left" style="margin-top: 0; margin-bottom: 0">
+						<b>8<span lang="LV"> Mбит/c</span></b></td>
+						<td width="182" colspan="2" valign="top" style="width: 136.4pt; border-left: medium none; border-right: 1.5pt solid windowtext; border-top: 1.5pt solid windowtext; border-bottom: 1.5pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+						<p class="MsoNormal" align="left" style="margin-top: 0; margin-bottom: 0">
+						<b>2<span lang="LV"> Mбит/c</span></b></td>
+					</tr>
+					<tr style="page-break-inside: avoid">
+						<td width="78" valign="top" style="width: 58.15pt; border-left: 1.5pt solid windowtext; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.5pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+						<p class="MsoNormal" align="left" style="margin-top: 0; margin-bottom: 0">
+						<b>Блок УКС128,</b></p>
+						<p class="MsoNormal" align="left" style="margin-top: 0; margin-bottom: 0">
+						<b>разъем <span lang="EN-GB">RJ</span>45</b></td>
+						<td width="75" valign="top" style="width: 56.5pt; border-left: medium none; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.5pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+						<p class="MsoNormal" align="left" style="margin-top: 0; margin-bottom: 0">
+						<b><span lang="LV">N ТГ</span></b></td>
+						<td width="132" colspan="2" valign="top" style="width: 99.25pt; border-left: medium none; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.5pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+						<p class="MsoNormal" align="left" style="margin-top: 0; margin-bottom: 0">
+						<b><span lang="LV">N ТГ</span></b></td>
+						<td width="156" valign="top" style="width: 116.9pt; border-left: medium none; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.5pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+						<p class="MsoNormal" align="left" style="margin-top: 0; margin-bottom: 0">
+						<b>Блок<span lang="LV"> ЦСЛ</span></b></p>
+						<p class="MsoNormal" align="left" style="margin-top: 0; margin-bottom: 0">
+						<b>разъем <span lang="EN-GB">RJ</span>6</b></td>
+					</tr>
+				</thead>
+				<tr style="page-break-inside: avoid">
+					<td width="78" rowspan="4" style="width: 58.15pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="left" style="margin-top: 0; margin-bottom: 0">
+					<b>2Х35</b></td>
+					<td width="75" rowspan="4" style="width: 56.5pt; border-left: medium none; border-right: 1.5pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="TableText" align="left" style="margin-top: 0; margin-bottom: 0">
+					<span style="font-family: 'Times New Roman',serif; layout-grid-mode: both; font-weight: 700">
+					8</span></td>
+					<td width="132" colspan="2" valign="top" style="width: 99.25pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="left" style="margin-top: 0; margin-bottom: 0">
+					<b>20 </b></td>
+					<td width="156" valign="top" style="width: 116.9pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="left" style="margin-top: 0; margin-bottom: 0">
+					<b><span lang="LV">X14 </span></b></td>
+				</tr>
+				<tr style="page-break-inside: avoid">
+					<td width="132" colspan="2" valign="top" style="width: 99.25pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="left" style="margin-top: 0; margin-bottom: 0">
+					<b>21</b></td>
+					<td width="156" valign="top" style="width: 116.9pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="left" style="margin-top: 0; margin-bottom: 0">
+					<b><span lang="LV">X15</span></b></td>
+				</tr>
+				<tr style="page-break-inside: avoid">
+					<td width="132" colspan="2" valign="top" style="width: 99.25pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="left" style="margin-top: 0; margin-bottom: 0">
+					<b>22</b></td>
+					<td width="156" valign="top" style="width: 116.9pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="left" style="margin-top: 0; margin-bottom: 0">
+					<b><span lang="LV">X16</span></b></td>
+				</tr>
+				<tr style="page-break-inside: avoid">
+					<td width="132" colspan="2" valign="top" style="width: 99.25pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="left" style="margin-top: 0; margin-bottom: 0">
+					<b>23</b></td>
+					<td width="156" valign="top" style="width: 116.9pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="left" style="margin-top: 0; margin-bottom: 0">
+					<b><span lang="LV">X17</span></b></td>
+				</tr>
+				<tr height="0">
+					<td width="76" style="border:none">
+					<p align="left" style="margin-top: 0; margin-bottom: 0">
+					</td>
+					<td width="54" style="border:none">
+					<p align="left" style="margin-top: 0; margin-bottom: 0">
+					</td>
+					<td width="67" style="border:none">
+					<p align="left" style="margin-top: 0; margin-bottom: 0">
+					</td>
+					<td width="15" style="border:none">
+					<p align="left" style="margin-top: 0; margin-bottom: 0">
+					</td>
+					<td width="109" style="border:none">
+					<p align="left" style="margin-top: 0; margin-bottom: 0">
+					</td>
+				</tr>
+			</table>
+			<p class="MsoBodyTextIndent" align="left" style="margin-top: 0; margin-bottom: 0">
+			<b><span lang="LV"><font size="2">&nbsp;</font></span></b></p>
+			<p align="left" style="margin-top: 0; margin-bottom: 0">
+			<span lang="LV" style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2"><br clear="all" style="page-break-before: always">
+			</font></span><b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">Приложение 3</font></span></b></p>
+			<p class="MsoPlainText" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoPlainText" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoPlainText" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoPlainText" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">Схема кросс-колодки для проверки 2 Мв потоков.</font></span></b></p>
+			<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">(разъем <span lang="LV">RJ6</span>)</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<table class="MsoNormalTable" border="1" cellspacing="0" cellpadding="0" style="border-collapse: collapse; border: medium none; margin-left: 125.9pt">
+				<tr>
+					<td width="66" valign="top" style="width: 49.5pt; border-left: 1.5pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: 1.5pt solid windowtext; border-bottom: 1.5pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+					<b>Цепь</b></td>
+					<td width="62" valign="top" style="width: 46.75pt; border-left: medium none; border-right: 1.5pt solid windowtext; border-top: 1.5pt solid windowtext; border-bottom: 1.5pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+					<b>Конт.</b></td>
+					<td width="221" valign="top" style="width: 166.0pt; border: medium none; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+					<b>&nbsp;</b></td>
+				</tr>
+				<tr>
+					<td width="66" valign="top" style="width: 49.5pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+					<b>ТВ2Мх</b></td>
+					<td width="62" valign="top" style="width: 46.75pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b><!--[if gte vml 1]><v:group
+ id="_x0000_s1027" style='position:absolute;margin-left:40.5pt;margin-top:6.75pt;
+ width:110.25pt;height:43.5pt;z-index:2' coordorigin="5025,4260" coordsize="2205,870">
+ <v:line id="_x0000_s1028" style='position:absolute' from="5025,4260" to="6225,4260">
+  <v:stroke startarrow="block"/>
+ </v:line><v:line id="_x0000_s1029" style='position:absolute' from="5025,4852"
+  to="6225,4852">
+  <v:stroke startarrow="block"/>
+ </v:line><v:line id="_x0000_s1030" style='position:absolute' from="6225,4260"
+  to="6225,4860"/>
+ <v:line id="_x0000_s1031" style='position:absolute' from="5040,4530" to="7230,4530">
+  <v:stroke startarrow="block"/>
+ </v:line><v:line id="_x0000_s1032" style='position:absolute' from="5040,5122"
+  to="7230,5122">
+  <v:stroke startarrow="block"/>
+ </v:line><v:line id="_x0000_s1033" style='position:absolute' from="7230,4530"
+  to="7230,5130"/>
+</v:group><![endif]--><![if !vml]><span style='mso-ignore:vglayout;position:
+absolute;z-index:2;left:561px;top:6028px;width:150px;height:69px'><img
+width=150 height=69 src="CPMD.files/image005.gif" v:shapes="_x0000_s1027 _x0000_s1028 _x0000_s1029 _x0000_s1030 _x0000_s1031 _x0000_s1032 _x0000_s1033"></span><![endif]>1</b></td>
+					<td width="221" valign="top" style="width: 166.0pt; border: medium none; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+					<b>&nbsp;</b></td>
+				</tr>
+				<tr>
+					<td width="66" valign="top" style="width: 49.5pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+					<b>ТВ2М<span lang="LV">у</span></b></td>
+					<td width="62" valign="top" style="width: 46.75pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b>2</b></td>
+					<td width="221" valign="top" style="width: 166.0pt; border: medium none; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+					<b>&nbsp;</b></td>
+				</tr>
+				<tr>
+					<td width="66" valign="top" style="width: 49.5pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+					<b><span lang="LV">ТИ2Мх</span></b></td>
+					<td width="62" valign="top" style="width: 46.75pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b>3</b></td>
+					<td width="221" valign="top" style="width: 166.0pt; border: medium none; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+					<b>&nbsp;</b></td>
+				</tr>
+				<tr>
+					<td width="66" valign="top" style="width: 49.5pt; border-left: 1.0pt solid windowtext; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+					<b>ТИ2Му</b></td>
+					<td width="62" valign="top" style="width: 46.75pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: medium none; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b>4</b></td>
+					<td width="221" valign="top" style="width: 166.0pt; border: medium none; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+					<b>&nbsp;</b></td>
+				</tr>
+			</table>
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2"><br clear="all" style="page-break-before: always">
+			</font></span></b>
+			<p class="MsoPlainText" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">&nbsp;</font></span></b></p>
+			<p class="MsoNormal" align="right" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">Приложение 4</font></b></p>
+			<p class="MsoBodyTextIndent" align="right" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-weight: 700"><font size="2">&nbsp;</font></span></p>
+			<p class="MsoBodyTextIndent" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="line-height: 150%"><font size="2">Пример печати 
+			рестарта ТЭЗ УКС128.</font></span></b></p>
+			<p class="MsoBodyTextIndent" align="left" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoBodyTextIndent" align="left" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US" style="font-family: 'Times New Roman',serif">
+			<font size="2">stend</font></span><span style="font-family: 'Times New Roman',serif"><font size="2"> 
+			1 </font></span>
+			<span lang="EN-US" style="font-family: 'Times New Roman',serif">
+			<font size="2">stvol</font></span><span style="font-family: 'Times New Roman',serif"><font size="2"> 
+			= 0 </font></span></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">ТХ=хххх <span lang="LV">&nbsp;&nbsp;&nbsp;RX</span>=<span lang="LV">&nbsp;&nbsp;&nbsp;
+			</span>&#8710;<span lang="LV">TX</span>=<span lang="LV">00&nbsp;&nbsp;&nbsp;
+			</span>&#8710;<span lang="LV">RX</span>=</font><span lang="LV"><font size="2">00&nbsp;&nbsp;&nbsp; 
+			ERR=00</font></span></b></p>
+			<p class="MsoNormal" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">RAM</font></span><font size="2">&nbsp;&nbsp;
+			<span lang="EN-US">OK</span>!&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font><i><font size="2">прохождение теста памяти контроллера 
+			AT89C55</font></i></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="LV"><font size="2">FLASH OK!&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span><i><font size="2">прохождение теста FLASH</font></i></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">KVV</font></span><font size="2">&nbsp;&nbsp;
+			<span lang="EN-US">OK</span>!&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font><i><font size="2">прохождение теста ОЗУ КВВ (<span lang="LV">ALTERA</span>)</font></i></b></p>
+			<p class="MsoPlainText" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<span lang="EN-US">SWH</span> 0 <span lang="EN-US">OK</span>!&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font><i><font size="2">прохождение теста коммутатора </font>
+			<span lang="LV"><font size="2">DD16</font></span></i></b></p>
+			<p class="MsoPlainText" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<span lang="EN-US">SWH</span> 1 <span lang="EN-US">OK</span>!&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font><i><font size="2">прохождение теста коммутатора </font>
+			<span lang="LV"><font size="2">DD17</font></span></i></b></p>
+			<p class="MsoPlainText" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span lang="EN-US">
+			SWH</span> 2 <span lang="EN-US">OK</span>!&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<i>прохождение теста коммутатора <span lang="LV">DD18</span></i></font><span lang="LV"><font size="2">&nbsp;
+			</font></span></b></p>
+			<p class="MsoPlainText" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<span lang="EN-US">SWH</span> 3 <span lang="EN-US">OK</span>!&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font><i><font size="2">прохождение теста коммутатора </font>
+			<span lang="LV"><font size="2">DD19</font></span></i></b></p>
+			<p class="MsoPlainText" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span lang="EN-US">
+			HDLC B TX</span>&nbsp;&nbsp; 08&nbsp;&nbsp;&nbsp; </font><i>
+			<font size="2">распечатка номер<span lang="LV">а</span> канала 
+			управления на передачу</font></i></b></p>
+			<p class="MsoPlainText" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <span lang="EN-US">
+			HDLC B RX</span>&nbsp;&nbsp; 0А&nbsp;&nbsp;&nbsp; </font><i>
+			<font size="2">распечатка номера канала управления на прием</font></i></b></p>
+			<p class="MsoPlainText" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </font>
+			<span lang="EN-US"><font size="2">START</font></span></b></p>
+			<p class="MsoPlainText" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; =&gt;&nbsp;&nbsp;&nbsp;
+			<span lang="EN-US">trakt</span> = 00 <span lang="EN-US">BAD</span> !&nbsp;
+			</font><i><font size="2">тракты вписаны в конфигурацию и 
+			контролируются</font></i></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt</font></span><font size="2"> 
+			= 01 <span lang="EN-US">BAD</span> !&nbsp; </font><i><font size="2">
+			микроконтроллером ТЭЗ УКС128</font></i></b></p>
+			<p class="MsoPlainText" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<span lang="EN-US">trakt</span> = 02 <span lang="EN-US">BAD</span> !</font></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 03 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 04 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 05 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 06 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 07 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 08 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 09 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 0A BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 0</font></span><font size="2"><span lang="LV">B</span></font><span lang="EN-US"><font size="2"> 
+			BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 0</font></span><font size="2"><span lang="LV">C</span></font><span lang="EN-US"><font size="2"> 
+			BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 0</font></span><font size="2"><span lang="LV">D
+			</span></font><span lang="EN-US"><font size="2">BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 0</font></span><font size="2"><span lang="LV">E</span></font><span lang="EN-US"><font size="2"> 
+			BAD !</font></span></b></p>
+			<p class="MsoPlainText" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><span lang="EN-US"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			trakt = </font></span><font size="2"><span lang="LV">0</span></font><span lang="EN-US"><font size="2">F 
+			BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 10 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 11 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 12 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 13 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 14 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 15 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 16 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 17 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 18 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 19 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 1A BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 1B BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 1C BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 1D BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 1E BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 1F BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 40 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 41 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 42 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 43 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 44 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 45 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 46 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 47 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 48 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 49 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 4A BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 4B BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 4C BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 4D BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 4E BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 4F BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 50 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 51 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 52 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 53 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 54 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 55 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 55 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 56 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 57 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 58 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 59 BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 5A BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 5</font></span><font size="2"><span lang="LV">B</span></font><span lang="EN-US"><font size="2"> 
+			BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 5</font></span><font size="2"><span lang="LV">C</span></font><span lang="EN-US"><font size="2"> 
+			BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 5</font></span><font size="2"><span lang="LV">D
+			</span></font><span lang="EN-US"><font size="2">BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt = 5</font></span><font size="2"><span lang="LV">E</span></font><span lang="EN-US"><font size="2"> 
+			BAD !</font></span></b></p>
+			<p class="MsoPlainText" style="margin-top: 0; margin-bottom: 0" align="justify">
+			<b><span lang="EN-US"><font size="2">trakt</font></span><font size="2"> 
+			= 5<span lang="EN-US">F BAD</span> !</font></b></p>
+			<p class="MsoPlainText" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoBodyTextIndent" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">Последовательность трактов в распечатке может быть 
+			произвольной.</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span lang="LV"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span><font size="2">При рестарте <span lang="LV">печать BAD</span>!<span lang="LV"> 
+			свидетельствует о том, что эти тракты </span>вписаны в конфигурацию 
+			и контроллируются микроконтроллером ТЭЗ УКС128.</font></b></p>
+			<span lang="LV" style="font-size: 10.0pt; font-family: Courier New; font-weight: 700">
+			<br clear="all" style="page-break-before: always">
+			</span>
+			<p class="MsoPlainText" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoPlainText" align="right" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">Приложение 5</font></span></b></p>
+			<p class="MsoPlainText" align="right" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoPlainText" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">Световая индикация ТЭЗ ЦПМД.</font></span></b></p>
+			<p class="MsoPlainText" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<p class="MsoPlainText" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2">&nbsp;</font></span></p>
+			<table class="MsoNormalTable" border="1" cellspacing="0" cellpadding="0" width="645" style="width: 484.0pt; border-collapse: collapse; border: medium none; margin-left: 36.0pt">
+				<tr>
+					<td width="90" valign="top" style="width: 67.65pt; border: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="TableText" align="justify" style="margin-top: 0; margin-bottom: 0">
+					<span style="font-family: 'Times New Roman',serif; layout-grid-mode: both; font-weight: 700">
+					Светодиод</span></td>
+					<td width="80" valign="top" style="width: 60.2pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: 1.0pt solid windowtext; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b>Цвет</b></td>
+					<td width="146" valign="top" style="width: 109.8pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: 1.0pt solid windowtext; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b>Состояние</b></p>
+					<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b>светодиода</b></td>
+					<td width="328" valign="top" style="width: 246.35pt; border-left: medium none; border-right: 1.0pt solid windowtext; border-top: 1.0pt solid windowtext; border-bottom: 1.0pt solid windowtext; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b>Отображаемый режим работы</b></td>
+				</tr>
+				<tr style="page-break-inside: avoid">
+					<td width="90" rowspan="2" style="width: 67.65pt; border-left: 1.0pt solid #999999; border-right: 1.0pt solid #999999; border-top: medium none; border-bottom: 1.0pt solid #999999; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b><span lang="LV">SYS</span></b></td>
+					<td width="80" rowspan="2" style="width: 60.2pt; border-left: medium none; border-right: 1.0pt solid #999999; border-top: medium none; border-bottom: 1.0pt solid #999999; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b>красный </b></td>
+					<td width="146" valign="top" style="width: 109.8pt; border-left: medium none; border-right: 1.0pt solid #999999; border-top: medium none; border-bottom: 1.0pt solid #999999; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b>горит,мигает</b></td>
+					<td width="328" valign="top" style="width: 246.35pt; border-left: medium none; border-right: 1.0pt solid #999999; border-top: medium none; border-bottom: 1.0pt solid #999999; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b>Нет синхронизации</b></td>
+				</tr>
+				<tr style="page-break-inside: avoid">
+					<td width="146" valign="top" style="width: 109.8pt; border-left: medium none; border-right: 1.0pt solid #999999; border-top: medium none; border-bottom: 1.0pt solid #999999; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b>не горит</b></td>
+					<td width="328" valign="top" style="width: 246.35pt; border-left: medium none; border-right: 1.0pt solid #999999; border-top: medium none; border-bottom: 1.0pt solid #999999; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b>Рабочий режим</b></td>
+				</tr>
+				<tr style="page-break-inside: avoid">
+					<td width="90" rowspan="2" style="width: 67.65pt; border-left: 1.0pt solid #999999; border-right: 1.0pt solid #999999; border-top: medium none; border-bottom: 1.0pt solid #999999; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b><span lang="LV">DS</span></b></td>
+					<td width="80" rowspan="2" style="width: 60.2pt; border-left: medium none; border-right: 1.0pt solid #999999; border-top: medium none; border-bottom: 1.0pt solid #999999; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b>зеленый</b></td>
+					<td width="146" valign="top" style="width: 109.8pt; border-left: medium none; border-right: 1.0pt solid #999999; border-top: medium none; border-bottom: 1.0pt solid #999999; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b>горит</b></td>
+					<td width="328" valign="top" style="width: 246.35pt; border-left: medium none; border-right: 1.0pt solid #999999; border-top: medium none; border-bottom: 1.0pt solid #999999; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b>Возможен контроль через <span lang="LV">порт RS323</span></b></td>
+				</tr>
+				<tr style="page-break-inside: avoid">
+					<td width="146" valign="top" style="width: 109.8pt; border-left: medium none; border-right: 1.0pt solid #999999; border-top: medium none; border-bottom: 1.0pt solid #999999; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b>не горит</b></td>
+					<td width="328" valign="top" style="width: 246.35pt; border-left: medium none; border-right: 1.0pt solid #999999; border-top: medium none; border-bottom: 1.0pt solid #999999; padding-left: 5.4pt; padding-right: 5.4pt; padding-top: 0cm; padding-bottom: 0cm">
+					<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+					<b>Контроль не возможен</b></td>
+				</tr>
+			</table>
+			<p class="MsoBodyTextIndent" align="left" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<span style="font-family: 'Times New Roman',serif; font-weight: 700">
+			<font size="2"><br clear="all" style="page-break-before: always">
+			</font></span>
+			<p class="MsoBodyTextIndent" align="right" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-weight: 700"><font size="2">&nbsp;</font></span></p>
+			<p class="MsoPlainText" align="right" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">Приложение 6</font></span></b></p>
+			<p class="MsoBodyTextIndent" align="right" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-weight: 700"><font size="2">&nbsp;</font></span></p>
+			<p class="MsoBodyTextIndent" align="right" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-weight: 700"><font size="2">&nbsp;</font></span></p>
+			<p class="MsoBodyTextIndent" align="right" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-weight: 700"><font size="2">&nbsp;</font></span></p>
+			<p class="MsoPlainText" align="center" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><span style="font-family: 'Times New Roman',serif">
+			<font size="2">Директивы Монитора ТЭЗ УКС128.</font></span></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b><span lang="EN-US"><font size="2">HELP</font></span><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			- вывод существующих директив.</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b><span lang="EN-US"><font size="2">TEST</font></span><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			- комплексный тест ТЭЗ УКС128.</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b><span lang="EN-US"><font size="2">DD XXXX 
+			YYYY</font></span><font size="2">&nbsp;&nbsp;&nbsp; - распечатка 
+			содержимого ОЗУ с адреса <span lang="EN-GB">XXXX</span> по адрес</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp; <span lang="EN-US">YYYY</span>.</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b><span lang="EN-US"><font size="2">WR ADR DAT</font></span><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			- запись информации <span lang="EN-US">DAT</span> по адресу
+			<span lang="EN-US">ADR</span> в ОЗУ;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b><span lang="EN-US"><font size="2">WRO ADR 
+			DAT</font></span><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			- запись информации <span lang="EN-US">DAT</span> по адресу
+			<span lang="EN-US">ADR</span> во внутреннее ОЗУ</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp; микроконтролера;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b><font size="2">SWH2 <span lang="EN-US">AABB</span> 
+			CCDD&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			- коммутация на BB канальный интервал тракта <span lang="EN-US">AA
+			</span>из </font><span lang="EN-US"><font size="2">DD</font></span></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp; канального интервала <span lang="EN-US">CC</span> 
+			тракта.</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b><span lang="EN-US"><font size="2">SEND</font></span><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			- директива включения/выключения вывода пакетов при</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp; обмене информации с управляющим устройством.</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<span style="font-family: Symbol"><b><font size="2">·</font></b><span style="font-style: normal; font-variant: normal; font-weight: 700; font-family: Times New Roman"><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			</font></span></span><b><span lang="EN-US"><font size="2">KVV NUM</font></span><font size="2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+			- распечатка содержимого приема/передачи канала</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp; сигнализации тракта <span lang="EN-US">NUM</span>&nbsp; 
+			(00…7<span lang="EN-US">B</span>).</font></b></p>
+			<p class="MsoNormal" align="justify" style="margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></p>
+			<p class="MsoNormal" style="text-align: justify; margin-top: 0; margin-bottom: 0">
+			<b><font size="2">&nbsp;</font></b></div>
+		<p align="justify" style="margin-top: 0; margin-bottom: 0">&nbsp;</td>
+	</tr>
+	<tr>
+		<td>
+		<p align="justify" style="margin-top: 0; margin-bottom: 0">&nbsp;</td>
+	</tr>
+	<tr>
+		<td>
+		<p align="justify" style="margin-top: 0; margin-bottom: 0">&nbsp;</td>
+	</tr>
+	<tr>
+		<td>
+		<p align="justify" style="margin-top: 0; margin-bottom: 0">&nbsp;</td>
+	</tr>
+	<tr>
+		<td>
+		<p align="justify" style="margin-top: 0; margin-bottom: 0">&nbsp;</td>
+	</tr>
+	<tr>
+		<td>
+		<p align="justify" style="margin-top: 0; margin-bottom: 0">&nbsp;</td>
+	</tr>
+	<tr>
+		<td>
+		<p align="justify" style="margin-top: 0; margin-bottom: 0">&nbsp;</td>
+	</tr>
+	<tr>
+		<td>
+		<p align="justify" style="margin-top: 0; margin-bottom: 0">&nbsp;</td>
+	</tr>
+	<tr>
+		<td>
+		<p align="justify" style="margin-top: 0; margin-bottom: 0">&nbsp;</td>
+	</tr>
+</table>
+<p align="justify" style="margin-top: 0; margin-bottom: 0">
+
+<!--msnavigation--></td></tr><!--msnavigation--></table><!--msnavigation--><table border="0" cellpadding="0" cellspacing="0" width="100%"><tr><td>
+
+<h5>Отправить сообщение для:
+<a href="mailto:supportkvant@gmail.com?subject=WebMaster">
+<span style="text-decoration: none" lang="en-us">Web Master</span></a> с 
+вопросами и замечаниями об этом веб-узле.<br>
+Дата изменения: <span lang="ru">2</span><span lang="en-us">3</span>.03.201<span lang="ru">6</span>
+</h5>
+
+</td></tr><!--msnavigation--></table></body>
+
+</html>

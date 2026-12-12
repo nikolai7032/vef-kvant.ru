@@ -1,0 +1,180 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdCustomHTTP.Post Method (string, TIdMultiPartFormDataStream, TIdStream)</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdCustomHTTP_Post@string@TIdMultiPartFormDataStream.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!OVERLOADED_Post_TIdCustomHTTP.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdCustomHTTP_Post@string@TIdStream.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdCustomHTTP.Post Method (string, TIdMultiPartFormDataStream, TIdStream)</div>
+<div class="Element7">
+<a href="TIdCustomHTTP.html">TIdCustomHTTP Class</a> | <a href="!!MEMBEROVERVIEW_TIdCustomHTTP.html">TIdCustomHTTP Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Description,Exceptions,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Description,Exceptions,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Send HTTP data to a web server or CGI program.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>procedure</strong> Post(
+    AURL: <strong>string</strong>; 
+    ASource: TIdMultiPartFormDataStream; 
+    AResponseContent: TIdStream
+); <strong>overload</strong>;</pre></div></div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+ASource&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Multipart data stream containing the request data.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AResponseContent&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Destination for response data.&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+URL&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Location of the host or CGI application.<br>&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Post is an overloaded method that is used to send data specified in ASource to the resource location in AURL. This variant of the Post method is designed is used in the overloaded for an HTTP <a href="TIdCustomHTTP_Request.html">Request</a> with a content type value of &quot;multipart/form-data&quot;.&nbsp;</p>
+<p class="Element10">
+Post is overloaded to allow use of a <a href="TIdMultiPartFormDataStream.html">TIdMultiPartFormDataStream</a> object instance in ASource. <a href="TIdMultiPartFormDataStream.html">TIdMultiPartFormDataStream</a> allows preparing a request that adheres to the rules for multipart MIME data streams, where data items are represented as a series of message parts with a content-disposition header value of &quot;form-data&quot;. The content-disposition header contains an (additional) parameter of &quot;name&quot;, where the value of that parameter is the original field name in the form.&nbsp;</p>
+<p class="Element10">
+As with all multipart MIME types, each part in the data stream has an optional &quot;Content-Type&quot; header, which defaults to the value &quot;text/plain&quot;. If the contents of a file are returned using the form, then the file input is identified as the appropriate media type, if known, or the value &quot;application/octet-stream&quot;. If multiple files are to be returned as the result of a single form entry, they should be represented as a &quot;multipart/mixed&quot; part embedded within the &quot;multipart/form-data&quot;.&nbsp;</p>
+<p class="Element10">
+Each part in the data stream may be encoded and the &quot;content-transfer-encoding&quot; header supplied when the value of that part does not conform to the default encoding.&nbsp;</p>
+<p class="Element10">
+By default, Indy will restrict all POST requests to the use of HTTP version 1.0 in the headers for the request. This occurs because some HTTP servers do not respect the RFC for HTTP 1.1 to the full extent of the specification. In particular, most servers do not send or expect to receive the 100-Continue HTTP header.&nbsp;</p>
+<p class="Element10">
+To use HTTP version 1.1 requests when calling the Post method, include the value hoKeepOrigProtocol in the <a href="TIdCustomHTTP_HTTPOptions.html">HTTPOptions</a> property. Please note that this does not include retaining a HTTP persistent connection for the session; persistent connections established using the HTTP 'Keep-Alive' header are always closed prior to performing an HTTP Post operation.&nbsp;</p>
+<p class="Element10">
+Post calls an overloaded variant of the method to perform the HTTP transfer.</p></div>
+</div>
+</div>
+<a name="Exceptions"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Exceptions');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgExceptions">Exceptions</a></div>
+<div id="divExceptions">
+<div class="Element11">
+<div class="Element10">
+<div class="Element312">
+<div class="TableDiv">
+<table cellspacing="0" class="Table4">
+<tr>
+<td class="Element300" valign="top" width="34%">
+<div class="Element301">
+Exceptions&nbsp;</div></td><td class="Element304" valign="top" width="66%">
+<div class="Element305">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element302" valign="top" width="34%">
+<div class="Element303">
+EAssertionFailed&nbsp;</div></td><td class="Element306" valign="top" width="66%">
+<div class="Element307">
+Raised if the multipart data stream or the stream for the response content are unassigned.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+TIdCustomHTTP.Post&nbsp;</p>
+<p class="Element10">
+ <a href="TIdCustomHTTP_HTTPOptions.html">TIdCustomHTTP.HTTPOptions</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdCustomHTTP_Request.html">TIdCustomHTTP.Request</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdMultiPartFormDataStream.html">TIdMultiPartFormDataStream</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdCustomHTTP.html">TIdCustomHTTP Class</a>, <a href="!!MEMBEROVERVIEW_TIdCustomHTTP.html">TIdCustomHTTP Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

@@ -1,0 +1,177 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdAttachmentFile Class</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdAttachment_FileName.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!CLASSES.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="!!MEMBEROVERVIEW_TIdAttachmentFile.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdAttachmentFile Class</div>
+<div class="Element7">
+<a href="!!MEMBERTYPE_Methods_TIdAttachmentFile.html">TIdAttachmentFile Methods</a> | <a href="!!MEMBERTYPE_Properties_TIdAttachmentFile.html">TIdAttachmentFile Properties</a> | <a href="!!MEMBEROVERVIEW_TIdAttachmentFile.html">TIdAttachmentFile Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('File,Hierarchy,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('File,Hierarchy,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Encapsulates a MIME-encoded attachment or inline graphic using local file storage.</p></div>
+</div>
+<a name="File"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('File');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgFile">File</a></div>
+<div id="divFile">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="IdAttachmentFile_pas.html">IdAttachmentFile</a></p></div>
+</div>
+</div>
+<a name="Hierarchy"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Hierarchy');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgHierarchy">Hierarchy</a></div>
+<div id="divHierarchy">
+<div class="Element151"><div class="Element150"><pre class="Element150"><img src="TIdAttachmentFile.png.webp" border="0" alt="" title="" usemap="#TIdAttachmentFile"><map class="Element150" name="TIdAttachmentFile"><area class="Element150" shape="rect" coords="123,0,209,15" href="TIdMessagePart.html"><area class="Element150" shape="rect" coords="239,0,320,15" href="TIdAttachment.html"><area class="Element150" shape="rect" coords="350,0,446,15" href="TIdAttachmentFile.html"></map></pre></div></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100">TIdAttachmentFile = <strong>class</strong>(TIdAttachment);</pre></div></div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+TIdAttachmentFile is a <a href="TIdAttachment.html">TIdAttachment</a> descendant that implements a MIME-encoded attachment or inline graphic using a local file for storage of the contents of the message part.&nbsp;</p>
+<p class="Element10">
+TIdAttachmentFile publishes properties need to represent the file used as storage for the message part, and its longevity. TIdAttachmentFile also implements the internal TFileStream stream used to read or write the contents of the message part during transmission and receipt.&nbsp;</p>
+<p class="Element10">
+TIdAttachmentFile implements abstract virtual methods from <a href="TIdAttachment.html">TIdAttachment</a> needed to retrieve and store the contents of the message part using a stream.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element15">
+Sending a Message with File Attachments</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+For sending a message with attachments, the following abstract virtual methods are overridden and reimplemented:&nbsp;</p>
+<p class="Element10">
+
+<ul class="Element631">
+<li class="Element601"><a href="TIdAttachmentFile_Create@TIdMessageParts@String.html">Create</a></li>
+<li class="Element601"><a href="TIdAttachmentFile_OpenLoadStream.html">OpenLoadStream</a></li>
+<li class="Element601"><a href="TIdAttachmentFile_CloseLoadStream.html">CloseLoadStream</a></li>
+</ul>&nbsp;</p>
+<p class="Element10">
+<a href="TIdAttachmentFile_Create@TIdMessageParts@String.html">Create</a> accepts an argument that indicates the file name containing the contents of the attachment.&nbsp;</p>
+<p class="Element10">
+When a <a href="TIdMessage.html">TIdMessage</a> instance is transmitted using <a href="TIdMessageClient.html">TIdMessageClient</a>, or a descendant class, the overridden <a href="TIdAttachmentFile_OpenLoadStream.html">OpenLoadStream</a> and <a href="TIdAttachmentFile_CloseLoadStream.html">CloseLoadStream</a> in the attachment are called. These overridden methods open and close the internal stream used for loading the contents of the message part during transmission.&nbsp;</p>
+<p class="Element10">
+<a href="TIdAttachmentFile_OpenLoadStream.html">OpenLoadStream</a> creates a stream used for loading the contents of the message part. During transmission, values in the internal stream are encoded based on the properties specified in the message or message part in <a href="TIdMessageClient.html">TIdMessageClient</a> methods like SendHeader and SendBody.&nbsp;</p>
+<p class="Element10">
+<a href="TIdAttachmentFile_CloseLoadStream.html">CloseLoadStream</a> ensures that the internal stream for accessing data in the message part is freed when all values have been read during transmission.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element15">
+Accessing or Receiving a message with File Attachments</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+When loading or receiving a message with file attachments, the following abstract virtual are overridden and reimplemented:&nbsp;</p>
+<p class="Element10">
+
+<ul class="Element631">
+<li class="Element601"><a href="TIdAttachmentFile_PrepareTempStream.html">PrepareTempStream</a></li>
+<li class="Element601"><a href="TIdAttachmentFile_FinishTempStream.html">FinishTempStream</a></li>
+</ul>&nbsp;</p>
+<p class="Element10">
+When a <a href="TIdMessage.html">TIdMessage</a> instance is received and processed using <a href="TIdMessageClient.html">TIdMessageClient</a>, or a descendant class, the overridden <a href="TIdAttachmentFile_PrepareTempStream.html">PrepareTempStream</a> and <a href="TIdAttachmentFile_FinishTempStream.html">FinishTempStream</a> methods for the file attachment are called. These methods apply to both receiving a message from a remote mail server or accessing a message from a local mail store. Essentially, the actions are the same - differing only in the type of stream used to read the message contents.&nbsp;</p>
+<p class="Element10">
+<a href="TIdAttachmentFile_PrepareTempStream.html">PrepareTempStream</a> ensures that the temporary stream used for processing the contents of the message part is created prior to reading values to be stored in a <a href="TIdMessage.html">TIdMessage</a> instance.&nbsp;</p>
+<p class="Element10">
+<a href="TIdAttachmentFile_FinishTempStream.html">FinishTempStream</a> ensures that the temporary stream used for processing the contents of the message part is freed after reading values stored in a <a href="TIdMessage.html">TIdMessage</a> instance.&nbsp;</p>
+<p class="Element10">
+The ProcessMessage, ReceiveHeader, and ReceiveBody methods in <a href="TIdMessageClient.html">TIdMessageClient</a> rely on the overridden methods.&nbsp;</p>
+<p class="Element10">
+<a href="TIdAttachment.html">TIdAttachment</a>, TIdAttachmentFile, <a href="TIdAttachmentMemory.html">TIdAttachmentMemory</a>, and <a href="TIdText.html">TIdText</a> are used as collection items in the <a href="TIdMessageParts.html">TIdMessageParts</a> collection.&nbsp;</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdMessage_MessageParts.html">TIdMessage.MessageParts</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdMessagePart.html">TIdMessagePart</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdText.html">TIdText</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdAttachmentMemory.html">TIdAttachmentMemory</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdAttachment.html">TIdAttachment</a>&nbsp;</p>
+<p class="Element10">
+ <a href="IndySupport.html">IndySupport</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="!!MEMBERTYPE_Methods_TIdAttachmentFile.html">TIdAttachmentFile Methods</a>, <a href="!!MEMBERTYPE_Properties_TIdAttachmentFile.html">TIdAttachmentFile Properties</a>, <a href="!!MEMBEROVERVIEW_TIdAttachmentFile.html">TIdAttachmentFile Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

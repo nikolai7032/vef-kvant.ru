@@ -1,0 +1,498 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdFSP Class</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdFormDataFields_MultipartFormDataStream.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!CLASSES.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="!!MEMBEROVERVIEW_TIdFSP.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdFSP Class</div>
+<div class="Element7">
+<a href="!!MEMBERTYPE_Methods_TIdFSP.html">TIdFSP Methods</a> | <a href="!!MEMBERTYPE_Properties_TIdFSP.html">TIdFSP Properties</a> | <a href="!!MEMBERTYPE_Events_TIdFSP.html">TIdFSP Events</a> | <a href="!!MEMBEROVERVIEW_TIdFSP.html">TIdFSP Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('File,Hierarchy,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('File,Hierarchy,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Implements a File Service Protocol (FSP) <a href="TIdFSP_Version.html">version</a> 2 client.</p></div>
+</div>
+<a name="File"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('File');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgFile">File</a></div>
+<div id="divFile">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="IdFSP_pas.html">IdFSP</a></p></div>
+</div>
+</div>
+<a name="Hierarchy"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Hierarchy');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgHierarchy">Hierarchy</a></div>
+<div id="divHierarchy">
+<div class="Element151"><div class="Element150"><pre class="Element150"><img src="TIdFSP.png.webp" border="0" alt="" title="" usemap="#TIdFSP"><map class="Element150" name="TIdFSP"><area class="Element150" shape="rect" coords="139,0,257,15" href="TIdInitializerComponent.html"><area class="Element150" shape="rect" coords="287,0,388,15" href="TIdBaseComponent.html"><area class="Element150" shape="rect" coords="418,0,499,15" href="TIdComponent.html"><area class="Element150" shape="rect" coords="632,0,709,15" href="TIdUDPClient.html"><area class="Element150" shape="rect" coords="739,0,790,15" href="TIdFSP.html"><area class="Element150" shape="rect" coords="529,0,602,15" href="TIdUDPBase.html"></map></pre></div></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100">TIdFSP = <strong>class</strong>(TIdUDPClient);</pre></div></div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+TIdFSP is a <a href="TIdUDPClient.html">TIdUDPClient</a> descendant that implements the File Service Protocol (FSP) <a href="TIdFSP_Version.html">version</a> 2, as described in the specification document:&nbsp;</p>
+<p class="Element10">
+<a href="http://cvs.sourceforge.net/viewcvs.py/fsp/fsp/doc/PROTOCOL?rev=1.4&amp;view=markup"> File Service Protocol (FSP) version 2 </a>&nbsp;</p>
+<p class="Element10">
+The File Service Protocol is also referred to using the following names:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+File Sharing Protocol&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+File Slurping Protocol&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+File Sucking Protocol&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+Flaky Stream Protocol&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+FTPs' Sexier Partner&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+There is no official RFC for the FSP protocol, and FSP is not recognized as an Internet Standard protocol. The protocol is not copyrighted and has been placed into the public domain.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element15">
+FSP Protocol Design</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+FSP protocol was not designed to transfer data in a secure fashion. It was designed as an alternative protocol for providing lightweight access to a collection of public files. FSP has the same user-level security as an anonymous FTP file server. FSP has better network-level security than anonymous FTP, because it was designed to resist various denial-of-service attacks. FSP protocol v3 will be designed to be fully secure. FSP3 will not be backward compatible with FSP2.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element15">
+Passwords</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+Recently, password support was added to the FSP protocol. Passwords, however, are transmited in clear text over the network which makes them a weak protection for a determined intruder.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element15">
+Transport</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+FSP uses UDP datagrams as its' transport medium. The minimum UDP packet size (not including the size of UDP, IP and link-layer headers) is 12 bytes. The maximum UDP packet size is 1024 bytes + 12 bytes for the FSP packet header.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element15">
+FSP Packet format</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+Each FSP packet contains storage for header, data, and optional extra data that indicate the operation to perform and data to transfer using the FSP protocol. The FSP packet information is represented in TIdFSP using the <a href="TIdFSPPacket.html">TIdFSPPacket</a> class, and conforms to the requirements outlined in the specification document.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element15">
+FSP Protocol Commands</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+The FSP protocol defines several commands - some of which are required in an FSP client implementation, while others are optional. Commands are indicated in <a href="TIdFSPPacket.html">TIdFSPPacket</a> using the numeric value defined in the FSP protocol specification, and include the following:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="23%">
+<div class="Element66">
+Command&nbsp;</div></td><td class="Element65" valign="top" width="60%">
+<div class="Element66">
+Description&nbsp;</div></td><td class="Element65" valign="top" width="17%">
+<div class="Element66">
+Method&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="CC_BYE.html">CC_BYE</a>&nbsp;</div></td><td class="Element67" valign="top" width="60%">
+<div class="Element68">
+Terminate an FSP session.&nbsp;</div></td><td class="Element67" valign="top" width="17%">
+<div class="Element68">
+<a href="TIdFSP_Disconnect.html">Disconnect</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="CC_DEL_DIR.html">CC_DEL_DIR</a>&nbsp;</div></td><td class="Element67" valign="top" width="60%">
+<div class="Element68">
+<a href="TIdFSP_Delete@string.html">Delete</a> a directory.&nbsp;</div></td><td class="Element67" valign="top" width="17%">
+<div class="Element68">
+<a href="TIdFSP_RemoveDir@string.html">RemoveDir</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="CC_DEL_FILE.html">CC_DEL_FILE</a>&nbsp;</div></td><td class="Element67" valign="top" width="60%">
+<div class="Element68">
+<a href="TIdFSP_Delete@string.html">Delete</a> a file.&nbsp;</div></td><td class="Element67" valign="top" width="17%">
+<div class="Element68">
+<a href="TIdFSP_Delete@string.html">Delete</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="CC_ERR.html">CC_ERR</a>&nbsp;</div></td><td class="Element67" valign="top" width="60%">
+<div class="Element68">
+Sending an error message back to client.&nbsp;</div></td><td class="Element67" valign="top" width="17%">
+<div class="Element68">
+SendCmd&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="CC_GET_DIR.html">CC_GET_DIR</a>&nbsp;</div></td><td class="Element67" valign="top" width="60%">
+<div class="Element68">
+Directory listings.&nbsp;</div></td><td class="Element67" valign="top" width="17%">
+<div class="Element68">
+<a href="TIdFSP_List.html">List</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="CC_GET_FILE.html">CC_GET_FILE</a>&nbsp;</div></td><td class="Element67" valign="top" width="60%">
+<div class="Element68">
+File transfer.&nbsp;</div></td><td class="Element67" valign="top" width="17%">
+<div class="Element68">
+<a href="TIdFSP_Get@string@TIdStream@Boolean.html">Get</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="CC_GET_PRO.html">CC_GET_PRO</a>&nbsp;</div></td><td class="Element67" valign="top" width="60%">
+<div class="Element68">
+Information about directory flags.&nbsp;</div></td><td class="Element67" valign="top" width="17%">
+<div class="Element68">
+<a href="TIdFSP_GetDirInfo@String.html">GetDirInfo</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="CC_INSTALL.html">CC_INSTALL</a>&nbsp;</div></td><td class="Element67" valign="top" width="60%">
+<div class="Element68">
+Close and install file open file.&nbsp;</div></td><td class="Element67" valign="top" width="17%">
+<div class="Element68">
+<a href="TIdFSP_Put@TIdStream@string@TIdDateTime.html">Put</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="CC_MAKE_DIR.html">CC_MAKE_DIR</a>&nbsp;</div></td><td class="Element67" valign="top" width="60%">
+<div class="Element68">
+<a href="TIdBaseComponent_Create@TComponent.html">Create</a> a directory.&nbsp;</div></td><td class="Element67" valign="top" width="17%">
+<div class="Element68">
+<a href="TIdFSP_MakeDir@string.html">MakeDir</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="CC_RENAME.html">CC_RENAME</a>&nbsp;</div></td><td class="Element67" valign="top" width="60%">
+<div class="Element68">
+<a href="TIdFSP_Rename@string@string.html">Rename</a> file or directory.&nbsp;</div></td><td class="Element67" valign="top" width="17%">
+<div class="Element68">
+<a href="TIdFSP_Rename@string@string.html">Rename</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="CC_STAT.html">CC_STAT</a>&nbsp;</div></td><td class="Element67" valign="top" width="60%">
+<div class="Element68">
+File status.&nbsp;</div></td><td class="Element67" valign="top" width="17%">
+<div class="Element68">
+<a href="TIdFSP_GetStatInfo@String.html">GetStatInfo</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="CC_UP_LOAD.html">CC_UP_LOAD</a>&nbsp;</div></td><td class="Element67" valign="top" width="60%">
+<div class="Element68">
+Open a file for writing.&nbsp;</div></td><td class="Element67" valign="top" width="17%">
+<div class="Element68">
+<a href="TIdFSP_Put@TIdStream@string@TIdDateTime.html">Put</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="CC_VERSION.html">CC_VERSION</a>&nbsp;</div></td><td class="Element67" valign="top" width="60%">
+<div class="Element68">
+<a href="TIdFSP_Get@string@TIdStream@Boolean.html">Get</a> server <a href="TIdFSP_Version.html">version</a> and setup string.&nbsp;</div></td><td class="Element67" valign="top" width="17%">
+<div class="Element68">
+Version&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+The current FSP client implementation in TIdFSP does not implement the following FSP commands:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="27%">
+<div class="Element66">
+Command&nbsp;</div></td><td class="Element65" valign="top" width="73%">
+<div class="Element66">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="27%">
+<div class="Element68">
+<a href="CC_INFO.html">CC_INFO</a>&nbsp;</div></td><td class="Element67" valign="top" width="73%">
+<div class="Element68">
+Return server's extended info block.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="27%">
+<div class="Element68">
+<a href="CC_SET_PRO.html">CC_SET_PRO</a>&nbsp;</div></td><td class="Element67" valign="top" width="73%">
+<div class="Element68">
+Set directory protection.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="27%">
+<div class="Element68">
+<a href="CC_GRAB_FILE.html">CC_GRAB_FILE</a>&nbsp;</div></td><td class="Element67" valign="top" width="73%">
+<div class="Element68">
+Atomic <a href="TIdFSP_Get@string@TIdStream@Boolean.html">get</a>+<a href="TIdFSP_Delete@string.html">delete</a> a file.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="27%">
+<div class="Element68">
+<a href="CC_GRAB_DONE.html">CC_GRAB_DONE</a>&nbsp;</div></td><td class="Element67" valign="top" width="73%">
+<div class="Element68">
+Atomic <a href="TIdFSP_Get@string@TIdStream@Boolean.html">get</a>+<a href="TIdFSP_Delete@string.html">delete</a> a file done.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="27%">
+<div class="Element68">
+<a href="CC_CH_PASSW.html">CC_CH_PASSW</a>&nbsp;</div></td><td class="Element67" valign="top" width="73%">
+<div class="Element68">
+Change password.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="27%">
+<div class="Element68">
+<a href="CC_LIMIT.html">CC_LIMIT</a>&nbsp;</div></td><td class="Element67" valign="top" width="73%">
+<div class="Element68">
+Reserved for FSP 3.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="27%">
+<div class="Element68">
+<a href="CC_TEST.html">CC_TEST</a>&nbsp;</div></td><td class="Element67" valign="top" width="73%">
+<div class="Element68">
+Reserved for testing of new header.&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<div class="Element15">
+TIdFSP Client Configuration</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+The default port number used in the FSP client is <a href="IdPORT_FSP.html">IdPORT_FSP</a> as indicated in the <a href="TIdFSP_Port.html">Port</a> property. Any change required to the <a href="TIdFSP_Port.html">Port</a> property must be performed prior to callin <a href="TIdFSP_Connect.html">Connect</a> to establish an FSP session.&nbsp;</p>
+<p class="Element10">
+Use <a href="TIdFSP_ClientMaxPacketSize.html">ClientMaxPacketSize</a> to read or write the maximum client packet size to support in exchanges using the FSP client commands. Use <a href="TIdFSP_ServerMaxPacketSize.html">ServerMaxPacketSize</a> to determine the maximum packet size supported in exchanges with the FSP server. Both values are used in determining the optimal payload packet size and the maximum buffer size used in FSP protocol exchanges.&nbsp;</p>
+<p class="Element10">
+Use <a href="TIdFSP_ServerMaxThruPut.html">ServerMaxThruPut</a> to determine the maximum server thoughput (in bytes per second) allowed for connections to the FSP server.&nbsp;</p>
+<p class="Element10">
+Use <a href="TIdFSP_ThruputControl.html">ThruputControl</a> to determine if throughput control is supported for the FSP server connection.&nbsp;</p>
+<p class="Element10">
+Details about the FSP server implmentation for the current connection read using the <a href="TIdFSP_Version.html">Version</a> method can be accesses in the following properties:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="41%">
+<div class="Element66">
+Property&nbsp;</div></td><td class="Element65" valign="top" width="59%">
+<div class="Element66">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="41%">
+<div class="Element68">
+<a href="TIdFSP_SystemDesc.html">SystemDesc</a>&nbsp;</div></td><td class="Element67" valign="top" width="59%">
+<div class="Element68">
+Description of the server.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="41%">
+<div class="Element68">
+<a href="TIdFSP_SystemServerLogs.html">SystemServerLogs</a>&nbsp;</div></td><td class="Element67" valign="top" width="59%">
+<div class="Element68">
+Server performs logging.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="41%">
+<div class="Element68">
+<a href="TIdFSP_SystemReadOnly.html">SystemReadOnly</a>&nbsp;</div></td><td class="Element67" valign="top" width="59%">
+<div class="Element68">
+Server is read-only.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="41%">
+<div class="Element68">
+<a href="TIdFSP_SystemReverseLookupRequired.html">SystemReverseLookupRequired</a>&nbsp;</div></td><td class="Element67" valign="top" width="59%">
+<div class="Element68">
+Reverse lookups are required.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="41%">
+<div class="Element68">
+<a href="TIdFSP_SystemPrivateMode.html">SystemPrivateMode</a>&nbsp;</div></td><td class="Element67" valign="top" width="59%">
+<div class="Element68">
+Server is in private mode.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="41%">
+<div class="Element68">
+<a href="TIdFSP_SystemAcceptsExtraData.html">SystemAcceptsExtraData</a>&nbsp;</div></td><td class="Element67" valign="top" width="59%">
+<div class="Element68">
+Server accepts extra data.&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<div class="Element15">
+Using TIdFSP Client</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+One of the key features implemented in TIdFSP is its' ability to parse and store structured directory and status listings returned in the <a href="TIdFSP_List.html">List</a>, <a href="TIdFSP_GetDirInfo@String.html">GetDirInfo</a>, and <a href="TIdFSP_GetStatInfo@String.html">GetStatInfo</a> methods. While similiar to the features implemented in <a href="TIdFTP.html">TIdFTP</a>, the content available in directory and status information is well defined in the FSP protocol.&nbsp;</p>
+<p class="Element10">
+Use the following properties to access collections containing the structured return values:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_DirectoryListing.html">DirectoryListing</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_DirInfo.html">DirInfo</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_StatInfo.html">StatInfo</a>&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+Use the following methods to perform file, directory, and status operations as defined in the FSP protocol:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_AbortCmd.html">AbortCmd</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_Connect.html">Connect</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_Delete@string.html">Delete</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_Disconnect.html">Disconnect</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_Get@string@TIdStream@Boolean.html">Get</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_GetDirInfo@String.html">GetDirInfo</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_GetStatInfo@String.html">GetStatInfo</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_List.html">List</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_MakeDir@string.html">MakeDir</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_Put@TIdStream@string@TIdDateTime.html">Put</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_RemoveDir@string.html">RemoveDir</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_Rename@string@string.html">Rename</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+Version&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+Use the following event handlers to respond to client notifications occurring when FSP packets and/or files are sent and received:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_OnWork.html">OnWork</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_OnWorkBegin.html">OnWorkBegin</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_OnWorkEnd.html">OnWorkEnd</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_OnRecv.html">OnRecv</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="100%">
+<div class="Element68">
+<a href="TIdFSP_OnSend.html">OnSend</a>&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdUDPClient.html">TIdUDPClient</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFSPListItems.html">TIdFSPListItems</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFSPListItem.html">TIdFSPListItem</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFSPStatInfo.html">TIdFSPStatInfo</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFSPDirInfo.html">TIdFSPDirInfo</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFSPPacket.html">TIdFSPPacket</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFSPLogEvent.html">TIdFSPLogEvent</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="!!MEMBERTYPE_Methods_TIdFSP.html">TIdFSP Methods</a>, <a href="!!MEMBERTYPE_Properties_TIdFSP.html">TIdFSP Properties</a>, <a href="!!MEMBERTYPE_Events_TIdFSP.html">TIdFSP Events</a>, <a href="!!MEMBEROVERVIEW_TIdFSP.html">TIdFSP Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

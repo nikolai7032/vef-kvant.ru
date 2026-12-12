@@ -1,0 +1,171 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdThreadPriority Type</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdThreadOptions.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!TYPES.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdThreadWithTaskClass.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdThreadPriority Type</div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('File,Description,Notes,See_Also', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('File,Description,Notes,See_Also', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Indicates the scheduling priority for a thread.</p></div>
+</div>
+<a name="File"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('File');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgFile">File</a></div>
+<div id="divFile">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="IdGlobal_pas.html">IdGlobal</a></p></div>
+</div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100">TIdThreadPriority = TThreadPriority;</pre></div></div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+TIdThreadPriority is an enumerated type used when scheduling the priority of a thread relative to other processes on the local computer system. TIdThreadPriority is a platform-specific enumeration, and contains values pertinent to the operating system or platform.&nbsp;</p>
+<p class="Element10">
+<img src="Linux.jpg.webp" border="0" alt="" title="">&nbsp;</p>
+<p class="Element10">
+For the Linux platform, TIdThreadPriority is defined as a numeric enumeration. Each value corresponds to the &quot;niceness&quot; scale, where positive numbers indicate a lower priority.&nbsp;</p>
+<p class="Element10">
+<img src="Win.jpg.webp" border="0" alt="" title=""> <img src="DotNet.png.webp" border="0" alt="" title="">&nbsp;</p>
+<p class="Element10">
+On the Windows and .Net platforms, TIdThreadPriority is defined as a TThreadPriority type. Windows schedules CPU cycles for each thread based on a priority scale; the Priority property adjusts a thread's priority higher or lower on the scale. TIdThreadPriority can contain one of the following values and meanings:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="14%">
+<div class="Element66">
+Value&nbsp;</div></td><td class="Element65" valign="top" width="86%">
+<div class="Element66">
+Meaning&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="14%">
+<div class="Element68">
+<a href="ThreadPriorityValues.html">tpIdle</a>&nbsp;</div></td><td class="Element67" valign="top" width="86%">
+<div class="Element68">
+The thread executes only when the system is idle. Windows won't interrupt other threads to execute a thread with <a href="ThreadPriorityValues.html">tpIdle</a> priority.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="14%">
+<div class="Element68">
+<a href="ThreadPriorityValues.html">tpLowest</a>&nbsp;</div></td><td class="Element67" valign="top" width="86%">
+<div class="Element68">
+The thread's priority is two points below normal.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="14%">
+<div class="Element68">
+<a href="ThreadPriorityValues.html">tpLower</a>&nbsp;</div></td><td class="Element67" valign="top" width="86%">
+<div class="Element68">
+The thread's priority is one point below normal.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="14%">
+<div class="Element68">
+<a href="ThreadPriorityValues.html">tpNormal</a>&nbsp;</div></td><td class="Element67" valign="top" width="86%">
+<div class="Element68">
+The thread has normal priority.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="14%">
+<div class="Element68">
+<a href="ThreadPriorityValues.html">tpHigher</a>&nbsp;</div></td><td class="Element67" valign="top" width="86%">
+<div class="Element68">
+The thread's priority is one point above normal.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="14%">
+<div class="Element68">
+<a href="ThreadPriorityValues.html">tpHighest</a>&nbsp;</div></td><td class="Element67" valign="top" width="86%">
+<div class="Element68">
+The thread's priority is two points above normal.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="14%">
+<div class="Element68">
+<a href="ThreadPriorityValues.html">tpTimeCritical</a>&nbsp;</div></td><td class="Element67" valign="top" width="86%">
+<div class="Element68">
+The thread gets highest priority.&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+Use <a href="SetThreadPriority@TIdNativeThread@TIdThreadPriority@Integer.html">SetThreadPriority</a> to adjust the priority of a thread using the platform-specific API calls required.</p></div>
+</div>
+</div>
+<a name="Notes"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Notes');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgNotes">Notes</a></div>
+<div id="divNotes">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Boosting the thread priority of a CPU intensive operation may adversely affect other threads in the application. Only apply priority boosts to threads that spend most of their time waiting for external events.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="SetThreadPriority@TIdNativeThread@TIdThreadPriority@Integer.html">SetThreadPriority</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdSchedulerOfThread_ThreadPriority.html">TIdSchedulerOfThread.ThreadPriority</a></p></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

@@ -1,0 +1,344 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdAttachment.ContentDisposition Property</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="!!MEMBERTYPE_Properties_TIdAttachment.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!MEMBERTYPE_Properties_TIdAttachment.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdAttachment_ContentTypeName.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdAttachment.ContentDisposition Property</div>
+<div class="Element7">
+<a href="TIdAttachment.html">TIdAttachment Class</a> | <a href="!!MEMBEROVERVIEW_TIdAttachment.html">TIdAttachment Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Description,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Description,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Indicates presentation and storage parameters for the message part.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>property</strong> ContentDisposition: <strong>string</strong>;</pre></div></div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+ContentDisposition is a String property that represents the value for the Internet Message header &quot;Content-Disposition&quot;, as described in the Intenet Standards documents:&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc2183.txt"> RFC 2183 - Communicating Presentation Information in Internet Messages: The Content-Disposition Header Field </a>&nbsp;</p>
+<p class="Element10">
+ContentDisposition indicates presentation information for the message part and can contain values and optional parameters.&nbsp;</p>
+<p class="Element10">
+ContentDisposition can include the following values and associated meanings, as described in the indicated Internet Standards document:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="19%">
+<div class="Element66">
+Value&nbsp;</div></td><td class="Element65" valign="top" width="65%">
+<div class="Element66">
+Description&nbsp;</div></td><td class="Element65" valign="top" width="16%">
+<div class="Element66">
+RFC&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="19%">
+<div class="Element68">
+inline&nbsp;</div></td><td class="Element67" valign="top" width="65%">
+<div class="Element68">
+displayed automatically&nbsp;</div></td><td class="Element67" valign="top" width="16%">
+<div class="Element68">
+RFC 2183&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="19%">
+<div class="Element68">
+attachment&nbsp;</div></td><td class="Element67" valign="top" width="65%">
+<div class="Element68">
+user controlled display&nbsp;</div></td><td class="Element67" valign="top" width="16%">
+<div class="Element68">
+RFC 2183&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="19%">
+<div class="Element68">
+form-data&nbsp;</div></td><td class="Element67" valign="top" width="65%">
+<div class="Element68">
+process as form response&nbsp;</div></td><td class="Element67" valign="top" width="16%">
+<div class="Element68">
+RFC 2388&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="19%">
+<div class="Element68">
+signal&nbsp;</div></td><td class="Element67" valign="top" width="65%">
+<div class="Element68">
+tunneled content is processed silently&nbsp;</div></td><td class="Element67" valign="top" width="16%">
+<div class="Element68">
+RFC 3204&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="19%">
+<div class="Element68">
+alert&nbsp;</div></td><td class="Element67" valign="top" width="65%">
+<div class="Element68">
+body is a ring tone to alert the user&nbsp;</div></td><td class="Element67" valign="top" width="16%">
+<div class="Element68">
+RFC 3261&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="19%">
+<div class="Element68">
+icon&nbsp;</div></td><td class="Element67" valign="top" width="65%">
+<div class="Element68">
+body displayed as an icon to the user&nbsp;</div></td><td class="Element67" valign="top" width="16%">
+<div class="Element68">
+RFC 3261&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="19%">
+<div class="Element68">
+render&nbsp;</div></td><td class="Element67" valign="top" width="65%">
+<div class="Element68">
+body should be displayed to the user&nbsp;</div></td><td class="Element67" valign="top" width="16%">
+<div class="Element68">
+RFC 3261&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="19%">
+<div class="Element68">
+session&nbsp;</div></td><td class="Element67" valign="top" width="65%">
+<div class="Element68">
+body describes a communications session&nbsp;</div></td><td class="Element67" valign="top" width="16%">
+<div class="Element68">
+RFC 3261&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="19%">
+<div class="Element68">
+signed-receipt-protocol&nbsp;</div></td><td class="Element67" valign="top" width="65%">
+<div class="Element68">
+requested signature format for receipt&nbsp;</div></td><td class="Element67" valign="top" width="16%">
+<div class="Element68">
+RFC 3335&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="19%">
+<div class="Element68">
+signed-receipt-micalg&nbsp;</div></td><td class="Element67" valign="top" width="65%">
+<div class="Element68">
+requested signature algorithm for receipt&nbsp;</div></td><td class="Element67" valign="top" width="16%">
+<div class="Element68">
+RFC 3335&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+The values &quot;inline&quot; and &quot;attachment&quot; are the most commonly used ContentDisposition values for attachements.&nbsp;</p>
+<p class="Element10">
+&quot;inline&quot; indicates the message part should be display immediately, and in the order in which it occurs.&nbsp;</p>
+<p class="Element10">
+&quot;attachment&quot; indicates that the message part is separate from the main body of the message, and suggests a file where the message part may be stored.&nbsp;</p>
+<p class="Element10">
+ContentDisposition may contain optional parameters in &quot;attribute=value&quot; form, that includes the following parameters names and associated meanings:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="19%">
+<div class="Element66">
+Parameter&nbsp;</div></td><td class="Element65" valign="top" width="65%">
+<div class="Element66">
+Meaning&nbsp;</div></td><td class="Element65" valign="top" width="16%">
+<div class="Element66">
+RFC&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="19%">
+<div class="Element68">
+filename&nbsp;</div></td><td class="Element67" valign="top" width="65%">
+<div class="Element68">
+name to be used when creating file&nbsp;</div></td><td class="Element67" valign="top" width="16%">
+<div class="Element68">
+RFC 2183&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="19%">
+<div class="Element68">
+creation-date&nbsp;</div></td><td class="Element67" valign="top" width="65%">
+<div class="Element68">
+date when content was created&nbsp;</div></td><td class="Element67" valign="top" width="16%">
+<div class="Element68">
+RFC 2183&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="19%">
+<div class="Element68">
+modification-date&nbsp;</div></td><td class="Element67" valign="top" width="65%">
+<div class="Element68">
+date when content was last modified&nbsp;</div></td><td class="Element67" valign="top" width="16%">
+<div class="Element68">
+RFC 2183&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="19%">
+<div class="Element68">
+read-date&nbsp;</div></td><td class="Element67" valign="top" width="65%">
+<div class="Element68">
+date when content was last read&nbsp;</div></td><td class="Element67" valign="top" width="16%">
+<div class="Element68">
+RFC 2183&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="19%">
+<div class="Element68">
+size&nbsp;</div></td><td class="Element67" valign="top" width="65%">
+<div class="Element68">
+approximate size of content in octets&nbsp;</div></td><td class="Element67" valign="top" width="16%">
+<div class="Element68">
+RFC 2183&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="19%">
+<div class="Element68">
+name&nbsp;</div></td><td class="Element67" valign="top" width="65%">
+<div class="Element68">
+original field name in form&nbsp;</div></td><td class="Element67" valign="top" width="16%">
+<div class="Element68">
+RFC 2388&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="19%">
+<div class="Element68">
+voice&nbsp;</div></td><td class="Element67" valign="top" width="65%">
+<div class="Element68">
+type or use of audio content&nbsp;</div></td><td class="Element67" valign="top" width="16%">
+<div class="Element68">
+RFC 2421&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="19%">
+<div class="Element68">
+handling&nbsp;</div></td><td class="Element67" valign="top" width="65%">
+<div class="Element68">
+wheter or not processing is required&nbsp;</div></td><td class="Element67" valign="top" width="16%">
+<div class="Element68">
+RFC 3204&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+Some content disposition parameters have specific values which must be used, as described in the following:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="22%">
+<div class="Element66">
+Parameter&nbsp;</div></td><td class="Element65" valign="top" width="52%">
+<div class="Element66">
+Value&nbsp;</div></td><td class="Element65" valign="top" width="26%">
+<div class="Element66">
+RFC&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+voice&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+Voice-Message&nbsp;</div></td><td class="Element67" valign="top" width="26%">
+<div class="Element68">
+RFC 2421&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+voice&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+Voice-Message-Notification&nbsp;</div></td><td class="Element67" valign="top" width="26%">
+<div class="Element68">
+RFC 2421&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+voice&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+Originator-Spoken-Name&nbsp;</div></td><td class="Element67" valign="top" width="26%">
+<div class="Element68">
+RFC 2421&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+voice&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+Recipient-Spoken-Name&nbsp;</div></td><td class="Element67" valign="top" width="26%">
+<div class="Element68">
+RFC 2421&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+voice&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+Spoken-Subject&nbsp;</div></td><td class="Element67" valign="top" width="26%">
+<div class="Element68">
+RFC 2421&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+handling&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+required&nbsp;</div></td><td class="Element67" valign="top" width="26%">
+<div class="Element68">
+RFC 3204&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+handling&nbsp;</div></td><td class="Element67" valign="top" width="52%">
+<div class="Element68">
+optional&nbsp;</div></td><td class="Element67" valign="top" width="26%">
+<div class="Element68">
+RFC 3204&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+When ContentDisposition contains &quot;attachment&quot;, the <a href="TIdAttachment_FileName.html">FileName</a> property reflects the file where the message part is stored. Other parameters names and values are left in the ContentDisposition property.&nbsp;</p>
+<p class="Element10">
+For more detailed information about ContentDisposition values, please refer to the following:&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc.txt"> RFC 2183 - Communicating Presentation Information in Internet Messages: The Content - Disposition Header Field </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc.txt"> RFC 2388 - Returning Values from Forms: multipart/form-data </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc.txt"> RFC 2421 - Voice Profile for Internet Mail (version 2) </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc.txt"> RFC 3204 - MIME media types for ISUP and QSIG Objects </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc.txt"> RFC 3261 - SIP: Session Initiation Protocol </a>&nbsp;</p>
+<p class="Element10">
+<a href="http://www.rfc-editor.org/rfc/rfc.txt"> RFC 3335 - MIME-based Secure Peer-to-Peer Business Data Interchange over the Internet </a>&nbsp;</p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdAttachment.html">TIdAttachment Class</a>, <a href="!!MEMBEROVERVIEW_TIdAttachment.html">TIdAttachment Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

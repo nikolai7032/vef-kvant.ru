@@ -1,0 +1,252 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdSocketHandle.SetSockOpt Method</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdSocketHandle_SetPeer@string@TIdPort@TIdIPVersion.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!MEMBERTYPE_Methods_TIdSocketHandle.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdSocketHandle_UpdateBindingLocal.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdSocketHandle.SetSockOpt Method</div>
+<div class="Element7">
+<a href="TIdSocketHandle.html">TIdSocketHandle Class</a> | <a href="!!MEMBEROVERVIEW_TIdSocketHandle.html">TIdSocketHandle Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Description,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Description,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Sets socket options for the socket handle in the connection.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>procedure</strong> SetSockOpt(
+    ALevel: TIdSocketOptionLevel; 
+    AOptName: TIdSocketOption; 
+    AOptVal: Integer
+);</pre></div></div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+Level&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Option level <a href="Id_SOL_SOCKET.html">Id_SOL_SOCKET</a>, <a href="Id_IPPROTO_TCP.html">Id_IPPROTO_TCP</a>, or <a href="Id_IPPROTO_IP.html">Id_IPPROTO_IP</a>.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+OptName&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Socket option to <a href="TIdSocketHandle_Receive@TIdBytes.html">receive</a> the option value.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+OptVal&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Value for the requested option.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+SetSockOpt is a procedure used to set socket options for the socket handle in the connection.&nbsp;</p>
+<p class="Element10">
+SetSockOpt calls the SetSocketOption API in <a href="GStack.html">GStack</a> using the <a href="TIdSocketHandle_Handle.html">Handle</a> for the connection, ALevel, AOptName, and AOptVal as arguments.&nbsp;</p>
+<p class="Element10">
+Options can control socket operations such as receiving Out-Of-Band data, broadcasting datagram packets, and much more.&nbsp;</p>
+<p class="Element10">
+There are two types of socket options: Boolean and Data. Boolean options enable or disable a specific feature. Use a zero value in OptVal to disable a feature, and a non-zero value in OptVal to enable the feature.&nbsp;</p>
+<p class="Element10">
+Data options require the address used to store the value or structure in OptVal.&nbsp;</p>
+<p class="Element10">
+OptNames use the constant values that include:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="23%">
+<div class="Element66">
+Option Name&nbsp;</div></td><td class="Element65" valign="top" width="10%">
+<div class="Element66">
+Type&nbsp;</div></td><td class="Element65" valign="top" width="67%">
+<div class="Element66">
+Usage&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="Id_SO_BROADCAST.html">Id_SO_BROADCAST</a>&nbsp;</div></td><td class="Element67" valign="top" width="10%">
+<div class="Element68">
+Boolean&nbsp;</div></td><td class="Element67" valign="top" width="67%">
+<div class="Element68">
+Allow transmission of broadcast messages on the socket.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="Id_SO_DEBUG.html">Id_SO_DEBUG</a>&nbsp;</div></td><td class="Element67" valign="top" width="10%">
+<div class="Element68">
+Boolean&nbsp;</div></td><td class="Element67" valign="top" width="67%">
+<div class="Element68">
+Record debugging information.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+Id_SO_DONTLINGER&nbsp;</div></td><td class="Element67" valign="top" width="10%">
+<div class="Element68">
+Boolean&nbsp;</div></td><td class="Element67" valign="top" width="67%">
+<div class="Element68">
+Don't block <a href="TIdSocketHandle_CloseSocket.html">CloseSocket</a> for unsent data.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="Id_SO_DONTROUTE.html">Id_SO_DONTROUTE</a>&nbsp;</div></td><td class="Element67" valign="top" width="10%">
+<div class="Element68">
+Boolean&nbsp;</div></td><td class="Element67" valign="top" width="67%">
+<div class="Element68">
+Don't route dsata, <a href="TIdSocketHandle_Send@TIdBytes@Integer@Integer.html">send</a> it directly to the interface.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="Id_SO_KEEPALIVE.html">Id_SO_KEEPALIVE</a>&nbsp;</div></td><td class="Element67" valign="top" width="10%">
+<div class="Element68">
+Boolean&nbsp;</div></td><td class="Element67" valign="top" width="67%">
+<div class="Element68">
+<a href="TIdSocketHandle_Send@TIdBytes@Integer@Integer.html">Send</a> keepalive packets.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="Id_SO_LINGER.html">Id_SO_LINGER</a>&nbsp;</div></td><td class="Element67" valign="top" width="10%">
+<div class="Element68">
+Data&nbsp;</div></td><td class="Element67" valign="top" width="67%">
+<div class="Element68">
+Linger on close if unsent data is present.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="Id_SO_OOBINLINE.html">Id_SO_OOBINLINE</a>&nbsp;</div></td><td class="Element67" valign="top" width="10%">
+<div class="Element68">
+Boolean&nbsp;</div></td><td class="Element67" valign="top" width="67%">
+<div class="Element68">
+<a href="TIdSocketHandle_Receive@TIdBytes.html">Receive</a> out-of-band data in the normal data stream.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="Id_SO_RCVBUF.html">Id_SO_RCVBUF</a>&nbsp;</div></td><td class="Element67" valign="top" width="10%">
+<div class="Element68">
+Data&nbsp;</div></td><td class="Element67" valign="top" width="67%">
+<div class="Element68">
+Integer buffer size for receives.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="Id_SO_REUSEADDR.html">Id_SO_REUSEADDR</a>&nbsp;</div></td><td class="Element67" valign="top" width="10%">
+<div class="Element68">
+Boolean&nbsp;</div></td><td class="Element67" valign="top" width="67%">
+<div class="Element68">
+Allow the socket to be bound to an address which is already in use.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="Id_SO_SNDBUF.html">Id_SO_SNDBUF</a>&nbsp;</div></td><td class="Element67" valign="top" width="10%">
+<div class="Element68">
+Data&nbsp;</div></td><td class="Element67" valign="top" width="67%">
+<div class="Element68">
+Integer buffer size for sends.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="Id_SO_RCVTIMEO.html">Id_SO_RCVTIMEO</a>&nbsp;</div></td><td class="Element67" valign="top" width="10%">
+<div class="Element68">
+Data&nbsp;</div></td><td class="Element67" valign="top" width="67%">
+<div class="Element68">
+Integer <a href="TIdSocketHandle_Receive@TIdBytes.html">Receive</a> timeout.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="Id_SO_SNDTIMEO.html">Id_SO_SNDTIMEO</a>&nbsp;</div></td><td class="Element67" valign="top" width="10%">
+<div class="Element68">
+Data&nbsp;</div></td><td class="Element67" valign="top" width="67%">
+<div class="Element68">
+Integer <a href="TIdSocketHandle_Send@TIdBytes@Integer@Integer.html">Send</a> timeout.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+Id_IP_TTL&nbsp;</div></td><td class="Element67" valign="top" width="10%">
+<div class="Element68">
+Data&nbsp;</div></td><td class="Element67" valign="top" width="67%">
+<div class="Element68">
+Integer Time-To-Live for <a href="TIdSocketHandle_IP.html">IP</a> header fields.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="23%">
+<div class="Element68">
+<a href="Id_TCP_NODELAY.html">Id_TCP_NODELAY</a>&nbsp;</div></td><td class="Element67" valign="top" width="10%">
+<div class="Element68">
+Boolean&nbsp;</div></td><td class="Element67" valign="top" width="67%">
+<div class="Element68">
+Disables Nagle algorithm for <a href="TIdSocketHandle_Send@TIdBytes@Integer@Integer.html">send</a> coalescing.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdSocketHandle.html">TIdSocketHandle Class</a>, <a href="!!MEMBEROVERVIEW_TIdSocketHandle.html">TIdSocketHandle Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

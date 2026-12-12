@@ -1,0 +1,150 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdFTP.DirectoryListing Property</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdFTP_DataPortProtection.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!MEMBERTYPE_Properties_TIdFTP.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdFTP_DirFormat.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdFTP.DirectoryListing Property</div>
+<div class="Element7">
+<a href="TIdFTP.html">TIdFTP Class</a> | <a href="!!MEMBEROVERVIEW_TIdFTP.html">TIdFTP Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Container for a structured file and directory listing.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>property</strong> DirectoryListing: TIdFTPListItems;</pre></div></div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+DirectoryListing is a read-only <a href="TIdFTPListItems.html">TIdFTPListItems</a> property that implements a container for <a href="TIdFTPListItem.html">TIdFTPListItem</a> instances created from the result values for the <a href="TIdFTP_List.html">List</a> or <a href="TIdFTP_Status@TIdStrings.html">Status</a> methods.&nbsp;</p>
+<p class="Element10">
+DirectoryListing provides a structured means of accessing data about files and directories returned from the FTP LIST, <a href="NLST.html">NLST</a>, <a href="MLST.html">MLST</a>, MLSD, or STAT commands.&nbsp;</p>
+<p class="Element10">
+Items stored in the DirectoryListing container are always cleared prior to adding the values returned by the <a href="TIdFTP_List.html">List</a> or <a href="TIdFTP_Status@TIdStrings.html">Status</a> methods, or following use of the <a href="TIdFTP_ReInitialize@Cardinal.html">Reinitialize</a> method.&nbsp;</p>
+<p class="Element10">
+Accessing values in the DirectoryListing property causes the DirectoryListing property to be initialized (if it has not previously been assigned), and triggers the <a href="TIdFTP_OnCreateFTPList.html">OnCreateFTPList</a> event handler to indicate the condition.&nbsp;</p>
+<p class="Element10">
+In addition, accessing values the DirectoryListing property causes the textual directory listing to be parsed into its corresponding structured form.&nbsp;</p>
+<p class="Element10">
+Traditionally, the FTP protocol did not specify a standardized format for file and directory listings in FTP server implementations. This was done to isolate file system dependencies on the FTP server, and probably contributed to the wide-spread acceptance and implementation of the FTP protocol. But this approach also creates problems when we wish to use automated programs for processing files and directories using the FTP protocol.&nbsp;</p>
+<p class="Element10">
+In recent years, enhancements have been proposed for the FTP protocol that allow for consistent yet extensible approach to directory and file listing formats. This has been implemented using the FTP FEAT command, and its corresponding <a href="MLST.html">MLST</a> and MLSD features.&nbsp;</p>
+<p class="Element10">
+The Indy library includes support for the <a href="MLST.html">MLST</a> and MLSD features, but also provides additional support for the defacto standard directory listing formats.&nbsp;</p>
+<p class="Element10">
+Additional parsers are available that recognize the defacto directory listing formats used in approximately 30 different platforms and operating systems. To include additional parsers for listing formats, the unit containing the parser must be added to the project containing the FTP client. Each parser is automatically registered in the initialization section for the unit. Include the <a href="IdAllFTPListParsers_pas.html">IdAllFTPListParsers.pas</a> unit in your application to force all known FTP directory listing parsers to be included and registered.&nbsp;</p>
+<p class="Element10">
+Accessing values stored in DirectoryListing also causes the textual values in <a href="TIdFTP_ListResult.html">ListResult</a> to be parsed using the capabilities of the registered parsers for the FTP client. By default, the <a href="NLST.html">NLST</a> and <a href="MLST.html">MLST</a> directory listing formats are registered for <a href="TIdFTP.html">TIdFTP</a>.&nbsp;</p>
+<p class="Element10">
+Use <a href="TIdFTP_ExtListDir@TIdStrings@string.html">ExtListDir</a> and <a href="TIdFTP_ExtListItem@TIdFTPListItems@String.html">ExtListItem</a> to access directory or file listings specifically generated using the FTP <a href="MLST.html">MLST</a> or MLSD commands.&nbsp;</p>
+<p class="Element10">
+Use <a href="TIdFTP_ListParserClass.html">ListParserClass</a> to access the class reference used to parse the directory format based on values updated in the <a href="CheckListParseCapa@TIdStrings@TIdFTPListItems@String@TIdFTPListParseClass@String@Boolean.html">CheckListParseCapa</a> function.&nbsp;</p>
+<p class="Element10">
+Use <a href="TIdFTP_DirFormat.html">DirFormat</a> to access the identifier for the listing format detected while parsing the directory or file listing.&nbsp;</p>
+<p class="Element10">
+DirectoryListing can also be used in application code to populate GUI controls, like TTreeView or TListView, that display the results of an FTP directory operation.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdFTPListItems.html">TIdFTPListItems</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTPListItem.html">TIdFTPListItem</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTP_List.html">List</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTP_Status@TIdStrings.html">Status</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTP_ReInitialize@Cardinal.html">Reinitialize</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTP_OnCreateFTPList.html">OnCreateFTPList</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTP_ListResult.html">ListResult</a>&nbsp;</p>
+<p class="Element10">
+ <a href="CheckListParseCapa@TIdStrings@TIdFTPListItems@String@TIdFTPListParseClass@String@Boolean.html">CheckListParseCapa</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTP_ExtListDir@TIdStrings@string.html">ExtListDir</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTP_ExtListItem@TIdFTPListItems@String.html">ExtListItem</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdFTP_DirFormat.html">DirFormat</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdFTP.html">TIdFTP Class</a>, <a href="!!MEMBEROVERVIEW_TIdFTP.html">TIdFTP Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

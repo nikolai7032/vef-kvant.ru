@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты — Vef-Kvant</title>
+  <meta name="description" content="Контакты Vef-Kvant по поставкам, модернизации и обслуживанию АТС «Квант».">
+
+  <meta name="color-scheme" content="light dark">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231D2735'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23E39B2D'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ---------- Цветовые токены: светлая тема ---------- */
+    :root {
+      --bg: #ECEFF3;          /* холодный светло-серый, как окраска стоек */
+      --surface: #FFFFFF;
+      --ink: #17212E;         /* основной текст */
+      --ink-soft: #4A5668;    /* второстепенный текст */
+      --line: #CBD2DC;        /* линии и рамки */
+      --signal: #2B5BC8;      /* фирменный синий */
+      --led: #E39B2D;         /* янтарный индикатор порта */
+      --led-off: #D5DAE2;
+      --panel: #1D2735;       /* лицевая панель стойки */
+      --panel-ink: #AAB6C6;
+      --ru-white: #F4F5F7;    /* сдержанный триколор */
+      --ru-blue: #2B5BC8;
+      --ru-red: #C2413A;
+      --font-head: "Unbounded", "Arial Black", system-ui, sans-serif;
+      --font-body: "IBM Plex Sans", "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    /* ---------- Тёмная тема ---------- */
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121922;
+        --surface: #1A2330;
+        --ink: #E6EBF2;
+        --ink-soft: #A3AFBF;
+        --line: #2C3848;
+        --signal: #6E95EE;
+        --led: #F0AE45;
+        --led-off: #2A3442;
+        --panel: #0D131B;
+        --panel-ink: #7E8B9D;
+        --ru-white: #DDE2E8;
+        --ru-blue: #5B83E0;
+        --ru-red: #D0564F;
+      }
+    }
+
+    /* ---------- База ---------- */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 1.0625rem;
+      line-height: 1.6;
+    }
+    a { color: var(--signal); }
+    a:focus-visible { outline: 3px solid var(--led); outline-offset: 3px; border-radius: 2px; }
+    .wrap { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+
+    /* ---------- Шапка с логотипом ---------- */
+    .top { padding-block: 1.75rem; }
+    .logo {
+      display: inline-flex; align-items: center; gap: .7rem;
+      font-family: var(--font-head); font-weight: 700; font-size: 1.15rem;
+      color: var(--ink); text-decoration: none; letter-spacing: .01em;
+    }
+    /* Значок: «порт» с горящим индикатором */
+    .logo-mark {
+      width: 2.1rem; height: 2.1rem; border-radius: 6px;
+      background: var(--panel); display: grid; place-items: center;
+    }
+    .logo-mark::after {
+      content: ""; width: .6rem; height: .6rem; border-radius: 50%;
+      background: var(--led); box-shadow: 0 0 10px var(--led);
+    }
+
+    /* ---------- Первый экран ---------- */
+    .hero {
+      display: grid; gap: 3rem; align-items: center;
+      grid-template-columns: 1.1fr .9fr;
+      padding-block: 2.5rem 4.5rem;
+    }
+    .hero h1 {
+      font-family: var(--font-head); font-weight: 700;
+      font-size: clamp(2.6rem, 7vw, 5.2rem);
+      line-height: 1.02; letter-spacing: -.02em;
+      margin: 0 0 1.25rem;
+    }
+    .hero .sub {
+      font-family: var(--font-head); font-weight: 500;
+      font-size: clamp(1.05rem, 2vw, 1.35rem);
+      color: var(--ink-soft); margin: 0 0 1.5rem;
+    }
+    .hero p.lead { max-width: 34em; margin: 0 0 1.75rem; }
+    /* Тонкая полоса триколора — единственный «российский» акцент */
+    .tricolor { display: flex; width: 4.5rem; height: 4px; margin-bottom: 1.75rem; }
+    .tricolor span { flex: 1; }
+    .tricolor span:nth-child(1) { background: var(--ru-white); outline: 1px solid var(--line); }
+    .tricolor span:nth-child(2) { background: var(--ru-blue); }
+    .tricolor span:nth-child(3) { background: var(--ru-red); }
+
+    .btn {
+      display: inline-block; padding: .85rem 1.4rem;
+      background: var(--signal); color: light-dark(#fff, var(--vef-ink, #e6ebf2)); text-decoration: none;
+      font-weight: 600; border-radius: 6px;
+    }
+    .btn:hover { filter: brightness(1.08); }
+
+    /* ---------- Главный визуальный элемент: панель станции ---------- */
+    .rack {
+      background: var(--panel); border-radius: 10px;
+      padding: 1.4rem 1.4rem 1.1rem;
+      box-shadow: 0 24px 50px -28px rgba(10, 20, 35, .55);
+    }
+    .rack-head {
+      display: flex; justify-content: space-between; align-items: baseline;
+      color: var(--panel-ink); font-size: .85rem; margin-bottom: 1rem;
+    }
+    .rack-head strong { color: light-dark(#E6EBF2, var(--vef-ink, #e6ebf2)); font-weight: 500; }
+    .ports {
+      display: grid; grid-template-columns: repeat(12, 1fr); gap: .5rem;
+    }
+    .port {
+      aspect-ratio: 1; border-radius: 3px;
+      background: var(--led-off);
+      transition: background-color .5s ease, box-shadow .5s ease;
+    }
+    @media (prefers-color-scheme: light) { .port { background: light-dark(#2E3A4B, var(--vef-surface, #1a2330)); } }
+    .port.on { background: var(--led); box-shadow: 0 0 8px var(--led); }
+    .rack-foot {
+      margin-top: 1rem; padding-top: .8rem; border-top: 1px solid rgba(255,255,255,.08);
+      color: var(--panel-ink); font-size: .85rem;
+    }
+
+    /* ---------- Чем мы занимаемся ---------- */
+    .about { padding-block: 4rem; border-top: 1px solid var(--line); }
+    .about h2, .contact h2 {
+      font-family: var(--font-head); font-weight: 500;
+      font-size: clamp(1.5rem, 3vw, 2.1rem); line-height: 1.2;
+      margin: 0 0 .75rem;
+    }
+    .about .intro { color: var(--ink-soft); max-width: 40em; margin: 0 0 2.5rem; }
+    .services { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 3rem; }
+    .services li { padding: 1.4rem 0; border-top: 1px solid var(--line); }
+    .services h3 { font-size: 1.1rem; font-weight: 600; margin: 0 0 .35rem; }
+    .services p { margin: 0; color: var(--ink-soft); max-width: 34em; }
+    .fact { margin: 2.5rem 0 0; font-size: 1.05rem; max-width: 40em; }
+    .fact b { font-family: var(--font-head); font-weight: 500; color: var(--signal); }
+
+    /* ---------- Контакты ---------- */
+    .contact { padding-block: 4rem; }
+    .contact-box {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+      padding: clamp(1.5rem, 4vw, 2.75rem);
+      display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 3rem;
+    }
+    .contact dl { margin: 0; }
+    .contact dt { color: var(--ink-soft); font-size: .9rem; margin-bottom: .2rem; }
+    .contact dd { margin: 0 0 1.25rem; font-size: 1.15rem; font-weight: 500; }
+    .contact dd:last-child { margin-bottom: 0; }
+
+    /* ---------- Подвал ---------- */
+    footer { padding-block: 2rem 2.5rem; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: .9rem; }
+
+    /* ---------- Адаптив ---------- */
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; gap: 2.5rem; padding-bottom: 3rem; }
+      .services { grid-template-columns: 1fr; }
+      .contact-box { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 420px) {
+      .ports { grid-template-columns: repeat(8, 1fr); }
+      .port:nth-child(n+41) { display: none; } /* 5 рядов по 8 на узком экране */
+    }
+
+    /* Уважаем настройку «уменьшить движение» */
+    @media (prefers-reduced-motion: reduce) {
+      .port { transition: none; }
+    }
+  </style>
+<link rel="stylesheet" href="vef-theme.css">
+<script src="vef-theme.js" defer></script>
+</head>
+<body>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="logo" href="index.html" aria-label="Vef-Kvant, на главную">
+        <span class="logo-mark" aria-hidden="true"></span>
+        Vef-Kvant
+      </a>
+    </div>
+  </header>
+
+  <main>
+    
+    <section class="wrap hero">
+      <div>
+        <h1>Контакты</h1>
+        <p class="sub">АТС «Квант» — поставки, модернизация и сервис</p>
+        <div class="tricolor" aria-hidden="true"><span></span><span></span><span></span></div>
+        <p class="lead">
+          Наши услуги и производство окончательно перенесены в Россию.
+          Мы продолжаем работать с Заказчиками.
+          Если вам нужна станция, модернизация или сервис — пишите, ответим.
+        </p>
+        <a class="btn" href="mailto:supportkvant@gmail.com">Написать нам</a>
+      </div>
+
+      <div class="rack" role="img" aria-label="Иллюстрация: панель телефонной станции, порты включаются один за другим">
+        <div class="rack-head">
+          <strong>Квант-Е</strong>
+          <span id="rack-status">Панель станции</span>
+        </div>
+        <div class="ports" id="ports"></div>
+        <div class="rack-foot">АТС «Квант»</div>
+      </div>
+    </section>
+
+    <section class="wrap about" aria-labelledby="about-title">
+      <h2 id="about-title">АТС «Квант» всех поколений</h2>
+      <p class="intro">
+        Монтируем, налаживаем, обслуживаем и модернизируем телефонные станции и сети связи:
+        Квант-Е, Квант-КЭ, Квант-СИС, Квант-Евро.
+      </p>
+
+      <ul class="services">
+        <li>
+          <h3>Цифровые станции Квант-Е</h3>
+          <p>Электронные АТС с программным управлением ёмкостью от 16 до 384 номеров и модули на 1536 номеров. Подходят для сельских, городских, междугородных и ведомственных сетей.</p>
+        </li>
+        <li>
+          <h3>Модернизация действующих АТС</h3>
+          <p>Обновляем Квант-КЭ и Квант-СИС: заменяем управляющее устройство, переводим соединительные линии на цифровые потоки E1, добавляем тональный набор и Caller-ID.</p>
+        </li>
+        
+        <li>
+          <h3>Сервис и поддержка</h3>
+          <p>Гарантийное и послегарантийное обслуживание, ремонт, техническое обучение персонала, конструкторская документация и помощь в организации производства.</p>
+        </li>
+      </ul>
+
+      <p class="fact">
+        За плечами нашей команды <b>более 30 лет</b> работы со станциями «Квант»,
+        а суммарная ёмкость введённых в России АТС «Квант-Е» превышает <b>1 миллион портов</b>.
+      </p>
+    </section>
+
+    <section class="wrap contact" aria-labelledby="contact-title">
+      <div class="contact-box">
+        <div>
+          <h2 id="contact-title">Как с нами связаться</h2>
+          <p style="color: var(--ink-soft); margin: 0;">Отвечаем на вопросы по поставкам, модернизации и обслуживанию станций.</p>
+        </div>
+        <dl>
+          <dt>E-mail</dt>
+          <dd><a href="mailto:supportkvant@gmail.com">supportkvant@gmail.com</a></dd>
+          <dt>Адрес производства</dt>
+          <dd>г. Шахты, ХБК, ул. Ворошилова, 2</dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© Vef-Kvant, 2026</div>
+  </footer>
+
+  <script>
+    /* Панель портов: создаём ячейки и зажигаем их по одной.
+       Когда все горят — пауза и новый цикл. */
+    (function () {
+      var grid = document.getElementById('ports');
+      var TOTAL = 48;
+      var ports = [];
+      for (var i = 0; i < TOTAL; i++) {
+        var p = document.createElement('span');
+        p.className = 'port';
+        grid.appendChild(p);
+        ports.push(p);
+      }
+
+      // При «уменьшить движение» — статичная картинка: часть портов уже горит
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduce) {
+        ports.forEach(function (p, idx) { if (idx < 30) p.classList.add('on'); });
+        return;
+      }
+
+      // Случайный порядок включения выглядит живее, чем по строкам
+      var order = ports.map(function (_, idx) { return idx; })
+                       .sort(function () { return Math.random() - 0.5; });
+      var step = 0;
+
+      function tick() {
+        if (step < order.length) {
+          ports[order[step]].classList.add('on');
+          step++;
+          setTimeout(tick, 140);
+        } else {
+          // Все порты включены: держим паузу и запускаем цикл заново
+          setTimeout(function () {
+            ports.forEach(function (p) { p.classList.remove('on'); });
+            step = 0;
+            setTimeout(tick, 800);
+          }, 2600);
+        }
+      }
+      setTimeout(tick, 600);
+    })();
+  </script>
+</body>
+</html>

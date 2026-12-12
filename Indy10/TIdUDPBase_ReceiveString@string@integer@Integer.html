@@ -1,0 +1,155 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdUDPBase.ReceiveString Method (string, integer, Integer)</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdUDPBase_ReceiveString@Integer.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!OVERLOADED_ReceiveString_TIdUDPBase.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdUDPBase_Send@string@Integer@string.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdUDPBase.ReceiveString Method (string, integer, Integer)</div>
+<div class="Element7">
+<a href="TIdUDPBase.html">TIdUDPBase Class</a> | <a href="!!MEMBEROVERVIEW_TIdUDPBase.html">TIdUDPBase Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Reads a datagram from a remote computer.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>function</strong> ReceiveString(
+    <strong>var</strong> VPeerIP: <strong>string</strong>; 
+    <strong>var</strong> VPeerPort: integer; 
+    <strong>const</strong> AMSec: Integer = IdTimeoutDefault
+): <strong>string</strong>; <strong>overload</strong>;</pre></div></div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+VPeerIP&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Address of the remote computer.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+VPeerPort&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Port number of the remote computer.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AMSec&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Timeout value for the read operation. Default value is <a href="IdTimeoutDefault.html">IdTimeoutDefault</a>. Return Value:<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+String&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Data received from the remote computer.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+ReceiveString is an overloaded String function used to receive data from a remote computer system.&nbsp;</p>
+<p class="Element10">
+VPeerIP is updated in ReceiveString to reflect the IP address on the remote computer where the data originated.&nbsp;</p>
+<p class="Element10">
+VPeerPort is updated in ReceiveString to reflect the port number on the remote computer where the data originated.&nbsp;</p>
+<p class="Element10">
+AMSec indicates the number of milliseconds to delay while waiting for the socket handle in <a href="TIdUDPBase_Binding.html">Binding</a> to become Readable. The default value for AMSec is <a href="IdTimeoutDefault.html">IdTimeoutDefault</a>, and indicates that the value in ReceiveTimeOut will be used as the timeout value. Otherwise the numeric value in AMSec is used.&nbsp;</p>
+<p class="Element10">
+ReceiveString allocates a buffer for the read operation that contains the number of bytes indicated in <a href="TIdUDPBase_BufferSize.html">BufferSize</a>. ReceiveString calls <a href="TIdUDPBase_ReceiveBuffer@TIdBytes@Integer.html">ReceiveBuffer</a> to read the datagram into the buffer, and to update the values in VIP and VPort.&nbsp;</p>
+<p class="Element10">
+The return value for the method is the string contents of the buffer from <a href="TIdUDPBase_ReceiveBuffer@TIdBytes@Integer.html">ReceiveBuffer</a>.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdUDPBase_Binding.html">TIdUDPBase.Binding</a> <a href="TIdUDPBase_ReceiveTimeout.html">TIdUDPBase.ReceiveTimeout</a> <a href="TIdUDPBase_BufferSize.html">TIdUDPBase.BufferSize</a> <a href="TIdUDPBase_ReceiveBuffer@TIdBytes@Integer.html">TIdUDPBase.ReceiveBuffer</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdUDPBase.html">TIdUDPBase Class</a>, <a href="!!MEMBEROVERVIEW_TIdUDPBase.html">TIdUDPBase Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

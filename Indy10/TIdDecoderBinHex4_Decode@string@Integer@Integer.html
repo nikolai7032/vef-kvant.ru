@@ -1,0 +1,231 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdDecoderBinHex4.Decode Method</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="!!MEMBERTYPE_Methods_TIdDecoderBinHex4.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!MEMBERTYPE_Methods_TIdDecoderBinHex4.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdDecoderMIME.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdDecoderBinHex4.Decode Method</div>
+<div class="Element7">
+<a href="TIdDecoderBinHex4.html">TIdDecoderBinHex4 Class</a> | <a href="!!MEMBEROVERVIEW_TIdDecoderBinHex4.html">TIdDecoderBinHex4 Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Decodes BinHex 4.0-encoded data.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>procedure</strong> Decode(
+    <strong>const</strong> AIn: <strong>string</strong>; 
+    <strong>const</strong> AStartPos: Integer = 1; 
+    <strong>const</strong> ABytes: Integer = -1
+); <strong>override</strong>;</pre></div></div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AIn&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Encoded data for the operation.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AStartPos&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Starting position in the encoded data.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+ABytes&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Number of bytes to be decoded.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Decode is an overridden method in <a href="TIdDecoderBinHex4.html">TIdDecoderBinHex4</a>. Decode performs decoding for the BinHex data in AIn starting at the position indicated in AStartPos and continuing for the number of bytes indicated in ABytes.&nbsp;</p>
+<p class="Element10">
+The value in AStartPos starts at 1 (one).&nbsp;</p>
+<p class="Element10">
+ABytes can contain any value from 1 to the length of the input data in AIn. -1 indicates that all values in AIn will be decoded.&nbsp;</p>
+<p class="Element10">
+Decode examines the values in AIn to determine when the Colon delimiter (ASCII decimal 58) is encountered at the start or end of the BinHex 4.0-encoded data. Decode raises the <a href="EIdMissingColon.html">EIdMissingColon</a> exception when the Colon delimiter characters are not found in the BinHex-encoded data.&nbsp;</p>
+<p class="Element10">
+After values in AIn have been decoded, Decode checks for run-length encoding in the decoded content by looking for the RLE marker (ASCII Decimal 144 Hex 90). Run-length encoded values are restored to their non-RLE-encoded values.&nbsp;</p>
+<p class="Element10">
+Decode removes the BinHex header included at the beginning of the content, including the following data types:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="22%">
+<div class="Element66">
+Data Type&nbsp;</div></td><td class="Element65" valign="top" width="78%">
+<div class="Element66">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+Byte&nbsp;</div></td><td class="Element67" valign="top" width="78%">
+<div class="Element68">
+Length of the FileName (1..63)&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+Bytes&nbsp;</div></td><td class="Element67" valign="top" width="78%">
+<div class="Element68">
+FileName bytes (up to &quot;Length&quot; bytes)&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+Byte&nbsp;</div></td><td class="Element67" valign="top" width="78%">
+<div class="Element68">
+<a href="TIdBaseComponent_Version.html">Version</a>&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+Long&nbsp;</div></td><td class="Element67" valign="top" width="78%">
+<div class="Element68">
+Type&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+Long&nbsp;</div></td><td class="Element67" valign="top" width="78%">
+<div class="Element68">
+Creator&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+Word&nbsp;</div></td><td class="Element67" valign="top" width="78%">
+<div class="Element68">
+Flags (And $F800)&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+Long&nbsp;</div></td><td class="Element67" valign="top" width="78%">
+<div class="Element68">
+Length of Data Fork&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+Long&nbsp;</div></td><td class="Element67" valign="top" width="78%">
+<div class="Element68">
+Length of Resource Fork&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+Word&nbsp;</div></td><td class="Element67" valign="top" width="78%">
+<div class="Element68">
+CRC&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+Bytes&nbsp;</div></td><td class="Element67" valign="top" width="78%">
+<div class="Element68">
+Data Fork (&quot;Data Length&quot; bytes)&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+Word&nbsp;</div></td><td class="Element67" valign="top" width="78%">
+<div class="Element68">
+CRC&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+Bytes&nbsp;</div></td><td class="Element67" valign="top" width="78%">
+<div class="Element68">
+Resource Fork (&quot;Rsrc Length&quot; bytes)&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="22%">
+<div class="Element68">
+Word&nbsp;</div></td><td class="Element67" valign="top" width="78%">
+<div class="Element68">
+CRC&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+Decode writes the decoded values for the specified content to the stream for the decoder.&nbsp;</p>
+<p class="Element10">
+Use <a href="TIdEncoderBinHex4.html">TIdEncoderBinHex4</a> to <a href="TIdBaseComponent_Create@TComponent.html">create</a> the values used in the AIn argument.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdEncoderBinHex4.html">TIdEncoderBinHex4</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdDecoderBinHex4.html">TIdDecoderBinHex4 Class</a>, <a href="!!MEMBEROVERVIEW_TIdDecoderBinHex4.html">TIdDecoderBinHex4 Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

@@ -1,0 +1,148 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdIdent.Query Method</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="!!MEMBERTYPE_Methods_TIdIdent.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!MEMBERTYPE_Methods_TIdIdent.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="!!MEMBERTYPE_Properties_TIdIdent.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdIdent.Query Method</div>
+<div class="Element7">
+<a href="TIdIdent.html">TIdIdent Class</a> | <a href="!!MEMBEROVERVIEW_TIdIdent.html">TIdIdent Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Performs an Ident query using a port number pair.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>procedure</strong> Query(
+    APortOnServer: Word; 
+    APortOnClient: Word
+);</pre></div></div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+APortOnServer&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+the port on the server in use for the client connection of interest.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+APortOnClient&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+the port on the client in use for the client connection of interest.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Query is a procedure that allows <a href="TIdIdent.html">TIdIdent</a> to establish a connection to the Ident server, and perform an Ident query using the port number pair identified in APortOnServer and APortOnClient.&nbsp;</p>
+<p class="Element10">
+Set the value in <a href="TIdIdent_Host.html">Host</a> prior to calling the Query method. <a href="TIdIdent_Port.html">Port</a> is given the default value as identified in RFC 1413, but can be changed prior to calling Query (if your Ident server listens on a different port number).&nbsp;</p>
+<p class="Element10">
+Query calls <a href="TIdTCPClientCustom_Connect.html">Connect</a> to open an ident session, and writes the comma-delimited port number pair that identifies the connection of interest. Query will wait for a response from the Ident server for the number of milliseconds specified in QueryTimeout.&nbsp;</p>
+<p class="Element10">
+If a timeout occurs, the connection is closed by calling <a href="TIdTCPConnection_Disconnect.html">Disconnect</a> and an <a href="EIdIdentQueryTimeOut.html">EIdIdentQueryTimeOut</a> is raised.&nbsp;</p>
+<p class="Element10">
+When a response has been read from the Ident server, the return value is stored in <a href="TIdIdent_Reply.html">Reply</a>. The return value is also parsed to determine if it contains an Ident protocol response that indicates an error has occurred.&nbsp;</p>
+<p class="Element10">
+If an error is detected, an exception derived from <a href="EIdIdentReply.html">EIdIdentReply</a> is raised that can include the following:&nbsp;</p>
+<p class="Element10">
+<a href="EIdIdentInvalidPort.html">EIdIdentInvalidPort</a> <a href="EIdIdentNoUser.html">EIdIdentNoUser</a> <a href="EIdIdentHiddenUser.html">EIdIdentHiddenUser</a> <a href="EIdIdentUnknownError.html">EIdIdentUnknownError</a>&nbsp;</p>
+<p class="Element10">
+The parsed contents of a successful Ident response will be available in the <a href="TIdIdent_ReplyCharset.html">ReplyCharset</a>, <a href="TIdIdent_ReplyOS.html">ReplyOS</a>, <a href="TIdIdent_ReplyOther.html">ReplyOther</a>, and <a href="TIdIdent_ReplyUserName.html">ReplyUserName</a> properties.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="EIdIdentHiddenUser.html">EIdIdentHiddenUser</a> <a href="EIdIdentInvalidPort.html">EIdIdentInvalidPort</a> <a href="EIdIdentNoUser.html">EIdIdentNoUser</a> <a href="EIdIdentUnknownError.html">EIdIdentUnknownError</a> <a href="EIdIdentQueryTimeOut.html">EIdIdentQueryTimeOut</a> <a href="EIdIdentReply.html">EIdIdentReply</a> <a href="TIdIdent_Reply.html">Reply</a> <a href="TIdIdent_ReplyCharset.html">ReplyCharset</a> <a href="TIdIdent_ReplyOS.html">ReplyOS</a> <a href="TIdIdent_ReplyOther.html">ReplyOther</a> <a href="TIdIdent_ReplyUserName.html">ReplyUserName</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdIdent.html">TIdIdent Class</a>, <a href="!!MEMBEROVERVIEW_TIdIdent.html">TIdIdent Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

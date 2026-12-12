@@ -1,0 +1,162 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdIOHandler.ReadStream@TIdStream@LongInt@Boolean</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="Longint.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="Pending.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdIMAP4_ListInferiorMailBoxes@TStringList@TStringList.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdIOHandler.ReadStream@TIdStream@LongInt@Boolean</div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Description,Conditions,See_Also', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Description,Conditions,See_Also', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Reads data from the IOHandler into a stream.</p></div>
+</div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AStream&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Stream where data from the IOHandler will be stored.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AByteCount&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Number of bytes expected in the read request.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AReadUntilDisconnect&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Indicates data will be read until the IOHandler connection is closed.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+ReadStream is a procedure used to read data from the IOHandler and store the values in AStream.&nbsp;</p>
+<p class="Element10">
+AByteCount indicates the number of bytes from the IOHandler to be read into AStream. When AByteCount contains -1 and AReadUntilDisconnect contains False, the byte count is read as an Integer value from the IOHandler. The size of AStream is adjusted to match the size expected from the IOHandler.&nbsp;</p>
+<p class="Element10">
+ReadStream triggers the OnWork event handler to signal the read request.&nbsp;</p>
+<p class="Element10">
+Any existing data in InputBuffer is extracted from the IOHandler into AStream first. Additional data must be read from the data source for the IOHandler and requires that Connected return True. When connected is False, the read request is considered to be complete.&nbsp;</p>
+<p class="Element10">
+ReadStream calls ReadBytes to read byte values from the data source for the IOHandler. If an exception occurs while reading from the data source, the exception will be re-raised except under the following</p></div>
+</div>
+</div>
+<a name="Conditions"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Conditions');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgConditions">Conditions</a></div>
+<div id="divConditions">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+
+<ul class="Element631">
+<li class="Element601">Connection has closed gracefully. When the exception is <a href="EIdConnClosedGracefully.html">EIdConnClosedGracefully</a>, the exception is ignored.</li>
+</ul>&nbsp;</p>
+<p class="Element10">
+
+<ul class="Element631">
+<li class="Element601">AReadUntilDisconnect is True. When AReadUntilDisconnect contains true, is expected that the connection will close before all data in the read request has been processed. The exception is ignored.</li>
+</ul>&nbsp;</p>
+<p class="Element10">
+ReadStream writes the byte values read from the IOHandler to the AStream argument. If the adjusted size of the stream is larger than the current stream position, data from the IOHandler data source was not available and the size of the steam is adjusted to match the current stream position.&nbsp;</p>
+<p class="Element10">
+ReadStream triggers the OnWorkEnd event handler to signal completion of the read request.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdStream.html">TIdStream</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdIOHandler_InputBuffer.html">TIdIOHandler.InputBuffer</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdIOHandler_ReadBytes@TIdBytes@Integer@boolean.html">TIdIOHandler.ReadBytes</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdIOHandler_OnWorkBegin.html">TIdIOHandler.OnWorkBegin</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdIOHandler_OnWorkEnd.html">TIdIOHandler.OnWorkEnd</a>&nbsp;</p>
+<p class="Element10">
+ <a href="TIdIOHandler_OnWork.html">TIdIOHandler.OnWork</a></p></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

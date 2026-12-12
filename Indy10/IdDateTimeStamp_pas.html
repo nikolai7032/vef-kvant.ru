@@ -1,0 +1,1049 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>IdDateTimeStamp.pas</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="IdCustomTransparentProxy_pas.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!FILES.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="IdDayTime_pas.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+IdDateTimeStamp.pas</div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Description,See_Also,Enumerations,Classes,Constants,Legend', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Description,See_Also,Enumerations,Classes,Constants,Legend', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Implements storage for date and time values using the various formats required in Internet Protocols.</p></div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+IdDateTimeStamp.pas contains Classes, Types, Procedures, and Functions needed to define and implement storage for date and time values using the various formats required in some Internet Protocols.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdDateTimeStamp.html">TIdDateTimeStamp</a></p></div>
+</div>
+</div>
+<a name="Classes"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Classes');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgClasses">Classes</a></div>
+<div id="divClasses">
+<div class="Element11">
+<div class="Element10">
+<div class="Element212">
+<div class="TableDiv">
+<table cellspacing="0" class="Table0">
+<tr>
+<td class="Element200" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element201">
+ &nbsp;</div></td><td class="Element200" valign="top" width="24%">
+<div class="Element201">
+Name&nbsp;</div></td><td class="Element204" valign="top" width="66%">
+<div class="Element205">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TIdDateTimeStamp.html">TIdDateTimeStamp</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Handles Date and Time values in various formats.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Enumerations"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Enumerations');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgEnumerations">Enumerations</a></div>
+<div id="divEnumerations">
+<div class="Element11">
+<div class="Element10">
+<div class="Element212">
+<div class="TableDiv">
+<table cellspacing="0" class="Table0">
+<tr>
+<td class="Element200" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element201">
+ &nbsp;</div></td><td class="Element200" valign="top" width="24%">
+<div class="Element201">
+Name&nbsp;</div></td><td class="Element204" valign="top" width="66%">
+<div class="Element205">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_enum.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TDays.html">TDays</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Enumerated type representing the days of the week.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="10%" style="white-space: nowrap">
+<div class="Element203">
+<img src="indicator_enum.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element202" valign="top" width="24%">
+<div class="Element203">
+<a href="TMonths.html">TMonths</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Enumerated type representing the months of the year.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Constants"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Constants');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgConstants">Constants</a></div>
+<div id="divConstants">
+<div class="Element11">
+<div class="Element10">
+<div class="Element212">
+<div class="TableDiv">
+<table cellspacing="0" class="Table0">
+<tr>
+<td class="Element200" valign="top" width="34%">
+<div class="Element201">
+Name&nbsp;</div></td><td class="Element204" valign="top" width="66%">
+<div class="Element205">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdBeatsInDay.html">IdBeatsInDay</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Beats per day in Swatch Internet Time.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdDayNames.html">IdDayNames</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Array containing names of the days of the week.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdDayShortNames.html">IdDayShortNames</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+<a href="Short.html">Short</a> version of the names for the days of the week.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdDaysInCentury.html">IdDaysInCentury</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Average number of days in a century.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdDaysInFourYears.html">IdDaysInFourYears</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdDaysInLeapCentury.html">IdDaysInLeapCentury</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdDaysInLeapYear.html">IdDaysInLeapYear</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdDaysInLeapYearCycle.html">IdDaysInLeapYearCycle</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdDaysInMonth.html">IdDaysInMonth</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdDaysInShortLeapYearCycle.html">IdDaysInShortLeapYearCycle</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdDaysInShortNonLeapYearCycle.html">IdDaysInShortNonLeapYearCycle</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdDaysInWeek.html">IdDaysInWeek</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdDaysInYear.html">IdDaysInYear</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdHoursInDay.html">IdHoursInDay</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdHoursInHalfDay.html">IdHoursInHalfDay</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdMillisecondsInDay.html">IdMillisecondsInDay</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdMillisecondsInHour.html">IdMillisecondsInHour</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdMillisecondsInMinute.html">IdMillisecondsInMinute</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdMilliSecondsInSecond.html">IdMilliSecondsInSecond</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdMillisecondsInWeek.html">IdMillisecondsInWeek</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdMinutesInHour.html">IdMinutesInHour</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdMonthNames.html">IdMonthNames</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdMonthShortNames.html">IdMonthShortNames</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdMonthsInYear.html">IdMonthsInYear</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdSecondsInDay.html">IdSecondsInDay</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdSecondsInHalfDay.html">IdSecondsInHalfDay</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdSecondsInHour.html">IdSecondsInHour</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdSecondsInLeapYear.html">IdSecondsInLeapYear</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdSecondsInMinute.html">IdSecondsInMinute</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdSecondsInWeek.html">IdSecondsInWeek</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdSecondsInYear.html">IdSecondsInYear</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdYearsInCentury.html">IdYearsInCentury</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdYearsInLeapYearCycle.html">IdYearsInLeapYearCycle</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="IdYearsInShortLeapYearCycle.html">IdYearsInShortLeapYearCycle</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SLongDayNameFri.html">SLongDayNameFri</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SLongDayNameMon.html">SLongDayNameMon</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SLongDayNameSat.html">SLongDayNameSat</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SLongDayNameSun.html">SLongDayNameSun</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SLongDayNameThu.html">SLongDayNameThu</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SLongDayNameTue.html">SLongDayNameTue</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SLongDayNameWed.html">SLongDayNameWed</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SLongMonthNameApr.html">SLongMonthNameApr</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SLongMonthNameAug.html">SLongMonthNameAug</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SLongMonthNameDec.html">SLongMonthNameDec</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SLongMonthNameFeb.html">SLongMonthNameFeb</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SLongMonthNameJan.html">SLongMonthNameJan</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SLongMonthNameJul.html">SLongMonthNameJul</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SLongMonthNameJun.html">SLongMonthNameJun</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SLongMonthNameMar.html">SLongMonthNameMar</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SLongMonthNameMay.html">SLongMonthNameMay</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SLongMonthNameNov.html">SLongMonthNameNov</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SLongMonthNameOct.html">SLongMonthNameOct</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SLongMonthNameSep.html">SLongMonthNameSep</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SShortDayNameFri.html">SShortDayNameFri</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SShortDayNameMon.html">SShortDayNameMon</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SShortDayNameSat.html">SShortDayNameSat</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SShortDayNameSun.html">SShortDayNameSun</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SShortDayNameThu.html">SShortDayNameThu</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SShortDayNameTue.html">SShortDayNameTue</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SShortDayNameWed.html">SShortDayNameWed</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SShortMonthNameApr.html">SShortMonthNameApr</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SShortMonthNameAug.html">SShortMonthNameAug</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SShortMonthNameDec.html">SShortMonthNameDec</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SShortMonthNameFeb.html">SShortMonthNameFeb</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SShortMonthNameJan.html">SShortMonthNameJan</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SShortMonthNameJul.html">SShortMonthNameJul</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SShortMonthNameJun.html">SShortMonthNameJun</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SShortMonthNameMar.html">SShortMonthNameMar</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SShortMonthNameMay.html">SShortMonthNameMay</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SShortMonthNameNov.html">SShortMonthNameNov</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SShortMonthNameOct.html">SShortMonthNameOct</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="SShortMonthNameSep.html">SShortMonthNameSep</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_ADT.html">TZ_ADT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_AHST.html">TZ_AHST</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_AST.html">TZ_AST</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_AT.html">TZ_AT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_BST.html">TZ_BST</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_BT.html">TZ_BT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_CAT.html">TZ_CAT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_CCT.html">TZ_CCT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_CDT.html">TZ_CDT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_CET.html">TZ_CET</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_CST.html">TZ_CST</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_EADT.html">TZ_EADT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_EAST.html">TZ_EAST</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_EDT.html">TZ_EDT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_EET.html">TZ_EET</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_EST.html">TZ_EST</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_FST.html">TZ_FST</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_FWT.html">TZ_FWT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_GMT.html">TZ_GMT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_GST.html">TZ_GST</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_HDT.html">TZ_HDT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_HST.html">TZ_HST</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_IDLE.html">TZ_IDLE</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_IDLW.html">TZ_IDLW</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_JST.html">TZ_JST</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_MDT.html">TZ_MDT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_MEST.html">TZ_MEST</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_MESZ.html">TZ_MESZ</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_MET.html">TZ_MET</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_MEWT.html">TZ_MEWT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_MST.html">TZ_MST</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_NT.html">TZ_NT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_NZDT.html">TZ_NZDT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_NZST.html">TZ_NZST</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_NZT.html">TZ_NZT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_PDT.html">TZ_PDT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_PST.html">TZ_PST</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_SST.html">TZ_SST</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_SWT.html">TZ_SWT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_UT.html">TZ_UT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_UTC.html">TZ_UTC</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_WADT.html">TZ_WADT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_WAST.html">TZ_WAST</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_WAT.html">TZ_WAT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_WET.html">TZ_WET</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_YDT.html">TZ_YDT</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_YST.html">TZ_YST</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_ZP4.html">TZ_ZP4</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_ZP5.html">TZ_ZP5</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZ_ZP6.html">TZ_ZP6</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+The public-domain time zone database.&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_A.html">TZM_A</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Alpha.html">TZM_Alpha</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_B.html">TZM_B</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Bravo.html">TZM_Bravo</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_C.html">TZM_C</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Charlie.html">TZM_Charlie</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_D.html">TZM_D</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Delta.html">TZM_Delta</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_E.html">TZM_E</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Echo.html">TZM_Echo</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_F.html">TZM_F</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Foxtrot.html">TZM_Foxtrot</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_G.html">TZM_G</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Golf.html">TZM_Golf</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_H.html">TZM_H</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Hotel.html">TZM_Hotel</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_J.html">TZM_J</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Juliet.html">TZM_Juliet</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_K.html">TZM_K</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Kilo.html">TZM_Kilo</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_L.html">TZM_L</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Lima.html">TZM_Lima</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_M.html">TZM_M</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Mike.html">TZM_Mike</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_N.html">TZM_N</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_November.html">TZM_November</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_O.html">TZM_O</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Oscar.html">TZM_Oscar</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_P.html">TZM_P</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Papa.html">TZM_Papa</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Q.html">TZM_Q</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Quebec.html">TZM_Quebec</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_R.html">TZM_R</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Romeo.html">TZM_Romeo</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_S.html">TZM_S</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Sierra.html">TZM_Sierra</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_T.html">TZM_T</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Tango.html">TZM_Tango</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_U.html">TZM_U</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Uniform.html">TZM_Uniform</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_V.html">TZM_V</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Victor.html">TZM_Victor</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_W.html">TZM_W</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Whiskey.html">TZM_Whiskey</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_X.html">TZM_X</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_XRay.html">TZM_XRay</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Y.html">TZM_Y</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Yankee.html">TZM_Yankee</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Z.html">TZM_Z</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="34%">
+<div class="Element203">
+<a href="TZM_Zulu.html">TZM_Zulu</a>&nbsp;</div></td><td class="Element206" valign="top" width="66%">
+<div class="Element207">
+Military &amp; Civilian Time Designations From A - Z&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Legend"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Legend');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgLegend">Legend</a></div>
+<div id="divLegend">
+<div class="Element11">
+<div class="Element10">
+<div class="Element212">
+<div class="TableDiv">
+<table cellspacing="0" class="Table2">
+<tr>
+<td class="Element202" valign="top" width="50%">
+<div class="Element203">
+<img src="indicator_enum.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element206" valign="top" width="50%">
+<div class="Element207">
+Enumeration&nbsp;</div></td></tr><tr>
+<td class="Element202" valign="top" width="50%">
+<div class="Element203">
+<img src="indicator_class.gif.webp" border="0" alt="" title="">&nbsp;</div></td><td class="Element206" valign="top" width="50%">
+<div class="Element207">
+Class&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

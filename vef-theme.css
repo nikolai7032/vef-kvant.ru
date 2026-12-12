@@ -1,0 +1,165 @@
+/* Vef-Kvant site colors and typography from the contact page. */
+:root {
+  color-scheme: light dark;
+  --vef-page: #eceff3;
+  --vef-ink: #17212e;
+  --vef-link: #2b5bc8;
+  --vef-focus: #e39b2d;
+}
+html { background-color: var(--vef-page); }
+body {
+  background-color: var(--vef-page);
+  color: var(--vef-ink);
+  font-family: "IBM Plex Sans", "Segoe UI", Roboto, Arial, sans-serif;
+}
+a:link { color: var(--vef-link); }
+a:focus-visible { outline: 3px solid var(--vef-focus); outline-offset: 3px; border-radius: 2px; }
+
+/* Navigation and surfaces follow the design of the contact page. */
+:root {
+  color-scheme: light dark;
+  --vef-surface: #fff;
+  --vef-panel: #1d2735;
+  --vef-border: #cbd2dc;
+}
+body { background: var(--vef-page); }
+.vef-brand {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  padding: .8rem .7rem;
+  border-radius: 8px;
+  margin-bottom: .35rem;
+  color: #fff;
+  background: var(--vef-panel);
+  font: 700 1.15rem/1.2 "Unbounded", "Segoe UI", sans-serif;
+}
+.vef-brand::before {
+  content: "";
+  width: .55rem;
+  height: .55rem;
+  border-radius: 50%;
+  background: var(--vef-focus);
+}
+a.vef-menu-link {
+  display: block;
+  padding: .42rem .25rem;
+  border: 1px solid var(--vef-border);
+  border-radius: 6px;
+  background: var(--vef-surface);
+  color: var(--vef-ink);
+  text-align: center;
+  text-decoration: none;
+  font: 600 .84rem/1.2 "Segoe UI", sans-serif;
+}
+a.vef-menu-link:hover, a.vef-menu-link:focus-visible {
+  background: var(--vef-panel);
+  color: #fff;
+}
+.vef-home { margin: 0 auto; padding: 1rem; max-width: 1280px; }
+.vef-home-content {
+  border: 1px solid var(--vef-border);
+  border-radius: 10px;
+  padding: clamp(.85rem, 2vw, 1.5rem);
+  background: var(--vef-surface);
+}
+.vef-home-content > table { width: 100%; }
+.vef-home td[bgcolor="#0000FF"] { background: var(--vef-panel); }
+
+.vef-home-banner { width: 100%; table-layout: fixed; margin-bottom: 1rem; }
+.vef-home-banner td { width: auto; background-position: center; background-size: cover; }
+.vef-home-layout, .vef-home-layout > tbody { display: block; }
+.vef-home-layout > tbody > tr {
+  display: grid;
+  grid-template-columns: minmax(0, 15.5rem) minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+.vef-home-sidebar, .vef-home-content { display: block; min-width: 0; overflow-wrap: anywhere; }
+.vef-home-sidebar table, .vef-home img { max-width: 100%; }
+.vef-home-content table { width: 100%; table-layout: fixed; }
+.vef-home-content td { width: auto; }
+.vef-home-content div > table tr:first-child > td:first-child { width: 30%; }
+.vef-home-content p[align="justify"] { text-align: start; }
+@media (max-width: 640px) {
+  .vef-home { padding: .65rem; }
+  .vef-home-layout > tbody > tr { grid-template-columns: minmax(0, 1fr); }
+  .vef-home-banner { height: 7rem; }
+  .vef-home-banner td { height: auto; }
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+  color-scheme: light dark;
+    color-scheme: dark;
+    --vef-page: #121922;
+    --vef-surface: #1a2330;
+    --vef-ink: #e6ebf2;
+    --vef-link: #8aafff;
+    --vef-border: #2c3848;
+    --vef-panel: #0d131b;
+    --vef-focus: #f0ae45;
+  }
+  .vef-home-content, .vef-home-content :is(td, p, span, font)[color],
+  .vef-home-content .style1, .vef-home-content .BodyTextBold { color: var(--vef-ink); }
+  .vef-home-content a:link { color: var(--vef-link); }
+}
+
+/* Explicit modes take priority over the operating-system setting. */
+:root[data-vef-theme="light"] {
+  color-scheme: light;
+  --vef-page: #eceff3; --vef-surface: #fff; --vef-ink: #17212e;
+  --vef-link: #2453b2; --vef-border: #cbd2dc; --vef-panel: #1d2735; --vef-focus: #e39b2d;
+}
+:root[data-vef-theme="dark"] {
+  color-scheme: dark;
+  --vef-page: #121922; --vef-surface: #1a2330; --vef-ink: #e6ebf2;
+  --vef-link: #9cbbff; --vef-border: #354357; --vef-panel: #0d131b; --vef-focus: #f0ae45;
+}
+:root[data-vef-theme="light"]:has(.contact-box) { --ink: #17212e; --ink-soft: #4a5668; --signal: #2b5bc8; --panel-ink: #aab6c6; }
+:root[data-vef-theme="dark"]:has(.contact-box) { --ink: #e6ebf2; --ink-soft: #a3afbf; --signal: #9cbbff; --panel-ink: #aab6c6; }
+:root[data-vef-theme]:has(.contact-box) {
+  --bg: var(--vef-page); --surface: var(--vef-surface);
+  --line: var(--vef-border); --panel: var(--vef-panel);
+  --led: var(--vef-focus);
+}
+.vef-theme-control {
+  display: flex; justify-content: flex-end; align-items: center; gap: .55rem;
+  padding: .5rem .85rem;
+  color: var(--vef-ink); background: var(--vef-surface);
+  border-bottom: 1px solid var(--vef-border);
+  font: 600 .9rem/1.3 "Segoe UI", sans-serif;
+}
+.vef-theme-control select {
+  max-width: 100%; padding: .28rem .4rem; border-radius: .35rem;
+  border: 1px solid var(--vef-border); color: inherit; background: var(--vef-surface);
+  font: inherit;
+}
+a.vef-topic, .vef-sitemap button {
+  display: block; box-sizing: border-box; margin: .15rem 0; padding: .5rem .65rem;
+  border: 1px solid var(--vef-border); border-radius: .45rem;
+  color: var(--vef-ink); background: var(--vef-surface); text-decoration: none;
+  font: 600 .95rem/1.25 "Segoe UI", sans-serif; text-align: center;
+  white-space: normal; overflow-wrap: anywhere;
+}
+a.vef-topic:hover, .vef-sitemap button:hover { border-color: var(--vef-link); text-decoration: underline; }
+:root[data-vef-theme] :is(td, th, table, tr, div)[bgcolor="#0000ff" i] { background-color: var(--vef-panel); }
+/* bgcolor is a presentational HTML hint. Keep CSS backgrounds and images intact. */
+:root[data-vef-theme="dark"] [bgcolor] { background-color: var(--vef-surface); }
+:root[data-vef-theme="dark"] font[color] { color: var(--vef-ink) !important; }
+:root[data-vef-theme="dark"] a[href]:not(.vef-topic, .vef-menu-link, .btn),
+:root[data-vef-theme="dark"] a[href]:not(.vef-topic, .vef-menu-link, .btn) font[color] { color: var(--vef-link) !important; }
+.vef-sitemap { max-width: 42rem; margin: 2rem auto; padding: 1.25rem; }
+.vef-sitemap label { display: block; margin-bottom: .35rem; }
+.vef-sitemap input { box-sizing: border-box; width: 100%; padding: .55rem; margin-bottom: 1rem; font: inherit; }
+.vef-sitemap button { cursor: pointer; }
+
+.vef-dedication {
+  margin: .65rem 0;
+  padding: .65rem .7rem;
+  border-inline-start: 3px solid var(--vef-focus);
+  border-radius: .35rem;
+  color: var(--vef-ink);
+  background: var(--vef-surface);
+  font: .9rem/1.5 "Segoe UI", sans-serif;
+  text-align: start;
+}

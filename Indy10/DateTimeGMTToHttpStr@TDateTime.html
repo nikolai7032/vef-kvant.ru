@@ -1,0 +1,177 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>DateTimeGMTToHttpStr@TDateTime</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdHash32_HashValue@TStream.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="Pending.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdNNTP_Disconnect.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+DateTimeGMTToHttpStr@TDateTime</div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Returns,Description,See_Also', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Returns,Description,See_Also', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Converts a native TDateTime to an RFC 2822-compliant date and time string.</p></div>
+</div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+GMTValue&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Date and time value to convert to an RFC 2822 date and time format.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Returns"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Returns');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgReturns">Returns</a></div>
+<div id="divReturns">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+String - RFC 2822-compliant date and time value.</p></div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+DateTimeGMTToHttpStr is a String function used to convert a native TDateTime value to a string in RFC 822-compliant data and time form.&nbsp;</p>
+<p class="Element10">
+The return value for DateTimeGMTToHttpStr is the string containing the following data and time specification:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element15">
+ABNF Syntax</div>
+<p class="Element10">
+&nbsp;</p>
+<div class="Element13"><div class="Element12"><pre class="Element12">date-time   =  [ day &quot;,&quot; ]date time          ;  dd mm yy
+                                             ;  hh:mm:ss zzz
+
+day         =  &quot;Mon&quot;/&quot;Tue&quot;/&quot;Wed&quot;/&quot;Thu&quot;/&quot;Fri&quot;/&quot;Sat&quot;/&quot;Sun&quot;
+
+date        =  1*2DIGIT month 2DIGIT         ; day month year
+                                             ; e.g. 20 Jun 82
+
+month       = &quot;Jan&quot;/&quot;Feb&quot;/&quot;Mar&quot;/&quot;Apr&quot;/&quot;May&quot;/&quot;Jun&quot;/
+               &quot;Jul&quot;/&quot;Aug&quot;/&quot;Sep&quot;/&quot;Oct&quot;/&quot;Nov&quot;/&quot;Dec&quot;
+
+time        =  hour zone                    ; ANSI <strong>and</strong> Military
+
+hour        =  2DIGIT&quot;:&quot;2DIGIT[&quot;:&quot;2DIGIT]   ; 00:00:00 - 23:59:59
+
+zone        =  &quot;UT&quot;  / &quot;GMT&quot;                ; Universal Time
+                                            ; North American : UT
+            /  &quot;EST&quot; / &quot;EDT&quot;                ;  Eastern:  - 5/ - 4
+            /  &quot;CST&quot; / &quot;CDT&quot;                ;  Central:  - 6/ - 5
+            /  &quot;MST&quot; / &quot;MDT&quot;                ;  Mountain: - 7/ - 6
+            /  &quot;PST&quot; / &quot;PDT&quot;                ;  Pacific:  - 8/ - 7
+            /  1ALPHA                       ; Military: Z = UT;
+                                            ;  A:-1; (J <strong>not</strong> used)
+                                            ;  M:-12; N:+1; Y:+12
+            / ( (&quot;+&quot; / &quot;-&quot;) 4DIGIT )        ; Local differential
+                                            ;  hours+min. (HHMM)</pre></div></div>
+<p class="Element10">
+&nbsp;</p>
+<div class="Element15">
+Semantics</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+If included, day-of-week must be the day implied by the date specification.&nbsp;</p>
+<p class="Element10">
+Time zone may be indicated in several ways. &quot;UT&quot; is Universal Time (formerly called &quot;Greenwich Mean Time&quot;); &quot;GMT&quot; is permitted as a reference to Universal Time.&nbsp;</p>
+<p class="Element10">
+The military standard uses a single character for each zone. &quot;Z&quot; is Universal Time. &quot;A&quot; indicates one hour earlier, and &quot;M&quot; indicates 12 hours ear lier; &quot;N&quot; is one hour later, and &quot;Y&quot; is 12 hours later. The letter &quot;J&quot; is not used.&nbsp;</p>
+<p class="Element10">
+The other remaining two forms are taken from ANSI standard X3.51-1975. One allows explicit indication of the amount of offset from UT; the other uses common 3-character strings for indicating time zones in North America.&nbsp;</p>
+<p class="Element10">
+DateTimeGMTToHttpStr generates the date and time format used in request and response headers for the HTTP protocol.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="DateTimeToGmtOffSetStr@TDateTime@Boolean.html">DateTimeToGmtOffSetStr</a>&nbsp;</p>
+<p class="Element10">
+ <a href="DateTimeToInternetStr@TDateTime@Boolean.html">DateTimeToInternetStr</a>&nbsp;</p>
+<p class="Element10">
+ TIdHttp.Request&nbsp;</p>
+<p class="Element10">
+ TIdHttp.Response</p></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

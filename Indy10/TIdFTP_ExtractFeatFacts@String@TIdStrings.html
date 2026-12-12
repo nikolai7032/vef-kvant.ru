@@ -1,0 +1,448 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdFTP.ExtractFeatFacts Method</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdFTP_ExtListItem@TIdStrings@string.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!MEMBERTYPE_Methods_TIdFTP.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdFTP_FileDate@String@Boolean.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdFTP.ExtractFeatFacts Method</div>
+<div class="Element7">
+<a href="TIdFTP.html">TIdFTP Class</a> | <a href="!!MEMBEROVERVIEW_TIdFTP.html">TIdFTP Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Description,Todo,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Description,Todo,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>procedure</strong> ExtractFeatFacts(
+    <strong>const</strong> ACmd: <strong>String</strong>; 
+    AResults: TIdStrings
+);</pre></div></div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+ACmd&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AResults&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+ExtractFeatFacts is a procedure used to capture the facts associated with the Feature negotiation mechanism for the File Transfer Protocol, as described in RFC 2389. The FTP FEAT command provides a mechanism for identifying new commands, or facilities.&nbsp;</p>
+<p class="Element10">
+Implementations of the FTP protocol cannot be assumed to all immediately implement all newly defined mechanisms. The <a href="TIdExplicitTLSClient_Capabilities.html">Capabilities</a> property is used to store the responses received from an FTP FEAT command, and to identify the extended features available in the server.&nbsp;</p>
+<p class="Element10">
+One of the negotiated features available includes information about the Trivial Virtual File Store which provides file system naming conventions modeled loosely upon those of the <a href="UNIX.html">UNIX</a>(TM) file system. That is, a tree structured file system, built of directories, each of which can contain other directories, or other kinds of files, or both. Each file and directory has a name relative to the directory that contains it, except for the directory at the root of the tree, which is contained in no other directory, and hence has no name of its own.&nbsp;</p>
+<p class="Element10">
+In addition the <a href="MLST.html">MLST</a> and MLSD commands were introduced to provide access to the values. The <a href="MLST.html">MLST</a> and MLSD responses including the detailed data provided by TVFS are referred to as &quot;facts&quot;. The &quot;facts&quot; for a file in a reply to a MLSx command consist of information about that file. The facts are a series of keyword=value pairs each followed by semi-colon (&quot;;&quot;) characters. An individual fact may not contain a semi-colon in its name or value. The complete series of facts may not contain the space character.&nbsp;</p>
+<p class="Element10">
+The following represents the facts returned when the <a href="MLST.html">MLST</a> command is issued for a directory containing the requested file.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element103"><div class="Element102"><pre class="Element102">  C&gt; PWD
+  S&gt; 257 &quot;/tmp&quot; is current directory.
+  C&gt; MLst cap60.pl198.tar.gz
+  S&gt; 250- Listing cap60.pl198.tar.gz
+  S&gt;  Type=file;<a href="TIdFTP_Size@String.html">Size</a>=1024990;Perm=r; /tmp/cap60.pl198.tar.gz
+  S&gt; 250 End</pre></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+The standard <a href="TIdFTP_List.html">list</a> of facts defined for the <a href="MLST.html">MLST</a> and MLSD commands include the following names and associated meanings:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="15%">
+<div class="Element66">
+Name&nbsp;</div></td><td class="Element65" valign="top" width="85%">
+<div class="Element66">
+Meaning&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="15%">
+<div class="Element68">
+<a href="TIdFTP_Size@String.html">size</a>&nbsp;</div></td><td class="Element67" valign="top" width="85%">
+<div class="Element68">
+<a href="TIdFTP_Size@String.html">Size</a> in octets&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="15%">
+<div class="Element68">
+modify&nbsp;</div></td><td class="Element67" valign="top" width="85%">
+<div class="Element68">
+Last modification time&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="15%">
+<div class="Element68">
+<a href="TIdBaseComponent_Create@TComponent.html">create</a>&nbsp;</div></td><td class="Element67" valign="top" width="85%">
+<div class="Element68">
+Creation time&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="15%">
+<div class="Element68">
+type&nbsp;</div></td><td class="Element67" valign="top" width="85%">
+<div class="Element68">
+Entry type&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="15%">
+<div class="Element68">
+unique&nbsp;</div></td><td class="Element67" valign="top" width="85%">
+<div class="Element68">
+Unique id of file/directory&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="15%">
+<div class="Element68">
+perm&nbsp;</div></td><td class="Element67" valign="top" width="85%">
+<div class="Element68">
+File permissions, whether read, write, or execute is allowed for the <a href="TIdFTP_Login.html">login</a> id.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="15%">
+<div class="Element68">
+lang&nbsp;</div></td><td class="Element67" valign="top" width="85%">
+<div class="Element68">
+Language of the file name per <a href="IANA.html">IANA</a>[12] registry.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="15%">
+<div class="Element68">
+media-type&nbsp;</div></td><td class="Element67" valign="top" width="85%">
+<div class="Element68">
+MIME media-type of file contents per <a href="IANA.html">IANA</a> registry.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="15%">
+<div class="Element68">
+charset&nbsp;</div></td><td class="Element67" valign="top" width="85%">
+<div class="Element68">
+Character set per <a href="IANA.html">IANA</a> registry (if not UTF-8)&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+Fact names are case-insensitive. <a href="TIdFTP_Size@String.html">Size</a>, <a href="TIdFTP_Size@String.html">size</a>, SIZE, and SiZe are the same fact.&nbsp;</p>
+<p class="Element10">
+Further operating system specific keywords could be specified by using the <a href="IANA.html">IANA</a> operating system name as a prefix (examples only):&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="25%">
+<div class="Element66">
+Name&nbsp;</div></td><td class="Element65" valign="top" width="75%">
+<div class="Element66">
+Meaning&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="25%">
+<div class="Element68">
+OS/2.ea&nbsp;</div></td><td class="Element67" valign="top" width="75%">
+<div class="Element68">
+OS/2 extended attributes&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="25%">
+<div class="Element68">
+MACOS.rf&nbsp;</div></td><td class="Element67" valign="top" width="75%">
+<div class="Element68">
+MacIntosh resource forks&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="25%">
+<div class="Element68">
+UNIX.mode&nbsp;</div></td><td class="Element67" valign="top" width="75%">
+<div class="Element68">
+Unix file modes (permissions)&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+Implementations may define keywords for experimental, or private use. All such keywords MUST begin with the two character sequence &quot;x.&quot;. As type names are case independent, &quot;x.&quot; and &quot;X.&quot; are equivalent.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="29%">
+<div class="Element66">
+Name&nbsp;</div></td><td class="Element65" valign="top" width="71%">
+<div class="Element66">
+Meaning&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="29%">
+<div class="Element68">
+x.ver&nbsp;</div></td><td class="Element67" valign="top" width="71%">
+<div class="Element68">
+<a href="TIdBaseComponent_Version.html">Version</a> information&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="29%">
+<div class="Element68">
+x.desc&nbsp;</div></td><td class="Element67" valign="top" width="71%">
+<div class="Element68">
+File description&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="29%">
+<div class="Element68">
+x.type&nbsp;</div></td><td class="Element67" valign="top" width="71%">
+<div class="Element68">
+File type&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+The Type fact is of special interest due to its in representing either a file or a directory. If the fact is for a directory, is it the current directory, a regular directory, or a parent directory? The <a href="MLST.html">MLST</a> specification makes this unambiguous using the type fact. The type fact given specifies information about the object listed on the same line of the <a href="MLST.html">MLST</a> response.&nbsp;</p>
+<p class="Element10">
+Five values are possible for the Type fact:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="16%">
+<div class="Element66">
+Value&nbsp;</div></td><td class="Element65" valign="top" width="84%">
+<div class="Element66">
+Meaning&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="16%">
+<div class="Element68">
+file&nbsp;</div></td><td class="Element67" valign="top" width="84%">
+<div class="Element68">
+a file entry&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="16%">
+<div class="Element68">
+cdir&nbsp;</div></td><td class="Element67" valign="top" width="84%">
+<div class="Element68">
+the current listed directory&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="16%">
+<div class="Element68">
+pdir&nbsp;</div></td><td class="Element67" valign="top" width="84%">
+<div class="Element68">
+path for the parent directory&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="16%">
+<div class="Element68">
+dir&nbsp;</div></td><td class="Element67" valign="top" width="84%">
+<div class="Element68">
+a directory or sub-directory in the current directory&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="16%">
+<div class="Element68">
+OS.name=type&nbsp;</div></td><td class="Element67" valign="top" width="84%">
+<div class="Element68">
+an OS or file system dependent file type&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<div class="Element15">
+Unique Fact</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+Another fact of interest is the unique fact used to present a unique identifier for a file or directory in the file system accessed via a server process. The value of this fact should be the same for any number of pathnames that refer to the same underlying file. The fact should have different values for names which reference distinct files. The mapping between files, and unique fact tokens should be maintained, and remain consistent, for at least the lifetime of the control connection.&nbsp;</p>
+<p class="Element10">
+This fact would be expected to be used by servers whose host system allows things such as symbolic links so that the same file may be represented in more than one directory on the server. The only conclusion that should be drawn is that if two different names each have the same value for the unique fact, they refer to the same underlying object. The value of the unique fact (the token) should be considered an opaque string for comparison purposes, and is a case dependent value. The tokens &quot;A&quot; and &quot;a&quot; do not represent the same underlying object.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element15">
+Modify Fact</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+The modify fact is used to determine the last time the content of the file (or directory) indicated was modified. Any change of substance to the file should cause this value to alter. That is, if a change is made to a file such that the results of a RETR command would differ, then the value of the modify fact should alter. FTP clients should not assume that a different modify fact value indicates that the file contents are necessarily different than when last retrieved. Some systems may alter the value of the modify fact for other reasons, though this is discouraged wherever possible. Also a file may alter, and then be returned to its previous content, which would often be indicated as two incremental alterations to the value of the modify fact.&nbsp;</p>
+<p class="Element10">
+For directories, this value should alter whenever a change occurs to the directory such that different file names would (or might) be included in MLSD output of that directory.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element15">
+Create Fact</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+The <a href="TIdBaseComponent_Create@TComponent.html">create</a> fact indicates when a file, or directory, was first created. Exactly what &quot;creation&quot; is for this purpose is not specified here, and may vary from server to server. About all that can be said about the value returned is that it can never indicate a later time than the modify fact.&nbsp;</p>
+<p class="Element10">
+Implementors of this fact on <a href="UNIX.html">UNIX</a>(TM) systems should note that the unix &quot;stat&quot; &quot;st_ctime&quot; field does not give creation time, and that unix file systems do not record creation time at all. Unix (and POSIX) implementations will normally not include this fact.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element15">
+Perm Fact</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+The perm fact is used to indicate access rights the current FTP user has over the object listed. Its value is always an unordered sequence of up to ten alphabetic characters, like:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="2%">
+<div class="Element66">
+?&nbsp;</div></td><td class="Element65" valign="top" width="98%">
+<div class="Element66">
+Meaning&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+A&nbsp;</div></td><td class="Element67" valign="top" width="98%">
+<div class="Element68">
+Applies to objects of type=file, and indicates that the APPE (append) command may be applied to the named file.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+C&nbsp;</div></td><td class="Element67" valign="top" width="98%">
+<div class="Element68">
+Applies to objects of type=dir (and type=pdir, type=cdir), and indicates that files may be created in the directory named using STOU, STOR, APPE, and RNTO.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+D&nbsp;</div></td><td class="Element67" valign="top" width="98%">
+<div class="Element68">
+Applies to all object types, and indicates that the named object may be deleted using the DELE or RMD commands.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+E&nbsp;</div></td><td class="Element67" valign="top" width="98%">
+<div class="Element68">
+Applies to the directory types, and indicates the user can enter the named directory using the CWD or CDUP commands.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+F&nbsp;</div></td><td class="Element67" valign="top" width="98%">
+<div class="Element68">
+Indicates that the named object named may be renamed using the RNFR command.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+L&nbsp;</div></td><td class="Element67" valign="top" width="98%">
+<div class="Element68">
+Applies to the directory file types, and indicates that the LIST, <a href="NLST.html">NLST</a>, and MLSD commands can be used for the named directory.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+M&nbsp;</div></td><td class="Element67" valign="top" width="98%">
+<div class="Element68">
+Applies to directory types, and indicates that the MKD command may be used to <a href="TIdBaseComponent_Create@TComponent.html">create</a> a new directory in the named directory.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+P&nbsp;</div></td><td class="Element67" valign="top" width="98%">
+<div class="Element68">
+Applies to directory types, and indicates that objects in the directory may be deleted or purged using the DELE command but not with the RMD command.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+R&nbsp;</div></td><td class="Element67" valign="top" width="98%">
+<div class="Element68">
+Applies to object of type=file and indicates that the RETR command may be used to access the object.&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="2%">
+<div class="Element68">
+W&nbsp;</div></td><td class="Element67" valign="top" width="98%">
+<div class="Element68">
+Applies to objects of type=file, and indicates that the STOR command may be applied to the named object.&nbsp;</div></td></tr></table></div></div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+Many permissions are meaningful only when used with a particular type of object. The indicators are case independent, &quot;d&quot; and &quot;D&quot; are the same indicator.&nbsp;</p>
+<p class="Element10">
+Please note that when a permission indicator is set, it does not imply that the appropriate command is guaranteed to work.&nbsp;</p>
+<p class="Element10">
+The permissions are described here as they apply to FTP commands. They may not map easily into particular permissions available on the server's operating system. Servers are expected to synthesize these permission bits from the permission information available from operating system. For example, to correctly determine whether the &quot;D&quot; permission bit should be set on a directory for a server running on the <a href="UNIX.html">UNIX</a>(TM) operating system, the server should check that the directory named is empty, and that the user has write permission on both the directory under consideration, and its parent directory.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element15">
+Lang Fact</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+The lang fact describes the natural language of the file name for use in display purposes. Values used here should be taken from the language registry of the <a href="IANA.html">IANA</a>. FTP server implementations must not guess at language values. Language values must be determined in an unambiguous way such as file system tagging of language or by user configuration. Note that the lang fact provides no information at all about the content of a file, only about the encoding of its name.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element15">
+Size Fact</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+The <a href="TIdFTP_Size@String.html">size</a> fact applies to non-directory file types and should always reflect the approximate <a href="TIdFTP_Size@String.html">size</a> of the file. This should be as accurate as the server can make it, without going to extraordinary lengths, such as reading the entire file. The <a href="TIdFTP_Size@String.html">size</a> is expressed in units of octets of data in the file.&nbsp;</p>
+<p class="Element10">
+Given limitations in some systems, FTP client implementations must understand this <a href="TIdFTP_Size@String.html">size</a> may not be precise and may change between the time of a <a href="MLST.html">MLST</a> and RETR operation.&nbsp;</p>
+<p class="Element10">
+Clients that need highly accurate <a href="TIdFTP_Size@String.html">size</a> information for some particular reason should use the SIZE command. The most common need for this accuracy is likely to be in conjunction with the REST command. The <a href="TIdFTP_Size@String.html">size</a> fact, on the other hand, should be used for purposes such as indicating to a human user the approximate <a href="TIdFTP_Size@String.html">size</a> of the file to be transferred, and perhaps to give an idea of expected transfer completion time.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element15">
+Media-type Fact</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+The media-type fact represents the <a href="IANA.html">IANA</a> media type of the file named, and applies only to non-directory types. The <a href="TIdFTP_List.html">list</a> of values used must follow the guidelines set by the <a href="IANA.html">IANA</a> registry.&nbsp;</p>
+<p class="Element10">
+FTP server implementations must not guess at media type values. Media type values must be determined in an unambiguous way such as file system tagging of media-type or by user configuration. This fact gives information about the content of the file named. Both the primary media type, and any appropriate subtype should be given, separated by a slash &quot;/&quot; as is traditional.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element15">
+Charset Fact</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+The charset fact provides the <a href="IANA.html">IANA</a> character set name, or alias, for the encoded pathnames in a MLSx response. The default character set is UTF-8 unless specified otherwise. FTP implementations SHOULD use UTF-8 if possible to encourage maximum inter-operability. The value of this fact applies to the pathname only, and provides no information about the contents of the file.&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element15">
+Required Facts</div>
+<p class="Element10">
+&nbsp;</p>
+<p class="Element10">
+Servers are not required to support any particular set of the available facts. However, servers should, if conceivably possible, support at least the type, perm, <a href="TIdFTP_Size@String.html">size</a>, unique, and modify facts.</p></div>
+</div>
+</div>
+<a name="Todo"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Todo');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgTodo">Todo</a></div>
+<div id="divTodo">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Missing parameter docs.</p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdFTP.html">TIdFTP Class</a>, <a href="!!MEMBEROVERVIEW_TIdFTP.html">TIdFTP Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

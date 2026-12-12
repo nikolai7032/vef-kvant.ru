@@ -1,0 +1,169 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdIMAP4.AppendMsg Method (String, TIdMessage, TIdMessageFlagsSet)</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdIMAP4_AppendMsg@String@TIdMessage@TIdHeaderList@TIdMessageFlagsSet.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!OVERLOADED_AppendMsg_TIdIMAP4.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdIMAP4_AppendMsgNoEncodeFromFile@String@string@TIdMessageFlagsSet.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdIMAP4.AppendMsg Method (String, TIdMessage, TIdMessageFlagsSet)</div>
+<div class="Element7">
+<a href="TIdIMAP4.html">TIdIMAP4 Class</a> | <a href="!!MEMBEROVERVIEW_TIdIMAP4.html">TIdIMAP4 Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Returns,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Returns,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Adds a message to the specified mailbox.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>function</strong> AppendMsg(
+    <strong>const</strong> AMBName: <strong>String</strong>; 
+    AMsg: TIdMessage; 
+    <strong>const</strong> AFlags: TIdMessageFlagsSet = []
+): Boolean; <strong>overload</strong>;</pre></div></div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AMBName&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Mailbox name used to store the new message.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AMsg&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Message to be added to the mailbox.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AFlags&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Message flags to apply to the message in the mailbox. Default value is [].&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Returns"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Returns');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgReturns">Returns</a></div>
+<div id="divReturns">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Boolean - True on success.</p></div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+AppendMsg is an overloaded Boolean function used to append the message specified in AMsg to the mailbox specified in AMBName. AppendMsg allows the client to perform mailbox maintenance routines like copying and moving messages between mailboxes for the client. AppendMsg copies the contents of the specified <a href="TIdMessage.html">TIdMessage</a> instance, including attachments, to the specified mailbox.&nbsp;</p>
+<p class="Element10">
+AppendMsg implements the IMAP4 APPEND command, and requires that the <a href="TIdIMAP4_ConnectionState.html">ConnectionState</a> for the client contain the value csAuthenticated or csSelected. AppendMsg can raise an <a href="EIdConnectionStateError.html">EIdConnectionStateError</a> exception when the <a href="TIdIMAP4_ConnectionState.html">ConnectionState</a> does not contain one of the expected values.&nbsp;</p>
+<p class="Element10">
+AMBName must contain a valid mailbox name on the IMAP4 server or an <a href="EIdConnectionStateError.html">EIdConnectionStateError</a> will be raised.&nbsp;</p>
+<p class="Element10">
+AFlags indicates the set of message flags which should be applied to the message in the mailbox. AppendMsg constructs the flags for the message using MessageFlagSetToStr prior to calling <a href="TIdIMAP4_SendCmd@string@array_of_String.html">SendCmd</a> using the IMAP4 APPEND command.&nbsp;</p>
+<p class="Element10">
+AAlternativeHeaders contains alternate RFC-compliant header values to use in place of those stored in the message specified in AMsg. When AAlternativeHeaders isomitted, the message headers found the <a href="TIdMessage.html">TIdMessage</a> instance are used when appending message data to the specified mailbox.&nbsp;</p>
+<p class="Element10">
+AppendMsg creates a temporary file used to calculate the size of the encoded message, including attachments, as required by the IMAP4 APPEND command. The numeric size is updated to reflect the size of the headers specified in AAlternateHeaders, when present.&nbsp;</p>
+<p class="Element10">
+The APPEND command is sent to the IMAP4 server using the indicated mailbox name, message flags, and the message size as stored in the mailbox. The value in AMBName is enclosed in double quotation marks to prevent errors with mailbox names that include the Space character.&nbsp;</p>
+<p class="Element10">
+AppendMsg inspects the numeric response code in <a href="TIdTCPConnection_LastCmdResult.html">LastCmdResult</a>, and when the value is <a href="IMAP_CONT.html">IMAP_CONT</a> sends the message headers, body, and attachments in AMsg to the IMAP4 server.&nbsp;</p>
+<p class="Element10">
+AppendMsg returns False if the APPEND operation is not successfully completed on the IMAP4 server.&nbsp;</p>
+<p class="Element10">
+Please note that the APPEND command is not used for message delivery, because it does not provide a mechanism to transfer SMTP envelope information.&nbsp;</p>
+<p class="Element10">
+Use <a href="TIdIMAP4_AppendMsgNoEncodeFromFile@String@string@TIdMessageFlagsSet.html">AppendMsgNoEncodeFromFile</a> or <a href="TIdIMAP4_AppendMsgNoEncodeFromStream@String@TIdStream@TIdMessageFlagsSet.html">AppendMsgNoEncodeFromStream</a> to append a message to a mailbox without encoding message parts prior to transmission.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+AppendMsg <a href="TIdIMAP4_ConnectionState.html">ConnectionState</a> <a href="EIdConnectionStateError.html">EIdConnectionStateError</a> <a href="TIdIMAP4_AppendMsgNoEncodeFromFile@String@string@TIdMessageFlagsSet.html">AppendMsgNoEncodeFromFile</a> <a href="TIdIMAP4_AppendMsgNoEncodeFromStream@String@TIdStream@TIdMessageFlagsSet.html">AppendMsgNoEncodeFromStream</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdIMAP4.html">TIdIMAP4 Class</a>, <a href="!!MEMBEROVERVIEW_TIdIMAP4.html">TIdIMAP4 Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

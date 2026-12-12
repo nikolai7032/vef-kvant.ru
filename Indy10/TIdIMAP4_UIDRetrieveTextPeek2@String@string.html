@@ -1,0 +1,157 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>TIdIMAP4.UIDRetrieveTextPeek2 Method</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="TIdIMAP4_UIDRetrieveTextPeek@String@string.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!MEMBERTYPE_Methods_TIdIMAP4.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="TIdIMAP4_UIDSearchMailBox@array_of_TIdIMAP4SearchRec.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+TIdIMAP4.UIDRetrieveTextPeek2 Method</div>
+<div class="Element7">
+<a href="TIdIMAP4.html">TIdIMAP4 Class</a> | <a href="!!MEMBEROVERVIEW_TIdIMAP4.html">TIdIMAP4 Members</a></div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('Parameters,Returns,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('Parameters,Returns,Description,See_Also,Related_Information', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Retrieves the text that makes up the body of a message without updating the flags for the message.</p></div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>function</strong> UIDRetrieveTextPeek2(
+    <strong>const</strong> AMsgUID: <strong>String</strong>; 
+    <strong>var</strong> AText: <strong>string</strong>
+): Boolean;</pre></div></div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AMsgUID&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Unique identifier for the message.<br>&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+AText&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+destination for text representing the body of the message.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Returns"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Returns');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgReturns">Returns</a></div>
+<div id="divReturns">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Boolean - True on success.</p></div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+UIDRetrieveTextPeek2 is a Boolean function used to <a href="TIdIMAP4_Retrieve@Integer@TIdMessage.html">retrieve</a> a message part for the specified message that represents the body of the message. UIDRetrieveTextPeek2 is similar to <a href="TIdIMAP4_UIDRetrieveTextPeek@String@string.html">UIDRetrieveTextPeek</a>, and does not update the stored flags for the message when accessing the message or message parts in the IMAP4 mailbox. Specifically, it does not set the 'Seen' or mfSeen flag that indicates the message has been read.&nbsp;</p>
+<p class="Element10">
+UIDRetrieveTextPeek2 uses the IMAP4 BODY[TEXT] command to access the message part that represents the body for the message.&nbsp;</p>
+<p class="Element10">
+Please note that some IMAP4 servers do not correctly return the body text using this command. Some servers return the first unencoded attachment instead. UIDRetrieveTextPeek2 accounts for this behavior by accessing subsequent message bodies to locate the text for the message where the initial message part has a length of 0 (zero).&nbsp;</p>
+<p class="Element10">
+UIDRetrieveTextPeek2 validates the message identifier in AMsgUID to ensure that it contains a valid value, and raises an <a href="EIdNumberInvalid.html">EIdNumberInvalid</a> exception if the requirement is not met.&nbsp;</p>
+<p class="Element10">
+UIDRetrieveTextPeek2 requires that <a href="TIdIMAP4_ConnectionState.html">ConnectionState</a> contain the value csSelected, or an <a href="EIdConnectionStateError.html">EIdConnectionStateError</a> exception will be raised. Use <a href="TIdIMAP4_SelectMailBox@String.html">SelectMailBox</a> or <a href="TIdIMAP4_ExamineMailBox@String@TIdMailBox.html">ExamineMailBox</a> to select a mailbox prior to calling <a href="TIdIMAP4_UIDRetrieveTextPeek@String@string.html">UIDRetrieveTextPeek</a> or UIDRetrieveTextPeek2.&nbsp;</p>
+<p class="Element10">
+The return value for the method indicates if the body text was successfully retrieved. The return value is False if a protocol error response (any value other than <a href="IMAP_OK.html">IMAP_OK</a>) is received, or the number of lines in the body text cannot be determined.&nbsp;</p>
+<p class="Element10">
+UIDRetrieveTextPeek2 captures and decodes the body lines in the IMAP4 server response, and stores the unencoded contents of the message part in the AText argument. UIDRetrieveTextPeek2 creates an instance of <a href="TIdTCPStream.html">TIdTCPStream</a> for use in capturing the body text for the message, and assigns the <a href="TIdIMAP4_OnWorkForPart.html">OnWorkForPart</a>, <a href="TIdIMAP4_OnWorkBeginForPart.html">OnWorkBeginForPart</a>, and <a href="TIdIMAP4_OnWorkEndForPart.html">OnWorkEndForPart</a> event handlers used to respond to work events triggered during retrieval of the message part.&nbsp;</p>
+<p class="Element10">
+Use <a href="TIdIMAP4_RetrieveTextPeek@Integer@string.html">RetrieveTextPeek</a> or <a href="TIdIMAP4_RetrieveTextPeek2@Integer@string.html">RetrieveTextPeek2</a> to <a href="TIdIMAP4_Retrieve@Integer@TIdMessage.html">retrieve</a> the body text for a message using the relative message number for the message.</p></div>
+</div>
+</div>
+<a name="See_Also"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('See_Also');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgSee_Also">See Also</a></div>
+<div id="divSee_Also">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdIMAP4_ConnectionState.html">ConnectionState</a> <a href="EIdConnectionStateError.html">EIdConnectionStateError</a> <a href="EIdNumberInvalid.html">EIdNumberInvalid</a> <a href="TIdIMAP4_ExamineMailBox@String@TIdMailBox.html">ExamineMailBox</a> <a href="TIdIMAP4_OnWorkBeginForPart.html">OnWorkBeginForPart</a> <a href="TIdIMAP4_OnWorkEndForPart.html">OnWorkEndForPart</a> <a href="TIdIMAP4_OnWorkForPart.html">OnWorkForPart</a> <a href="TIdIMAP4_RetrieveText@Integer@string.html">RetrieveText</a> <a href="TIdIMAP4_RetrieveText2@Integer@string.html">RetrieveText2</a> <a href="TIdIMAP4_RetrieveTextPeek@Integer@string.html">RetrieveTextPeek</a> RetrieveText2Peek <a href="TIdIMAP4_SelectMailBox@String.html">SelectMailBox</a> <a href="TIdTCPStream.html">TIdTCPStream</a> <a href="TIdIMAP4_UIDRetrieveText@String@string.html">UIDRetrieveText</a> <a href="TIdIMAP4_UIDRetrieveTextPeek@String@string.html">UIDRetrieveTextPeek</a></p></div>
+</div>
+</div>
+<a name="Related_Information"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Related_Information');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgRelated_Information">Related Information</a></div>
+<div id="divRelated_Information">
+<div class="Element11">
+<div class="Element10">
+<a href="TIdIMAP4.html">TIdIMAP4 Class</a>, <a href="!!MEMBEROVERVIEW_TIdIMAP4.html">TIdIMAP4 Members</a></div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>

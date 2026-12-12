@@ -1,0 +1,2875 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+<title>FindPreferredCharset Function</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1" />
+    <meta name="generator" content="Doc-O-Matic" />
+    <meta name="save" content="history" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <link rel="STYLESHEET" href="default.css" type="text/css" />
+
+<script type="text/javascript" src="scripts.js"></script>
+<link rel="stylesheet" href="../vef-theme.css">
+<script src="../vef-theme.js" defer></script>
+</head>
+<body class="Element700" onload="onBodyLoad();" onmousedown="onBodyMouseDown();">
+<div id="persistenceDiv" style="display:none; behavior:url(#default#userData);"></div>
+
+<!-- Begin Popups -->
+
+<!-- End Popups -->
+
+<!-- Begin Page Header -->
+<div class="Element710" id="areafixed">
+<div class="Element92">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="33%">
+<div class="Element1">
+Internet Direct (Indy)</div>
+</td><td width="34%">
+<div class="Element2">
+<a href="index.html"><img src="btn_globals_home_midblue.gif" border="0" alt="Home" title="Home" onmouseover="switchImage(this, 'btn_globals_home_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_globals_home_midblue.gif');"></a></div>
+</td><td width="33%">
+<div class="Element90">
+<a href="FindFirstOf@String@String.html"><img src="btn_prev_midblue.gif" border="0" alt="Previous" title="Previous" onmouseover="switchImage(this, 'btn_prev_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_prev_midblue.gif');"></a><a href="!!FUNCTIONS.html"><img src="btn_up_midblue.gif" border="0" alt="Up" title="Up" onmouseover="switchImage(this, 'btn_up_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_up_midblue.gif');"></a><a href="FTPDateTimeToMDTMD@TIdDateTime@Boolean@Boolean.html"><img src="btn_next_midblue.gif" border="0" alt="Next" title="Next" onmouseover="switchImage(this, 'btn_next_midblue_hover.gif');" onmouseout="switchImage(this, 'btn_next_midblue.gif');"></a></div>
+</td></tr></table><div class="Element5">
+FindPreferredCharset Function</div>
+<div class="Element731">
+<div class="Element730">
+<a href="#" onclick="ToggleAllElements('File,Parameters,Returns,Description', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');"><img src="btn_collapse.gif.webp" border="0" alt="" title="" id="imgToggleAllElements"></a><a href="#" id="linkToggleAllElements" onclick="ToggleAllElements('File,Parameters,Returns,Description', 'linkToggleAllElements', 'imgToggleAllElements', 'Collapse All', 'Expand All');">Collapse All</a></div>
+</div>
+</div>
+</div>
+
+<!-- End Page Header -->
+
+<!-- Begin Client Area -->
+<div class="Element720" id="areascroll">
+<div class="Element721">
+
+<!-- Begin Page Content -->
+<a name="PageContent"></a><div class="Element58">
+<a name="Summary"></a><div class="Element11">
+<div class="Element10">
+<p class="Element10">
+Locates the preferred character set enumeration values for a given character set alias.</p></div>
+</div>
+<a name="File"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('File');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgFile">File</a></div>
+<div id="divFile">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="IdCharsets_pas.html">IdCharsets</a></p></div>
+</div>
+</div>
+<a name="Pascal"></a><div class="Element99">
+Pascal</div>
+<div class="Element101"><div class="Element100"><pre class="Element100"><strong>function</strong> FindPreferredCharset(
+    <strong>const</strong> Charset: TIdCharSet
+): TIdCharSet;</pre></div></div>
+<a name="Parameters"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Parameters');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgParameters">Parameters</a></div>
+<div id="divParameters">
+<div class="Element11">
+<div class="Element10">
+<div class="Element252">
+<div class="TableDiv">
+<table cellspacing="0" class="Table3">
+<tr>
+<td class="Element240" valign="top" width="34%">
+<div class="Element241">
+Parameters&nbsp;</div></td><td class="Element244" valign="top" width="66%">
+<div class="Element245">
+Description&nbsp;</div></td></tr><tr>
+<td class="Element242" valign="top" width="34%">
+<div class="Element243">
+Charset&nbsp;</div></td><td class="Element246" valign="top" width="66%">
+<div class="Element247">
+Enumeration value for the preferred character set identifier.&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+<a name="Returns"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Returns');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgReturns">Returns</a></div>
+<div id="divReturns">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+<a href="TIdCharSet.html">TIdCharSet</a> - Preferred characters set enumeration value for the character set alias.</p></div>
+</div>
+</div>
+<a name="Description"></a><div class="Element14">
+<a onclick="toggleVisibilityStored('Description');" class="a_Element14"><img src="btn_collapse_large.gif" border="0" alt="" title="" id="imgDescription">Description</a></div>
+<div id="divDescription">
+<div class="Element11">
+<div class="Element10">
+<p class="Element10">
+FindPreferredCharset is a <a href="TIdCharSet.html">TIdCharSet</a> function used to locate the enumeration value of the preferred characters set for the character set alias specified in Charset.&nbsp;</p>
+<p class="Element10">
+FindPreferredCharset converts character set aliases to the preferred character set identifier usaing the following table:&nbsp;</p>
+<p class="Element10">
+&nbsp;</p><div class="Element63">
+<div class="TableDiv">
+<table cellspacing="0" class="Table1">
+<tr>
+<td class="Element65" valign="top" width="50%">
+<div class="Element66">
+Parameter&nbsp;</div></td><td class="Element65" valign="top" width="50%">
+<div class="Element66">
+Preferred Charset&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsANSI_X3_4_1968&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsUS_ASCII&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_6&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsUS_ASCII&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsANSI_X3_4_1986&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsUS_ASCII&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_646_irv_1991&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsUS_ASCII&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsASCII&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsUS_ASCII&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_US&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsUS_ASCII&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsus&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsUS_ASCII&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM367&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsUS_ASCII&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp367&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsUS_ASCII&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsASCII&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsUS_ASCII&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO10646UTF1&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_10646_UTF_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsref&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_646_basic_1983&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO646basic1983&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_646_basic_1983&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsINVARIANT&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsINVARIANT&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_646_irv_1983&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsirv&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_646_irv_1983&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO2IntlRefVersion&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_646_irv_1983&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_4&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsBS_4730&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_GB&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsBS_4730&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsgb&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsBS_4730&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsuk&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsBS_4730&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO4UnitedKingdom&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsBS_4730&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_8_1&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNATS_SEFI&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsNATSSEFI&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNATS_SEFI&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_8_2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNATS_SEFI_ADD&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsNATSSEFIADD&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNATS_SEFI_ADD&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_9_1&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNATS_DANO&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsNATSDANO&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNATS_DANO&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_9_2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNATS_DANO_ADD&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsNATSDANOADD&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNATS_DANO_ADD&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_10&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsSEN_850200_B&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsFI&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsSEN_850200_B&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_FI&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsSEN_850200_B&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_SE&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsSEN_850200_B&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsse&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsSEN_850200_B&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO10Swedish&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsSEN_850200_B&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_11&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsSEN_850200_C&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_SE2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsSEN_850200_C&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsse2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsSEN_850200_C&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO11SwedishForNames&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsSEN_850200_C&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_149&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsKS_C_5601_1987&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsKS_C_5601_1989&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsKS_C_5601_1987&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsKSC_5601&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsKS_C_5601_1987&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcskorean&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsKS_C_5601_1987&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsKSC56011987&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsKS_C_5601_1987&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_2022_KR&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO2022KR&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEUC_KR&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsEUCKR&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_2022_JP&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO2022JP&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_2022_JP_2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO2022JP2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6220_1969&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6220_1969_jp&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_13&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6220_1969_jp&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcskatakana&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6220_1969_jp&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsx0201_7&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6220_1969_jp&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO13JISC6220jp&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6220_1969_jp&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_14&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6220_1969_ro&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsjp&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6220_1969_ro&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_JP&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6220_1969_ro&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO14JISC6220ro&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6220_1969_ro&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_15&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIT&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_IT&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIT&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO15Italian&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIT&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_16&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsPT&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_PT&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsPT&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO16Portuguese&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsPT&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_17&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsES&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_ES&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsES&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO17Spanish&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsES&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_18&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsgreek7_old&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO18Greek7Old&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsgreek7_old&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_19&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcslatin_greek&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO19LatinGreek&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcslatin_greek&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_21&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsDIN_66003&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsde&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsDIN_66003&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_DE&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsDIN_66003&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO21German&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsDIN_66003&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNF_Z_62_010_&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO25French&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_25&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO25French&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_FR1&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO25French&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_27&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsLatin_greek_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO27LatinGreek1&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsLatin_greek_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_37&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_5427&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO5427Cyrillic&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_5427&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_42&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6226_1978&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO42JISC62261978&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6226_1978&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_47&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsBS_viewdata&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO47BSViewdata&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsBS_viewdata&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_49&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsINIS&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO49INIS&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsINIS&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_50&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsINIS_8&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO50INIS8&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsINIS_8&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_51&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsINIS_cyrillic&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO51INISCyrillic&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsINIS_cyrillic&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_54&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_5427_1981&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO5427Cyrillic1981&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_5427_1981&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_55&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_5428_1980&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO5428Greek&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_5428_1980&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_57&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsGB_1988_80&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscn&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsGB_1988_80&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_CN&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsGB_1988_80&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO57GB1988&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsGB_1988_80&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_58&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsGB_2312_80&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcschinese&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsGB_2312_80&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO58GB231280&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsGB_2312_80&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_60&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNS_4551_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_NO&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNS_4551_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsno&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNS_4551_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO60DanishNorwegian&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNS_4551_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO60Norwegian1&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNS_4551_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_NO2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNS_4551_2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_61&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNS_4551_2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsno2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNS_4551_2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO61Norwegian2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNS_4551_2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_69&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNF_Z_62_010&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_FR&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNF_Z_62_010&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsfr&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNF_Z_62_010&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO69French&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNF_Z_62_010&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_70&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsvideotex_suppl&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO70VideotexSupp1&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsvideotex_suppl&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_84&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsPT2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_PT2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsPT2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO84Portuguese2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsPT2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_85&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsES2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_ES2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsES2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO85Spanish2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsES2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_86&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsMSZ_7795_3&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_HU&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsMSZ_7795_3&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcshu&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsMSZ_7795_3&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO86Hungarian&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsMSZ_7795_3&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_87&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6226_1983&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsx0208&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6226_1983&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_X0208_1983&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6226_1983&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO87JISX0208&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6226_1983&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_88&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsgreek7&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO88Greek7&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsgreek7&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_9036&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsASMO_449&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsarabic7&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsASMO_449&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_89&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsASMO_449&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO89ASMO449&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsASMO_449&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO90&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_90&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_91&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6229_1984_a&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsjp_ocr_a&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6229_1984_a&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO91JISC62291984a&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6229_1984_a&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_92&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6229_1984_b&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_JP_OCR_B&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6229_1984_b&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsjp_ocr_b&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6229_1984_b&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO92JISC62991984b&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6229_1984_b&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_93&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6229_1984_b_add&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsjp_ocr_b_add&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6229_1984_b_add&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO93JIS62291984badd&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6229_1984_b_add&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_94&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6229_1984_hand&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsjp_ocr_hand&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6229_1984_hand&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO94JIS62291984hand&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6229_1984_hand&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_95&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6229_1984_hand_add&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsjp_ocr_hand_add&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6229_1984_hand_add&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO95JIS62291984handadd&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6229_1984_hand_add&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_96&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6229_1984_kana&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO96JISC62291984kana&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_C6229_1984_kana&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_98&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_2033_1983&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcse13b&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_2033_1983&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO2033&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_2033_1983&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_99&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsANSI_X3_110_1983&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCSA_T500_1983&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsANSI_X3_110_1983&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNAPLPS&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsANSI_X3_110_1983&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO99NAPLPS&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsANSI_X3_110_1983&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_1_1987&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_100&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_1_&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcslatin1&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsl1&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM819&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP819&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISOLatin1&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_2_1987&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_101&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_2_&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcslatin2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsl2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISOLatin2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_102&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsT_61_7bit&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO102T617bit&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsT_61_7bit&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsT_61&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsT_61_8bit&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_103&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsT_61_8bit&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO103T618bit&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsT_61_8bit&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_3_1988&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_3&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_109&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_3&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_3_&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_3&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcslatin3&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_3&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsl3&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_3&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISOLatin3&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_3&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_4_1988&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_4&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_110&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_4&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_4_&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_4&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcslatin4&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_4&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsl4&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_4&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISOLatin4&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_4&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_111&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsECMA_cyrillic&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO111ECMACyrillic&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsECMA_cyrillic&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_121&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCSA_Z243_4_1985_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_CA&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCSA_Z243_4_1985_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsa7_1&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCSA_Z243_4_1985_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsca&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCSA_Z243_4_1985_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO121Canadian1&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCSA_Z243_4_1985_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_122&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCSA_Z243_4_1985_2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_CA2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCSA_Z243_4_1985_2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsa7_2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCSA_Z243_4_1985_2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO122Canadian2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCSA_Z243_4_1985_2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_123&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCSA_Z243_4_1985_gr&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO123CSAZ24341985gr&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCSA_Z243_4_1985_gr&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_6_1987&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_6&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_127&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_6&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_6_&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_6&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsECMA_114&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_6&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsASMO_708&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_6&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsarabic&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_6&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISOLatinArabic&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_6&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_6_E_&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_6_E&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO88596E&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_6_E&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_6_I_&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_6_I&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO88596I&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_6_I&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_7_1987&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_7&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_126&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_7&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_7_&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_7&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsELOT_928&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_7&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsECMA_118&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_7&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsgreek&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_7&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsgreek8&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_7&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISOLatinGreek&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_7&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_128&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsT_101_G2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO128T101G2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsT_101_G2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_8_1988&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_8&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_138&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_8&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_8_&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_8&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcshebrew&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_8&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISOLatinHebrew&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_8&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_8_E_&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_8_E&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO88598E&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_8_E&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_8_I_&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_8_I&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO88598I&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_8_I&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_139&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCSN_369103&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO139CSN369103&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCSN_369103&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_141&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJUS_I_B1_002&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_YU&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJUS_I_B1_002&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsjs&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJUS_I_B1_002&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsyu&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJUS_I_B1_002&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO141JUSIB1002&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJUS_I_B1_002&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_142&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_6937_2_add&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISOTextComm&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_6937_2_add&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_143&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIEC_P27_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO143IECP271&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIEC_P27_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_5_1988&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_5&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_144&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_5&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_5_&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_5&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscyrillic&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_5&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISOLatinCyrillic&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_5&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_146&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJUS_I_B1_003_serb&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsserbian&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJUS_I_B1_003_serb&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO146Serbian&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJUS_I_B1_003_serb&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsmacedonian&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJUS_I_B1_003_mac&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_147&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJUS_I_B1_003_mac&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO147Macedonian&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJUS_I_B1_003_mac&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_9_1989&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_9&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_148&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_9&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_9_&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_9&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcslatin5&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_9&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsl5&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_9&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISOLatin5&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_9&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_150&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsgreek_ccitt&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO150&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsgreek_ccitt&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO150GreekCCITT&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsgreek_ccitt&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscuba&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNC_NC00_10_81&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_151&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNC_NC00_10_81&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_CU&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNC_NC00_10_81&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO151Cuba&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsNC_NC00_10_81&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_152&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_6937_2_25&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO6937Add&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_6937_2_25&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsST_SEV_358_88&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsGOST_19768_74&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_153&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsGOST_19768_74&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO153GOST1976874&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsGOST_19768_74&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_154&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_supp&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcslatin1_2_5&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_supp&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO8859Supp&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_supp&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_155&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_10367_box&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO10367Box&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_10367_box&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_10&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcslatin6&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_157&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcslatin6&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsl6&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcslatin6&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_10_1992&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcslatin6&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISOLatin6&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcslatin6&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcslap&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcslatin_lap&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_158&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcslatin_lap&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO158Lap&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcslatin_lap&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsx0212&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_X0212_1990&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_159&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_X0212_1990&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO159JISX02121990&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_X0212_1990&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsDS2089&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsDS_2089&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_DK&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsDS_2089&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsdk&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsDS_2089&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsISO646Danish&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsDS_2089&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsUSDK&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsus_dk&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsDKUS&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsdk_us&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsX0201&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_X0201&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsHalfWidthKatakana&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_X0201&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO646_KR&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsKSC5636&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsKSC5636&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsKSC5636&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsUnicode&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_10646_UCS_2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsUCS4&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_10646_UCS_4&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsdec&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsDEC_MCS&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsDECMCS&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsDEC_MCS&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsroman8&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcshp_roman8&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsr8&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcshp_roman8&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsHPRoman8&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcshp_roman8&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsmac&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsmacintosh&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsMacintosh&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsmacintosh&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp037&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM037&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_us&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM037&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_ca&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM037&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_wt&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM037&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_nl&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM037&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM037&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM037&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_INT&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM038&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp038&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM038&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM038&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM038&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP273&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM273&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM273&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM273&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_BE&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM274&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP274&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM274&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM274&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM274&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_BR&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM275&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp275&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM275&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM275&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM275&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_CP_DK&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM277&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_CP_NO&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM277&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM277&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM277&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP278&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM278&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_fi&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM278&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_se&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM278&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM278&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM278&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP280&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM280&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_it&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM280&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM280&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM280&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_JP_E&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM281&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp281&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM281&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM281&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM281&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP284&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM284&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_es&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM284&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM284&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM284&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP285&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM285&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_gb&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM285&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM285&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM285&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp290&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM290&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_JP_kana&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM290&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM290&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM290&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp297&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM297&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_fr&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM297&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM297&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM297&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp420&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM420&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_ar1&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM420&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM420&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM420&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp423&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM423&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_gr&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM423&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM423&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM423&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp424&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM424&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_he&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM424&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM424&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM424&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp437&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM437&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcs437&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM437&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsPC8CodePage437&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM437&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP500&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM500&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_be&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM500&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_ch&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM500&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM500&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM500&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp775&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM775&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsPC775Baltic&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM775&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp850&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM850&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcs850&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM850&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsPC850Multilingual&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM850&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp851&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM851&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcs851&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM851&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM851&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM851&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp852&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM852&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcs852&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM852&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsPCp852&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM852&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp855&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM855&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcs855&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM855&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM855&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM855&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp857&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM857&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcs857&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM857&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM857&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM857&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp860&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM860&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcs860&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM860&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM860&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM860&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp861&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM861&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcs861&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM861&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp_is&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM861&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM861&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM861&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp862&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM862&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcs862&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM862&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsPC862LatinHebrew&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM862&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp863&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM863&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcs863&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM863&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM863&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM863&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp864&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM864&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM864&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM864&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp865&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM865&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcs865&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM865&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM865&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM865&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp866&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM866&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcs866&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM866&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM866&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM866&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP868&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM868&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp_ar&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM868&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM868&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM868&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp869&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM869&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcs869&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM869&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp_gr&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM869&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM869&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM869&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP870&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM870&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_roece&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM870&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_yu&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM870&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM870&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM870&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP871&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM871&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_is&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM871&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM871&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM871&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp880&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM880&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_Cyrillic&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM880&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM880&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM880&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp891&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM891&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM891&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM891&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp903&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM903&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM903&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM903&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscp904&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM904&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcs904&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM904&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBBM904&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM904&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP905&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM905&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_tr&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM905&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM905&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM905&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP918&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM918&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_cp_ar2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM918&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM918&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM918&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP1026&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM1026&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBM1026&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM1026&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBMEBCDICATDE&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_AT_DE&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsEBCDICATDEA&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_AT_DE_A&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsEBCDICCAFR&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_CA_FR&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsEBCDICDKNO&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_DK_NO&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsEBCDICDKNOA&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_DK_NO_A&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsEBCDICFISE&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_FI_SE&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsEBCDICFISEA&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_FI_SE_A&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsEBCDICFR&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_FR&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsEBCDICIT&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_IT&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsEBCDICPT&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_PT&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsEBCDICES&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_ES&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsEBCDICESA&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_ES_A&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsEBCDICESS&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_ES_S&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsEBCDICUK&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_UK&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsEBCDICUS&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEBCDIC_US&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsUnknown8BiT&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsUNKNOWN_8BIT&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsMnemonic&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsMNEMONIC&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsMnem&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsMNEM&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsVISCII&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsVISCII&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsVIQR&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsVIQR&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsKOI8_R&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsKOI8R&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCCSID00858&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM00858&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP00858&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM00858&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsPC_Multilingual_850_euro&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM00858&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCCSID00924&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM00924&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP00924&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM00924&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_Latin9__euro&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM00924&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCCSID01140&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01140&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP01140&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01140&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_us_37_euro&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01140&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCCSID01141&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01141&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP01141&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01141&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_de_273_euro&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01141&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCCSID01142&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01142&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP01142&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01142&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_dk_277_euro&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01142&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_no_277_euro&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01142&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCCSID01143&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01143&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP01143&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01143&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_fi_278_euro&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01143&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_se_278_euro&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01143&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCCSID01144&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01144&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP01144&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01144&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_it_280_euro&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01144&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCCSID01145&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01145&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP01145&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01145&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_es_284_euro&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01145&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCCSID01146&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01146&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP01146&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01146&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_gb_285_euro&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01146&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCCSID01147&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01147&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP01147&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01147&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_fr_297_euro&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01147&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCCSID01148&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01148&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP01148&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01148&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_international_500_euro&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01148&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCCSID01149&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01149&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP01149&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01149&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsebcdic_is_871_euro&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM01149&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsUnicode11&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsUNICODE_1_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsCESU_8&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCESU_8&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsUnicode11UTF7&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsUNICODE_1_1_UTF_7&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_ir_199&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_14&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_14_1998&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_14&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_14_&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_14&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcslatin8&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_14&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsiso_celtic&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_14&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsl8&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_14&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_15_&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_15&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsCP936&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsGBK&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsMS936&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsGBK&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcswindows_936&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsGBK&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsJISEncoding&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsJIS_Encoding&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsShift_JIS&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsShiftJIS&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsMS_Kanji&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsShiftJIS&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsEUCPkdFmtJapanese&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsEUC_JP&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsEUCFixWidJapanese&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsExtended_UNIX_Code_Fixed_Width_for_Japanese&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsUnicodeASCII&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_10646_UCS_Basic&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsUnicodeLatin1&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_10646_Unicode_Latin1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_10646&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_10646_Unicode_Latin1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsUnicodeIBM1261&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_Unicode_IBM_1261&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsUnicodeIBM1268&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_Unicode_IBM_1268&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsUnicodeIBM1276&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_Unicode_IBM_1276&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsUnicodeIBM1264&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_Unicode_IBM_1264&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsUnicodeIBM1265&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_Unicode_IBM_1265&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsWindows30Latin1&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_1_Windows_3_0_Latin_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsWindows31Latin1&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_1_Windows_3_1_Latin_1&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsWindows31Latin2&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_2_Windows_Latin_2&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsWindows31Latin5&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsISO_8859_9_Windows_Latin_5&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsAdobeStandardEncoding&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsAdobe_Standard_Encoding&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsVenturaUS&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsVentura_US&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsVenturaInternational&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsVentura_International&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsPC8DanishNorwegian&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsPC8_Danish_Norwegian&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsPC8Turkish&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsPC8_Turkish&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBMSymbols&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM_Symbols&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsIBMThai&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsIBM_Thai&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsHPLegal&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsHP_Legal&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsHPPiFont&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsHP_Pi_font&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsHPMath8&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsHP_Math8&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsHPPSMath&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsAdobe_Symbol_Encoding&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsHPDesktop&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsHP_DeskTop&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsVenturaMath&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsVentura_Math&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsMicrosoftPublishing&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsMicrosoft_Publishing&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsWindows31J&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsWindows_31J&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsGB2312&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsGB2312&nbsp;</div></td></tr><tr>
+<td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcsBig5&nbsp;</div></td><td class="Element67" valign="top" width="50%">
+<div class="Element68">
+idcscsBig5&nbsp;</div></td></tr></table></div></div>
+</div>
+</div>
+</div>
+</div>
+<!-- End Page Content -->
+
+<!-- Begin Page Footer -->
+<div class="Element93">
+<table width="100%" cellspacing="0" cellpadding="0">
+<tr><td width="100%">
+<div class="Element3">
+Internet Direct (Indy) version 10.1.5<br/>Copyright © 1993-2006, Chad Z. Hower (aka Kudzu) and the Indy Pit Crew. All rights reserved.<br/>Website <a href="http://www.indyproject.org">http://www.indyproject.org</a>.<br/>Post feedback to the <a href="news://news.atozed.com/atozedsoftware.indy.documentation">Indy Documentation newsgroup</a>.</div>
+</td></tr></table></div>
+
+<!-- End Page Footer -->
+</div>
+</div>
+
+<!-- End Client Area -->
+</body></html>
