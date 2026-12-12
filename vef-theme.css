@@ -1,6 +1,6 @@
 /* Vef-Kvant site colors and typography from the contact page. */
 :root {
-  color-scheme: light dark;
+  color-scheme: only light;
   --vef-page: #eceff3;
   --vef-ink: #17212e;
   --vef-link: #2b5bc8;
@@ -17,7 +17,7 @@ a:focus-visible { outline: 3px solid var(--vef-focus); outline-offset: 3px; bord
 
 /* Navigation and surfaces follow the design of the contact page. */
 :root {
-  color-scheme: light dark;
+  color-scheme: only light;
   --vef-surface: #fff;
   --vef-panel: #1d2735;
   --vef-border: #cbd2dc;
@@ -88,25 +88,15 @@ a.vef-menu-link:hover, a.vef-menu-link:focus-visible {
   .vef-home-banner td { height: auto; }
 }
 @media (prefers-color-scheme: dark) {
-  :root {
-  color-scheme: light dark;
+  :root:not([data-vef-theme]) {
     color-scheme: dark;
-    --vef-page: #121922;
-    --vef-surface: #1a2330;
-    --vef-ink: #e6ebf2;
-    --vef-link: #8aafff;
-    --vef-border: #2c3848;
-    --vef-panel: #0d131b;
-    --vef-focus: #f0ae45;
+    --vef-page: #121922; --vef-surface: #1a2330; --vef-ink: #e6ebf2;
+    --vef-link: #9cbbff; --vef-border: #354357; --vef-panel: #0d131b; --vef-focus: #f0ae45;
   }
-  .vef-home-content, .vef-home-content :is(td, p, span, font)[color],
-  .vef-home-content .style1, .vef-home-content .BodyTextBold { color: var(--vef-ink); }
-  .vef-home-content a:link { color: var(--vef-link); }
 }
-
 /* Explicit modes take priority over the operating-system setting. */
 :root[data-vef-theme="light"] {
-  color-scheme: light;
+  color-scheme: only light;
   --vef-page: #eceff3; --vef-surface: #fff; --vef-ink: #17212e;
   --vef-link: #2453b2; --vef-border: #cbd2dc; --vef-panel: #1d2735; --vef-focus: #e39b2d;
 }
@@ -176,3 +166,47 @@ a:hover .vef-text-label, a:focus-visible .vef-text-label {
 }
 /* Keep each short navigation label on a single line. */
 a.vef-menu-link { white-space: nowrap; overflow-wrap: normal; }
+
+/* Use the home page's side margins on older FrontPage layouts. */
+body.vef-framed {
+  box-sizing: border-box;
+  max-width: 1312px;
+  margin: 0 auto;
+  padding: clamp(.65rem, 2vw, 1rem);
+}
+.vef-framed > table { width: 100%; }
+.vef-framed .vef-legacy-banner, .vef-framed .vef-home-banner {
+  width: 100%; table-layout: fixed;
+}
+.vef-legacy-banner td { width: auto; background-position: center; background-size: cover; }
+.vef-legacy-layout, .vef-legacy-layout > tbody { display: block; }
+.vef-legacy-layout > tbody > tr {
+  display: grid;
+  grid-template-columns: minmax(0, 15.5rem) minmax(0, 1fr);
+  gap: 1rem; align-items: start;
+}
+.vef-legacy-sidebar, .vef-legacy-content { display: block; width: auto; min-width: 0; }
+.vef-legacy-sidebar table, .vef-legacy-sidebar img { max-width: 100%; }
+.vef-legacy-content, .vef-home-content {
+  position: relative; isolation: isolate; overflow: auto;
+  color: var(--vef-ink); background: var(--vef-surface);
+}
+.vef-legacy-content {
+  box-sizing: border-box; padding: clamp(.65rem, 1.6vw, 1.25rem);
+  border: 1px solid var(--vef-border); border-radius: 10px;
+}
+.vef-legacy-content table.vef-negative-offset { margin-left: 0 !important; }
+.vef-legacy-content img { max-width: 100%; height: auto; }
+:root[data-vef-theme="light"] :is(.vef-legacy-content,.vef-home-content) [bgcolor],
+:root[data-vef-theme="light"] :is(.vef-legacy-content,.vef-home-content) [style*="background-color: white" i] {
+  background-color: var(--vef-surface);
+}
+:root[data-vef-theme="light"] :is(.vef-legacy-content,.vef-home-content) font[color] { color: var(--vef-ink); }
+:root[data-vef-theme="dark"] .vef-home-content :is(td, p, span, font)[color],
+:root[data-vef-theme="dark"] .vef-home-content :is(.style1,.BodyTextBold) { color: var(--vef-ink); }
+@media (max-width: 700px) {
+  .vef-legacy-layout > tbody > tr { grid-template-columns: minmax(0, 1fr); }
+  .vef-legacy-banner { height: 7rem; }
+  .vef-legacy-banner td { height: auto; }
+}
+
